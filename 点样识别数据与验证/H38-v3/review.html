@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>H38 v3 · 按原图与按单格划分的五折对照</title>
+<style>
+:root{color-scheme:light;--ink:#172e39;--sub:#59707a;--line:#dae4e5;--accent:#016c64;--tint:#e4f4f0;--warn:#a04426;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:#f3f7f7;color:var(--ink);font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1230px;margin:auto;padding:26px 28px 45px}
+header,.flex,.nav,.control,.legend,.pair,.tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.spread,.pair{justify-content:space-between}header{margin-bottom:17px}
+.brand{font:700 12px var(--mono);letter-spacing:1.5px;color:var(--accent)}h1,h2,p{margin:0}h1{font-size:26px;letter-spacing:.4px;margin-top:2px}h2{font-size:17px}
+button,select,a{font:inherit;color:inherit;border-radius:7px;border:1px solid #cfdbde;background:white;padding:7px 12px;cursor:pointer;text-decoration:none;max-width:100%}button:hover,a:hover,select:hover{background:#ebf6f4;border-color:var(--accent)}:focus-visible{outline:3px solid #369fcd;outline-offset:2px}button:disabled{opacity:.4;cursor:default}
+.tabs{border:1px solid #cfdedf;border-radius:9px;padding:3px;gap:2px;background:white}.tabs button{border:0;min-width:85px;background:transparent;padding:7px 14px}.tabs [aria-pressed=true]{background:var(--accent);color:white}
+section{background:white;border:1px solid var(--line);border-radius:13px;padding:18px 20px;margin-bottom:18px}
+.note{color:var(--sub);font-size:13px;line-height:1.7}#summaryText{margin-top:4px;color:#355964}.scroll{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:right;font-size:13px;margin:13px 0 7px}
+th{font-size:12px;color:var(--sub);font-weight:500;background:#f3f7f7}td,th{padding:6px 11px;border-bottom:1px solid #e6edee}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:white}th:first-child{background:#f3f7f7}tr:hover td{background:#f7fbfb}
+#review{padding-bottom:20px}.legend{font-size:13px;gap:15px}.legend label{display:flex;gap:5px;align-items:center;cursor:pointer}.key{height:12px;width:12px;display:inline-block;border-radius:50%;border:2px solid #ec9e07}.key.human{border:2px dashed #0494aa}
+input{accent-color:var(--accent);margin:0}.control{padding:14px 0 12px}.nav{margin-left:auto;gap:6px}#index{font-family:var(--mono);min-width:65px;text-align:center}.nav button{padding:6px 11px}#tile{min-width:130px;font-family:var(--mono);font-weight:600}
+.headline{padding:10px 13px;background:#f3f7f7;border:1px solid var(--line);border-radius:8px;margin-bottom:12px}#title{font:700 17px var(--mono)}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}article{border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.pair{padding:11px 12px}.ab{font:700 13px var(--mono);color:#036b63;background:#e1f4ee;padding:4px 7px;border-radius:5px}
+.stage{position:relative;display:flex;justify-content:center;background:#101d24}.photo{width:min(100%,396px);aspect-ratio:1;position:relative}
+.photo>*{position:absolute;inset:0;display:block;width:100%;height:100%}.detail{font-size:13px;color:var(--sub);padding:10px 14px}.detail strong{color:var(--ink);font-size:16px}.detail .off{color:var(--warn)}
+.hideGT .truth,.hidePred .pred{display:none}#review .footer{margin-top:12px}.short{padding:5px 9px;font-size:13px}.links{gap:7px}details{font-size:13px;line-height:1.8;color:var(--sub);margin:12px 2px}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:7px 0}#empty{text-align:center;color:var(--sub);padding:28px}[hidden]{display:none!important}
+@media(max-width:870px){main{padding:17px 14px}section{padding:14px}.nav{margin-left:0}#cards{gap:10px}.pair{padding:8px;gap:6px}.detail{font-size:12px}}
+@media(max-width:660px){main{padding:13px 9px}h1{font-size:22px}section{padding:12px}td,th{padding:6px;font-size:12px}td:first-child,th:first-child{position:static}#cards{grid-template-columns:1fr}.control{gap:6px}.nav{width:100%;justify-content:space-between}#filter{flex:1}.control select{padding:7px}.legend{gap:11px}.tabs{width:100%}.tabs button{flex:1}#tile{flex:1}.headline{gap:5px}.links{width:100%}.links a{flex:1;text-align:center}}
+
+
+.scope-note{border-left:3px solid #c48042;color:#784018;background:#fff6e9;padding:9px 14px;border-radius:3px;margin-bottom:14px;font-size:13px}
+#summaryText{display:flex;flex-wrap:wrap;gap:2px 18px;margin:8px 0 4px}
+#summaryText strong{color:var(--accent)}#finding{margin-bottom:2px}
+#sources{margin-bottom:0}#sources button{font-family:var(--mono)}
+#sets button{white-space:nowrap}#tile{min-width:105px}.nav{flex-wrap:nowrap}#index{min-width:57px}
+@media(max-width:660px){#summaryText{display:grid;gap:4px}.tabs button{padding:7px;min-width:79px}.nav{gap:4px}.nav button{padding:6px 9px}#review .footer{gap:5px}}
+
+.scope-note{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;padding:13px 16px;border-left-color:var(--accent);background:#e4f3ef;color:#224a48;line-height:1.75}
+.scope-note strong{color:#00655d}.scope-note .limit{grid-column:1 / -1;color:#435e62}
+#byPhoto button{min-width:58px}#byPhoto td:first-child{padding-left:5px}
+#sources,#folds{margin-bottom:0}
+.fold{font-size:13px;color:#395563}.pair strong{margin-right:auto}
+#search{min-width:95px;width:158px;max-width:100%;font:inherit;color:inherit;padding:8px 10px;border:1px solid #cfdbde;border-radius:7px}
+#search::placeholder{color:#617783}
+#byFold button{font-size:12px}#byFold tr:nth-child(6){border-top:2px solid #b8cfce}
+#byPhoto td:last-child{white-space:normal;min-width:102px}
+#review{scroll-margin-top:12px}
+#summaryText{margin-top:10px}
+#finding{margin:6px 0}
+#review .control{gap:7px}
+@media(min-width:661px){#byPhotoScroll{max-height:380px}#byPhotoScroll thead th{position:sticky;top:0;z-index:1}}
+@media(max-width:1000px){.control .nav{width:100%;justify-content:flex-end}#tile{width:180px}#search{flex:1}}
+@media(max-width:660px){
+  .scope-note{grid-template-columns:1fr;gap:6px;padding:10px 12px}#sets button{min-width:75px;padding:7px 10px}
+  #review .control{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  #review .control>*{min-width:0}#search{width:100%}#filter{font-size:13px}
+  .control .nav{grid-column:1 / -1}#tile{width:auto;min-width:90px}
+  .nav button{padding:6px 8px}#index{font-size:13px}
+  #cards .pair{padding:10px}.fold{font-size:12px}#byPhotoScroll{max-height:380px}
+  #byPhotoScroll thead th{position:sticky;top:0}
+  #scores td:first-child{position:sticky;left:0}
+}
+</style></head>
+<body><main>
+<header>
+  <div><div class="brand">ZLAB &nbsp; / &nbsp; H38 · V3</div><h1>菌落识别 · 五折交叉验证</h1></div>
+  <div class="tabs" id="sets" role="group" aria-label="数据分组"></div>
+</header>
+<aside class="scope-note" aria-label="两种划分方式与适用范围">
+  <p><strong>A　按原图划分</strong>　同一张照片的点位始终在同一折，用于评估模型在新照片上的表现。</p>
+  <p><strong>B　按单格划分</strong>　每格单独分折，测试格所在照片的其他格可能参与训练或验证。</p>
+  <p class="limit">两种方案使用相同的 MoE 架构，每折从头训练。每格在每种方案中各测试一次。两种划分衡量的场景不同，本次交叉验证不能替代独立盲测。</p>
+</aside>
+<section aria-labelledby="scope">
+  <div class="flex spread">
+    <h2 id="scope"></h2>
+    <div class="flex links">
+      <a class="short" href="metrics.csv" download>分组指标 CSV ↓</a>
+      <a class="short" href="counts.csv" download>逐格计数 CSV ↓</a>
+    </div>
+  </div>
+  <p id="summaryText" aria-live="polite"></p>
+  <p id="finding" class="note"></p>
+  <div class="scroll">
+    <table aria-label="两种划分方式的折外预测指标">
+      <thead><tr><th>划分方式</th><th>计数 MAE ↓</th><th>计数一致 ↑</th><th>偏差 ≤ 1 ↑</th><th>圆心 F1 ↑</th><th>外框 F1 ↑</th><th>误检 ↓</th><th>漏检 ↓</th><th>预测总数</th></tr></thead>
+      <tbody id="scores"></tbody>
+    </table>
+  </div>
+  <p class="note" id="guide"></p>
+  <details id="sources">
+    <summary>按原图查看误差与测试折</summary>
+    <p>MAE 为当前照片每格的平均绝对计数误差。右侧列出该照片各点位所属的测试折。点击原图编号可复核这张图。</p>
+    <div class="scroll" id="byPhotoScroll"><table>
+      <thead><tr><th>原图</th><th>格数</th><th>人工圈</th><th>A · MAE</th><th>B · MAE</th><th>计数不同</th><th>A · 测试折</th><th>B · 测试折</th></tr></thead>
+      <tbody id="byPhoto"></tbody>
+    </table></div>
+  </details>
+  <details id="folds">
+    <summary>按测试折查看结果</summary>
+    <p>每行只统计当前分组在该测试折的点位。两套方案的同号折可能含不同的点位，点击折号可逐格核对。</p>
+    <div class="scroll"><table>
+      <thead><tr><th>划分方式</th><th>测试折</th><th>原图数</th><th>格数</th><th>人工圈</th><th>计数 MAE</th><th>计数一致</th><th>圆心 F1</th><th>误检</th><th>漏检</th></tr></thead>
+      <tbody id="byFold"></tbody>
+    </table></div>
+  </details>
+</section>
+<section id="review" aria-labelledby="reviewHeading">
+  <div class="flex spread">
+    <h2 id="reviewHeading">逐格复核</h2>
+    <div class="legend">
+      <label><input id="gt" type="checkbox" checked><span class="key human"></span>人工圈</label>
+      <label><input id="det" type="checkbox" checked><span class="key"></span>预测圈</label>
+    </div>
+  </div>
+  <div class="control">
+    <select id="source" aria-label="原图"></select>
+    <select id="fold" aria-label="测试折"></select>
+    <select id="filter" aria-label="筛选">
+      <option value="all">全部点位</option>
+      <option value="diff">A 与 B 计数不同</option>
+      <option value="matching">计数相同但匹配数不同</option>
+      <option value="wrongA">A 计数有误</option>
+      <option value="wrong">B 计数有误</option>
+      <option value="better">B 计数更准</option>
+      <option value="worse">A 计数更准</option>
+      <option value="miss">B 有误检或漏检</option>
+      <option value="cancel">B 计数一致但有漏检</option>
+      <option value="blank">人工标空</option>
+    </select>
+    <input type="search" id="search" aria-label="搜索点位" placeholder="搜索 H30 或 R1C4" autocomplete="off">
+    <div class="nav">
+      <button id="prev" aria-label="上一格">←</button>
+      <select id="tile" aria-label="点位"></select><span id="index"></span>
+      <button id="next" aria-label="下一格">→</button>
+    </div>
+  </div>
+  <div class="headline flex spread" id="headline" aria-live="polite">
+    <div class="flex"><span id="title"></span><strong id="manual"></strong></div>
+    <span id="delta"></span>
+  </div>
+  <div id="cards"></div>
+  <div id="empty" hidden>没有符合筛选条件的点位。<button class="short" id="reset">重置筛选</button></div>
+  <div class="footer flex spread">
+    <p class="note">两侧使用同一张原图。按 ← → 切换点位。</p>
+    <button class="short" id="toggle" aria-pressed="false">仅看原图</button>
+  </div>
+</section>
+<details id="methods">
+  <summary>数据划分、计分方法与局限</summary>
+  <p id="partitions"></p>
+  <p>每次用其中三折训练、一折验证、余下一折测试，轮换五次。每格展示的是该格作为测试数据时得到的预测，称为折外预测。汇总时每格只用一次。A 与 B 的测试折号属于各自的划分，不能按同号折直接配对。</p>
+  <p>同图点位可能共享背景、曝光和成像条件。因此，按单格划分得到的指标不能直接用来推断模型在新照片上的表现。评估跨照片表现请参考 A。</p>
+  <p>MAE 是每格预测数量与人工计数之差的绝对值取平均。计数一致只要求数量相同，误检与漏检可能恰好抵消。筛选“B 计数一致但有漏检”可单独查看这些点位。</p>
+  <p>圆心按距离一对一匹配，容差取 2 像素与人工半径 75% 中的较大值。误检和漏检按圆心匹配统计。外框另按圆的外接正方形一对一匹配，交并比至少为 0.5。两项 F1 均按当前分组的匹配总数计算。</p>
+  <p>人工圈不能提供逐像素边界真值。本页仅对照单格定位和计数，无法据此判断整板定位、连片判别、显色等级或跨设备泛化表现。还需用新的原图独立验证。</p>
+</details>
+</main>
+<script>
+const data = __REPORT_DATA__;
+const $ = id => document.getElementById(id);
+const keys = Object.keys(data.names);
+let split = 'all', selected = null, list = [], bare = false;
+for (const k of Object.keys(data.labels)) {
+  data[k].rows = data[k].ids.map(name => data.items[name]);
+  data[k].summary = Object.fromEntries(keys.map(key => [key, aggregate(data[k].rows, key)]));
+}
+function fillOptions(select, entries) {
+  select.replaceChildren(...entries.map(([value, title]) => new Option(title, value)));
+}
+function percent(value) {
+  return value == null ? '—' : (100 * value).toFixed(2) + '%';
+}
+function error(row, model) {
+  return Math.abs(row.gt.length - row.methods[model].circles.length);
+}
+for (const [key, title] of Object.entries(data.labels)) {
+  const button = document.createElement('button');
+  button.id = key;
+  button.textContent = title;
+  button.onclick = () => {
+    if (key === split) return;
+    split = key;
+    summary();
+  };
+  $('sets').append(button);
+}
+const sides = {A: 'photo', B: 'tile'};
+const tag = {photo: 'A', tile: 'B'};
+for (const [id, key] of Object.entries(sides)) {
+  $('cards').insertAdjacentHTML('beforeend', `
+    <article id="${id}" data-method="${key}">
+      <div class="pair">
+        <span class="ab">${id}</span><strong>${data.names[key]}</strong>
+        <span class="fold" id="fold${id}"></span>
+      </div>
+      <div class="stage"><div class="photo">
+        <img id="im${id}" alt=""><svg id="svg${id}" aria-hidden="true"></svg>
+      </div></div>
+      <div class="detail flex spread" id="info${id}"></div>
+    </article>`);
+}
+function aggregate(rows, key) {
+  let gt = 0, pred = 0, tp = 0, box = 0, sum = 0, exact = 0, within_one = 0;
+  for (const row of rows) {
+    const item = row.methods[key], delta = error(row, key);
+    gt += row.gt.length;
+    pred += item.circles.length;
+    tp += item.tp;
+    box += item.box_tp;
+    sum += delta;
+    if (!delta) exact++;
+    if (delta <= 1) within_one++;
+  }
+  const count = gt + pred;
+  return {
+    gt, pred, tp, exact, within_one, tiles: rows.length, fp: pred - tp, fn: gt - tp,
+    mae: rows.length ? sum / rows.length : null, f1: count ? 2 * tp / count : null,
+    box_f1_at_50: count ? 2 * box / count : null,
+  };
+}
+function different(row) {
+  return row.methods.photo.circles.length !== row.methods.tile.circles.length;
+}
+function reviewLink(value, type, label) {
+  const button = document.createElement('button');
+  button.className = 'short';
+  button.textContent = label;
+  button.dataset[type] = value;
+  button.onclick = () => {
+    resetFilters(type === 'photo' ? value : 'all', type === 'fold' ? value : 'all');
+    $('review').scrollIntoView();
+  };
+  return button;
+}
+function photos(rows, groups) {
+  $('byPhoto').replaceChildren();
+  for (const group of groups) {
+    const tiles = rows.filter(r => r.group === group);
+    const folds = key => [...new Set(tiles.map(r => r.methods[key].fold))].sort().join('、');
+    const a = aggregate(tiles, 'photo'), b = aggregate(tiles, 'tile');
+    const tr = $('byPhoto').insertRow();
+    tr.insertCell().append(reviewLink(group, 'photo', group));
+    for (const value of [tiles.length, a.gt, a.mae.toFixed(3), b.mae.toFixed(3),
+                         tiles.filter(different).length, folds('photo'), folds('tile')]) {
+      tr.insertCell().textContent = value;
+    }
+  }
+}
+function foldScores(rows) {
+  const options = [['all', '全部测试折']];
+  $('byFold').replaceChildren();
+  for (const key of keys) {
+    for (let fold = 1; fold <= 5; fold++) {
+      const tiles = rows.filter(r => r.methods[key].fold === fold);
+      const tr = $('byFold').insertRow(), id = key + '-' + fold;
+      tr.insertCell().textContent = tag[key] + ' · ' + data.names[key];
+      const link = reviewLink(id, 'fold', `第 ${fold} 折`);
+      tr.insertCell().append(link);
+      link.disabled = !tiles.length;
+      if (tiles.length) options.push([id, `${tag[key]} · 第 ${fold} 折`]);
+      const m = aggregate(tiles, key);
+      const counts = [new Set(tiles.map(r => r.group)).size, tiles.length, m.gt];
+      const scores = tiles.length
+        ? [m.mae.toFixed(3), m.exact + ' / ' + m.tiles, percent(m.f1), m.fp, m.fn]
+        : ['—','—','—','—','—'];
+      for (const value of [...counts, ...scores]) tr.insertCell().textContent = value;
+    }
+  }
+  fillOptions($('fold'), options);
+}
+function summary() {
+  const {summary: metrics, rows} = data[split];
+  const a = metrics.photo, b = metrics.tile;
+  const groups = [...new Set(rows.map(x => x.group))].sort();
+  for (const k of Object.keys(data.labels)) $(k).setAttribute('aria-pressed', split === k);
+  $('scope').textContent = `${data.labels[split]}　${groups.length} 张原图 / ${rows.length} 格 / ${a.gt} 个人工圈`;
+  const delta = r => error(r, 'tile') - error(r, 'photo');
+  const better = rows.filter(r => delta(r) < 0).length, worse = rows.filter(r => delta(r) > 0).length;
+  $('summaryText').innerHTML = `
+    <strong>A 按原图　/　B 按单格</strong>
+    <span>计数 MAE　A ${a.mae.toFixed(3)}　B ${b.mae.toFixed(3)}</span>
+    <span>圆心 F1　A ${percent(a.f1)}　B ${percent(b.f1)}</span>
+    <span>计数一致　A ${a.exact} 格　B ${b.exact} 格</span>`;
+  $('finding').textContent = `两种方案在 ${rows.filter(different).length} 格上计数不同。按绝对误差比较，A 在 ${worse} 格更准，B 在 ${better} 格更准，${rows.length - better - worse} 格相同。`;
+  $('guide').textContent = '汇总采用本组全部折外预测，逐格筛选不改变上表。' + ({
+    all: 'H30、H36、示例照片及 F26 均计入总数。',
+    H: `本组包含 H30、H36 的 ${data.H30_H36.rows.length} 格。`,
+    F: '本组包含示例照片（example）及 F26。',
+    H30_H36: '本组已计入 H 系列。两张原图的点位数较少，建议结合逐格图像解读。',
+    F26: 'F26 已计入 F 系列，本轮随其他原图一起参与五折交叉验证。',
+  })[split];
+  $('scores').innerHTML = keys.map(k => {
+    const v = metrics[k];
+    return `<tr data-method="${k}"><td>${tag[k]} · ${data.names[k]}</td>
+      <td>${v.mae.toFixed(3)}</td><td>${v.exact} / ${v.tiles}</td><td>${v.within_one} / ${v.tiles}</td>
+      <td>${percent(v.f1)}</td><td>${percent(v.box_f1_at_50)}</td>
+      <td>${v.fp}</td><td>${v.fn}</td><td>${v.pred}</td></tr>`;
+  }).join('');
+  fillOptions($('source'), [['all', '全部原图'], ...groups.map(v => [v, v])]);
+  photos(rows, groups);
+  foldScores(rows);
+  selected = null;
+  resetFilters();
+}
+function resetFilters(source = 'all', fold = 'all') {
+  $('source').value = source;
+  $('fold').value = fold;
+  $('filter').value = 'all';
+  $('search').value = '';
+  filter();
+}
+function filter() {
+  const source = $('source').value, mode = $('filter').value;
+  const [protocol, fold] = $('fold').value.split('-');
+  const query = $('search').value.toLowerCase().replace(/[\s/]+/g, '');
+  list = data[split].rows.filter(row => {
+    if (source !== 'all' && row.group !== source) return false;
+    if (protocol !== 'all' && row.methods[protocol].fold !== Number(fold)) return false;
+    if (query) {
+      const name = row.name.toLowerCase();
+      const formatted = name.replace('_', 'r').replace('-', 'c');
+      if (!name.includes(query) && !formatted.includes(query)) return false;
+    }
+    const a = row.methods.photo, b = row.methods.tile;
+    const n = row.gt.length, x = a.circles.length, y = b.circles.length;
+    return {
+      all: true, diff: x !== y, matching: x === y && a.tp !== b.tp,
+      wrongA: x !== n, wrong: y !== n, better: Math.abs(n - x) > Math.abs(n - y),
+      worse: Math.abs(n - x) < Math.abs(n - y), miss: b.tp !== y || b.tp !== n,
+      cancel: y === n && b.tp !== n, blank: n === 0
+    }[mode];
+  });
+  fillOptions($('tile'), list.map(x => [x.name, x.name]));
+  show(Math.max(0, list.findIndex(x => x.name === selected)));
+}
+function circles(set, cls, color) {
+  const dash = cls === 'truth' ? 'stroke-dasharray="4 3"' : '';
+  const paths = set.map(([x, y, r]) =>
+    `<circle vector-effect="non-scaling-stroke" stroke-width="2" ${dash} cx="${+x}" cy="${+y}" r="${+r}"/>`
+  ).join('');
+  return `<g class="${cls}" stroke="${color}" fill="none">${paths}</g>`;
+}
+function render(id, row) {
+  const m = row.methods[sides[id]], n = m.circles.length, d = n - row.gt.length;
+  $('fold' + id).textContent = `测试折 ${m.fold} / 5`;
+  const image = $('im' + id), svg = $('svg' + id);
+  image.src = 'data:image/png;base64,' + row.image;
+  image.alt = row.name + ' 原图';
+  svg.setAttribute('viewBox', `0 0 ${row.width} ${row.width}`);
+  svg.innerHTML = circles(m.circles, 'pred', '#ffc13e') + circles(row.gt, 'truth', '#54f3ff');
+  const label = d ? '偏差 ' + (d > 0 ? '+' : '') + d : '计数一致';
+  $('info' + id).innerHTML = `<strong class="${d ? 'off' : ''}">预测 ${n} · ${label}</strong>
+    <span>误检 ${n - m.tp}　漏检 ${row.gt.length - m.tp}</span>`;
+  return Math.abs(d);
+}
+function show(index) {
+  const n = list.length;
+  $('prev').disabled = $('next').disabled = n < 2;
+  $('tile').disabled = $('headline').hidden = $('toggle').disabled = !n;
+  $('empty').hidden = !!n;
+  $('index').textContent = (n ? index + 1 : 0) + ' / ' + n;
+  $('cards').hidden = !n;
+  if (!n) return;
+  const row = list[index];
+  $('tile').value = selected = row.name;
+  const [group, r, c] = selected.split(/[_-]/);
+  $('title').textContent = `${group} / R${r} C${c}`;
+  $('manual').textContent = `人工 ${row.gt.length} 个`;
+  const a = render('A', row), b = render('B', row);
+  $('delta').textContent = a === b ? '两组计数的绝对误差相同' :
+    `${a > b ? 'B' : 'A'} 的绝对误差少 ${Math.abs(a - b)} 个`;
+}
+function layers() {
+  for (const [k, cls] of [['gt', 'hideGT'], ['det', 'hidePred']]) {
+    $('cards').classList.toggle(cls, bare || !$(k).checked);
+  }
+  $('toggle').textContent = bare ? '恢复标记' : '仅看原图';
+  $('toggle').setAttribute('aria-pressed', bare);
+}
+function move(delta) {
+  if (list.length) show(($('tile').selectedIndex + delta + list.length) % list.length);
+}
+$('tile').onchange = () => show($('tile').selectedIndex);
+$('source').onchange = $('filter').onchange = $('fold').onchange = filter;
+$('search').oninput = filter;
+$('reset').onclick = () => resetFilters();
+$('toggle').onclick = () => {
+  if (!$('gt').checked && !$('det').checked) $('gt').checked = $('det').checked = true;
+  bare = !bare;
+  layers();
+};
+for (const k of ['gt', 'det']) $(k).onchange = () => {
+  bare = !$('gt').checked && !$('det').checked;
+  layers();
+};
+$('prev').onclick = () => move(-1);
+$('next').onclick = () => move(1);
+document.addEventListener('keydown', e => {
+  if (e.altKey || e.metaKey || e.ctrlKey || ['SELECT','INPUT'].includes(e.target.tagName)) return;
+  if (['ArrowRight', 'ArrowLeft'].includes(e.key)) {
+    e.preventDefault();
+    move(e.key === 'ArrowRight' ? 1 : -1);
+  }
+});
+const exampleCount = data.F.rows.filter(x => x.group === 'example').length;
+$('partitions').textContent = `全部 ${data.all.rows.length} 格由 H 系列 ${data.H.rows.length} 格和 F 系列 ${data.F.rows.length} 格组成。H 系列含 H30 与 H36 的 ${data.H30_H36.rows.length} 格，F 系列含示例照片（example）的 ${exampleCount} 格及 F26 的 ${data.F26.rows.length} 格。专题分组已计入总数。`;
+summary();
+layers();
+</script></body></html>

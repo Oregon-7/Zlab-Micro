@@ -1,0 +1,38 @@
+{
+  "epoch": 65,
+  "threshold": 0.25,
+  "validation": {
+    "tiles": 28,
+    "gt": 209,
+    "pred": 209,
+    "tp": 199,
+    "fp": 10,
+    "fn": 10,
+    "precision": 0.9521531100478469,
+    "recall": 0.9521531100478469,
+    "f1": 0.9521531100478469,
+    "box_f1_at_50": 0.9330143540669856,
+    "mean_center_px": 0.5420905666932612,
+    "mean_radius_error_px": 0.4091924228625282,
+    "mae": 0.5,
+    "mse": 0.8571428571428571,
+    "rmse": 0.9258200997725514,
+    "exact": 18,
+    "within_one": 25,
+    "blanks": 2,
+    "blanks_with_fp": 0
+  },
+  "sha256": "c38af281a30826807cbc0cc078ba7f9f5522fd3d2995087879be14532a2ad9ec",
+  "excluded": [
+    "F00_2-3",
+    "F00_3-4"
+  ],
+  "seed": 1224,
+  "size": 192,
+  "learning_schedule": 100,
+  "steps": 700,
+  "elapsed_seconds": 55.113520881976,
+  "torch_version": "2.8.0+cu128",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "peak_allocated_mib": 466.62939453125
+}

@@ -1,0 +1,93 @@
+{
+  "all": {
+    "n": 389,
+    "photos": 54,
+    "tile_better": 60,
+    "same": 283,
+    "photo_better": 46,
+    "mae": {
+      "tile_minus_photo": -0.07969151670951158,
+      "paired_photo_percentiles": [
+        -0.2793307029187393,
+        0.08728284921499067
+      ]
+    },
+    "f1": {
+      "tile_minus_photo": 0.005236462089467264,
+      "paired_photo_percentiles": [
+        -0.002462252385713276,
+        0.014911094782742178
+      ]
+    },
+    "exact_rate": {
+      "tile_minus_photo": -0.0025706940874036244,
+      "paired_photo_percentiles": [
+        -0.03846385542168683,
+        0.03476102109771996
+      ]
+    }
+  },
+  "H": {
+    "n": 233,
+    "photos": 31,
+    "tile_better": 34,
+    "same": 172,
+    "photo_better": 27,
+    "mae": {
+      "tile_minus_photo": -0.07725321888412018,
+      "paired_photo_percentiles": [
+        -0.39450144857556735,
+        0.1641826080863289
+      ]
+    },
+    "f1": {
+      "tile_minus_photo": 0.006222542208063064,
+      "paired_photo_percentiles": [
+        -0.004657037461267016,
+        0.021149697150845165
+      ]
+    },
+    "exact_rate": {
+      "tile_minus_photo": -0.0042918454935622075,
+      "paired_photo_percentiles": [
+        -0.04054446888749206,
+        0.032863849765258246
+      ]
+    }
+  },
+  "F": {
+    "n": 156,
+    "photos": 23,
+    "tile_better": 26,
+    "same": 111,
+    "photo_better": 19,
+    "mae": {
+      "tile_minus_photo": -0.08333333333333337,
+      "paired_photo_percentiles": [
+        -0.30000000000000004,
+        0.12195121951219512
+      ]
+    },
+    "f1": {
+      "tile_minus_photo": 0.0034382140809613437,
+      "paired_photo_percentiles": [
+        -0.006699696033868899,
+        0.01303137564453827
+      ]
+    },
+    "exact_rate": {
+      "tile_minus_photo": 0.0,
+      "paired_photo_percentiles": [
+        -0.07144024276377224,
+        0.07534246575342463
+      ]
+    }
+  },
+  "H30_H36": {
+    "n": 11,
+    "photos": 2,
+    "tile_better": 0,
+    "same": 6,
+    "photo_better": 5
+  }
+}

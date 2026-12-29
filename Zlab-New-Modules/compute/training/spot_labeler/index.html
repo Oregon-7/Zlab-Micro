@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zlab · 菌落标注</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/label.css">
+<script src="/label.js" defer></script>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14"/><circle cx="11" cy="12" r="3"/><circle cx="20" cy="20" r="4"/><circle cx="21" cy="9" r="1.7"/></svg>Zlab</div>
+  <b class="title" data-i="title">菌落标注</b>
+  <button class="plain" id="sync" role="status" disabled></button>
+  <div class="grow"></div>
+  <button class="plain" id="lang">EN</button>
+  <button id="upload"><i data-icon="up"></i><span data-i="import">导入照片</span></button><input hidden type="file" multiple id="files" accept=".jpg,.jpeg,.png,.webp,.bmp,.tif,.tiff">
+  <button id="export"><i data-icon="down"></i><span data-i="export">导出标注</span><span id="total">0</span></button>
+ </div>
+</header>
+<main class="wrap">
+ <section class="workspace card">
+  <div class="toolrow">
+   <div class="group">
+    <button class="mode" id="draw" aria-pressed="true"><i data-icon="circle"></i><span data-i="draw">画圈</span></button>
+    <button class="mode" id="move" aria-pressed="false"><i data-icon="move"></i><span data-i="pan">平移</span></button>
+   </div>
+   <div class="sep"></div>
+   <button class="icon" id="undo" data-tip="undo"><i data-icon="undo"></i></button>
+   <button class="icon" id="redo" data-tip="redo"><i data-icon="redo"></i></button>
+   <button class="icon" id="remove" data-tip="remove"><i data-icon="delete"></i></button>
+   <button class="icon" id="hide" data-tip="hide" aria-pressed="false"><i data-icon="eye"></i></button>
+   <div class="grow"></div>
+   <button class="icon" id="minus" data-tip="minus"><i data-icon="minus"></i></button>
+   <button id="zoom" class="plain" data-tip="fit">100%</button>
+   <button class="icon" id="plus" data-tip="plus"><i data-icon="plus"></i></button>
+   <button class="icon" id="fit" data-tip="fit"><i data-icon="fit"></i></button>
+  </div>
+  <div class="scene">
+   <canvas id="stage" tabindex="0" data-label="stage" aria-label="圈选菌落"></canvas>
+   <div id="position">—</div>
+   <div id="notice" role="status" hidden></div>
+  </div>
+  <div class="below">
+   <span class="tag" data-i="radius">半径</span>
+   <input type="range" id="radius" data-label="radius" min="1" max="35" value="7" step="0.25">
+   <output id="pixels"></output>
+   <div class="grow"></div>
+   <span class="count"><span data-i="count">本格已圈</span> <strong id="number">0</strong></span>
+  </div>
+ </section>
+ <aside>
+  <section class="card panel">
+   <div class="heading"><h2 data-i="overview">原图定位</h2><span id="photoIndex"></span></div>
+   <div class="selectrow"><button class="icon" data-tip="prevPhoto" id="prevPhoto"><i data-icon="left"></i></button><select id="photo" data-label="choosePhoto" aria-label="选择照片"></select><button class="icon" data-tip="nextPhoto" id="nextPhoto"><i data-icon="right"></i></button></div>
+   <div class="mini"><canvas id="map" data-label="chooseTile" aria-label="选择点位"></canvas></div>
+   <div class="progressHead"><span data-i="confirmed">本图已确认</span><b id="progressLabel">0 / 0</b></div>
+   <progress id="progress" value="0" max="1"></progress>
+   <button id="review" hidden aria-pressed="false"></button>
+  </section>
+  <section class="card panel actions">
+   <div class="heading">
+    <h2 id="address"></h2><span id="status"></span>
+   </div>
+   <div class="pair">
+    <button id="prev"><i data-icon="left"></i><span data-i="prev">上一格</span></button>
+    <button id="next"><span data-i="next">下一格</span><i data-icon="right"></i></button>
+   </div>
+   <button id="done" class="primary"><i data-icon="check"></i><span data-i="done">确认并继续</span><kbd>Enter</kbd></button>
+   <div class="pair">
+    <button id="empty" data-i="emptyButton">标为空白</button>
+    <button id="skip" data-i="skipButton">跳过此格</button>
+   </div>
+  </section>
+ </aside>
+ <div class="tips">
+  <span><i data-icon="mouse"></i><span id="advice" data-i="hint"></span></span>
+  <button id="help" class="plain" data-i="help">操作说明</button>
+ </div>
+</main>
+<dialog id="guide">
+ <h2 data-i="help">操作说明</h2>
+ <div id="instructions"></div>
+ <button class="primary" id="closeHelp" data-i="close">知道了</button>
+</dialog>
+</body>
+</html>

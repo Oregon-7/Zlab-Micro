@@ -1,0 +1,148 @@
+{
+  "policy": {
+    "photos": 21,
+    "shape_matches": 19,
+    "matched": 19,
+    "matched_mean_error": 0.079,
+    "median_seconds": 0.327,
+    "failures": [
+      "F36",
+      "F38"
+    ],
+    "automatic": {
+      "n": 73,
+      "exact": 58,
+      "review": 10,
+      "unlocated": 0,
+      "countable": 31,
+      "counted": 22,
+      "exact_counts": 20,
+      "mae": 0.136,
+      "noncountable": 42,
+      "false_counts": 2,
+      "empty": 19,
+      "empty_correct": 15,
+      "confluent_correct": 23
+    },
+    "reference_grid": {
+      "n": 73,
+      "exact": 58,
+      "review": 11,
+      "unlocated": 0,
+      "countable": 31,
+      "counted": 20,
+      "exact_counts": 19,
+      "mae": 0.05,
+      "noncountable": 42,
+      "false_counts": 1,
+      "empty": 19,
+      "empty_correct": 16,
+      "confluent_correct": 23
+    }
+  },
+  "audit": {
+    "photos": 11,
+    "shape_matches": 11,
+    "matched": 11,
+    "matched_mean_error": 0.039,
+    "median_seconds": 0.261,
+    "failures": [],
+    "automatic": {
+      "n": 48,
+      "exact": 41,
+      "review": 0,
+      "unlocated": 0,
+      "countable": 30,
+      "counted": 30,
+      "exact_counts": 24,
+      "mae": 0.2,
+      "noncountable": 18,
+      "false_counts": 1,
+      "empty": 18,
+      "empty_correct": 17,
+      "confluent_correct": 0
+    },
+    "reference_grid": {
+      "n": 48,
+      "exact": 42,
+      "review": 0,
+      "unlocated": 0,
+      "countable": 30,
+      "counted": 29,
+      "exact_counts": 24,
+      "mae": 0.172,
+      "noncountable": 18,
+      "false_counts": 0,
+      "empty": 18,
+      "empty_correct": 18,
+      "confluent_correct": 0
+    }
+  },
+  "baseline": {
+    "photos": 21,
+    "shape_matches": 12,
+    "matched": 12,
+    "matched_mean_error": 0.0689,
+    "median_seconds": 0.113,
+    "failures": [
+      "F33",
+      "F34",
+      "F35",
+      "F36",
+      "F37",
+      "F38",
+      "S02",
+      "S04",
+      "H40"
+    ],
+    "automatic": {
+      "n": 73,
+      "exact": 50,
+      "review": 13,
+      "unlocated": 9,
+      "countable": 31,
+      "counted": 16,
+      "exact_counts": 16,
+      "mae": 0.0,
+      "noncountable": 42,
+      "false_counts": 0,
+      "empty": 19,
+      "empty_correct": 13,
+      "confluent_correct": 21
+    },
+    "reference_grid": {
+      "n": 73,
+      "exact": 54,
+      "review": 14,
+      "unlocated": 0,
+      "countable": 31,
+      "counted": 17,
+      "exact_counts": 17,
+      "mae": 0.0,
+      "noncountable": 42,
+      "false_counts": 3,
+      "empty": 19,
+      "empty_correct": 16,
+      "confluent_correct": 21
+    }
+  },
+  "synthetic": {
+    "grids": 32,
+    "matched": 32,
+    "cells": {
+      "n": 200,
+      "exact": 171,
+      "review": 4,
+      "unlocated": 0,
+      "countable": 100,
+      "counted": 99,
+      "exact_counts": 92,
+      "mae": 0.091,
+      "noncountable": 100,
+      "false_counts": 0,
+      "empty": 40,
+      "empty_correct": 40,
+      "confluent_correct": 38
+    }
+  }
+}

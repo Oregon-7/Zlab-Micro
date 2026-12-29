@@ -1,0 +1,36 @@
+﻿photo,partition,done,empty,marks,skip,draft,unrecorded,color_pixels,source,member,sha256
+H02,train,14,0,190,0,0,21,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.2 Im4.jpg,84d469521d0b4c1fc9cdf4888b96c2a558f96dde0e95d9c0d5fb05ab5786171c
+H03,val,8,0,104,1,0,23,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.3 Im7.jpg,7483e637ec8124168587735014fa8340127edad8d28028cd1597b9a57b06ff2c
+H04,val,8,0,92,0,0,24,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.4 Im10.jpg,6a03e39ec9963c0045ac0742228f79332cdc770f1daf4d32e4e100ba782cd4c5
+H05,train,8,0,82,0,0,24,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.5 Im13.jpg,13f211fa0a3624b192a4cce15121cef85c6233858fa0bf0c62ad8a5d7f7041b8
+H06,train,7,0,69,1,0,24,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.6 Im16.jpg,702ffe5ee118d691897163df326bf317a7548eca50f8fef2a3b994b456304668
+H07,test,6,0,90,1,0,21,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.7 Im19.jpg,4425363658f8c1ba214a91ed82ceb09761d159835a59ba0cf0224fca66958301
+H08,test,7,0,104,0,0,21,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.8 Im22.jpg,bc829b92b82ddd1d1dce0346afd4e83c824974203bcb58e20142d39b53ef675c
+H09,train,18,0,96,1,0,17,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.9 Im25.jpg,7c2306d0c0751954f09a500999bf21778439a3a7d8c94f915882228cf3bdefa4
+H10,train,16,0,59,0,0,20,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.10 Im30.jpg,8122895df739b1f9fe6df32c08abe143992bd6958c8d1e52f455e264294de8eb
+H11,train,16,0,71,0,0,20,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.11 Im35.jpg,b5a26789767c0580d8695ccd89e4c4dccad7bfbe724a91de957a2bfdfbc194c7
+H12,train,16,0,77,0,0,20,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.12 Im40.jpg,78302a27ef1df26fe75a96c6afda381d1fa033c937e111dcd74afc969d07b9f3
+H13,test,12,0,109,0,0,20,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.13 Im45.jpg,2fc3cb670f5f32ed2ccdaffc1e6e88c04d0afdc8f8700be2c3b16f01d5a92651
+H14,test,9,3,64,4,0,16,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.14 Im49.jpg,9c2967ca88e9cd2ad0dcd4b64fa8178418375d9c299d5de180a630735a8a3067
+H15,val,9,0,136,0,0,27,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.15 Im53.jpg,0803804ddf33d9c5daa53ebbfcff5dd27cf365e1ce0d6d5e3cef16ece1dcbfa3
+H16,val,7,0,95,2,0,27,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.16 Im58.jpg,5078b2631c1aaa00bad0512e7559746f0ae27c9676283076eeac7d1308f9da3a
+H17,train,8,0,95,1,0,27,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.17 Im63.jpg,6bb511346bddeef184d83d4cbdc9a6b8968ea12428bdc86af09ee69db4e591f6
+H18,train,5,2,90,3,0,26,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.18 Im68.jpg,5fa1152efe3ed6e749b3bb9c7507fef47590f798e8f0882e17a0cf03689ce6c0
+H19,train,7,0,111,1,0,24,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.19 Im73.jpg,86402c5bfc3eba9071e2dada632e742e985d3ab2dcbd5828720303201add12be
+H20,train,6,0,93,2,0,24,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.20 Im78.jpg,280b664d8291f76cc6e57e1bed206b924482f99c8e2d2a26e53e04f60ec07363
+H22,train,1,0,28,1,0,30,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.22 Im85.jpg,16e5797c19f93e999023563c584e9506f024450a56f01054b5a105c732320f00
+H23,excluded,0,0,0,7,0,21,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.23 Im88.jpg,dc6775a3a6bbd081c862e4fa0d3bc11fbf29539c1a83a9844bd8bbbd0f51336e
+H24,train,1,0,31,2,0,25,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.24 Im91.jpg,3fcf87cca8ac74950824c08eed52fb9f762e03ad501db968ae023dd5322aba9a
+H25,excluded,0,0,0,8,0,24,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.25 Im94.jpg,b145961fd68367fa49b758727408c2fbda3f347c438dca7769fc361ae2b54c68
+H26,train,3,0,62,0,0,29,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.26 Im97.jpg,1577154bbad6274d6d287dced813d03aec4480221d4592f655c09643d58c6429
+H27,excluded,0,0,0,7,0,21,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.27 Im100.jpg,cdcd579156e3e9ad14ac6c8ca9bc4d391ef1a61b31fc9fc08194593cb79522b3
+H28,val,4,0,79,0,0,24,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.28 Im103.jpg,715d9aad6588a2d3551f413692a8c0519883558dd2659b9414469932aef8fb99
+H29,excluded,0,0,0,0,0,28,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.29 Im106.jpg,140d07681446c59bc247d8d6fa995842ce93cf2a4e5603c245c122b83328ccd2
+H31,excluded,0,0,0,5,0,15,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.31 Im113.jpg,9b08369a54fefa0eb88f402babc5e957b4c3a2d90fb4d4e3c304b48501a0faa6
+H32,test,5,0,103,0,0,15,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.32 Im119.jpg,6b90bd2eb852c82810d4dfae48376919051967993b5855ed5a4a6e54bbd63cd3
+H33,train,4,0,88,1,0,15,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.33 Im128.jpg,63ae33f228fbf978751b5bad674c8a2ec462796aa29ae6972ea3e6fe2dc3f432
+H34,train,1,0,21,2,0,13,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.34 Im134.jpg,e53784cd531316c424e7b8b62f96d9d239262dfac20518efc5a916d61c78d6b5
+H35,train,1,0,16,2,0,21,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.35 Im139.jpg,78b9080faeddd5509b27d3b6390fca681fad55932c5a8a90cb285841e666be24
+H37,val,3,2,40,2,0,17,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.37 Im143.jpg,08e644b51253258eae758e8c26405d0f38443085c12ea74dd740c7217e5c1065
+H38,train,5,0,70,0,0,19,0,https://doi.org/10.17632/mbf5df4k6r.1,SpotAssays_Huetal_2025.pdf p.38 Im146.jpg,83ffe29bdf4dfb94bb9f6e896bb83d3e8f3955cdfa65e92bc35f531f67bb060d
+F26,extra,7,0,99,0,0,13,2068701,https://doi.org/10.6084/m9.figshare.12673253,Spot_plate_assay/Lager/6_Lager-i-j-k-l_EtOH_6.JPG,c7dc590ff2a094bf7a9cc2742d56451c4e87f0fc0a16d8caa3c596908df183e6

@@ -1,0 +1,30 @@
+{
+  "mode": "uniform",
+  "epoch": 75,
+  "threshold": 0.5499999999999999,
+  "parameters": 363321,
+  "validation": {
+    "tiles": 69,
+    "gt": 755,
+    "pred": 731,
+    "tp": 715,
+    "fp": 16,
+    "fn": 40,
+    "precision": 0.9781121751025992,
+    "recall": 0.9470198675496688,
+    "f1": 0.9623149394347241,
+    "box_f1_at_50": 0.9434724091520862,
+    "mean_center_px": 0.8409750388755001,
+    "mean_radius_error_px": 0.5162869783003569,
+    "mae": 0.5797101449275363,
+    "mse": 1.0434782608695652,
+    "rmse": 1.0215078369104984,
+    "exact": 42,
+    "within_one": 59,
+    "blanks": 4,
+    "blanks_with_fp": 0
+  },
+  "score": 1.1405746386564457,
+  "sha256": "b050cc8676d965cd78279d904aa8be73b35bf3bc41abd34c4cd9ca89a7dcd6b9",
+  "seed": 1228
+}

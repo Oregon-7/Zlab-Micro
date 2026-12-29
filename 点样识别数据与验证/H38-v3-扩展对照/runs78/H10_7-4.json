@@ -1,0 +1,1 @@
+{"name": "H10_7-4", "group": "H10", "gt": 1, "pred": 1, "tp": 1, "box_tp": 1, "abs_error": 0, "circles": [[46.0, 65.0, 11.495100021362305, 1.0]], "ms": 57.04939999850467, "components": 1, "no_candidate": 0, "outside": 0}

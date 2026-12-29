@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>ZLab · X-Gal 显色标注</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f8;color:#17323e;font:14px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1240px;padding:26px;margin:auto}
+h1,h2,p{margin:0}h1{font-size:26px}h2{font-size:16px}small{color:#106c63;font-weight:700;letter-spacing:2px}
+header,.row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:space-between}header{margin-bottom:18px}
+button{padding:8px 13px;border-radius:8px;color:#22414e;cursor:pointer;font:inherit;background:white;border:1px solid #cedcdf}
+button:hover{border-color:#187969;background:#ecf7f5}button:disabled{opacity:.45;cursor:default}button.primary{background:#087264;color:white;border:1px solid #087264}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 286px;gap:18px}
+section,aside{background:white;border:1px solid #d8e3e5;border-radius:13px;overflow:hidden;min-width:0}aside,.bar{padding:16px}
+#filename{max-width:74%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+#desk{background:#142931;min-height:460px;display:grid;place-items:center;grid-template-columns:minmax(0,1fr)}
+#hint{color:#c6d7db;text-align:center;padding:20px}#hint strong{display:block;color:white;font-size:18px;margin-bottom:6px}
+canvas{max-height:73vh;max-width:100%;height:auto;touch-action:none;cursor:crosshair;display:block}
+.muted,#msg{color:#536e78;font-size:13px}#msg{padding:12px 16px}#msg.warn{color:#9e412b}#actions{display:grid;gap:8px;margin:14px 0}
+#actions button,#list button{text-align:left;display:flex;align-items:center;gap:9px}
+#actions button[aria-pressed=true],#list button.active{background:#e2f4ef;border-color:#087264;font-weight:600}
+i{width:14px;height:14px;border-radius:4px;background:var(--c);border:1px solid #17323e44;display:inline-block}
+kbd{margin-left:auto;font:13px monospace;color:#556977}#list{display:grid;gap:4px;max-height:240px;overflow:auto;margin-top:10px}#list button{padding:5px 8px}
+#list button span{margin-left:auto}#list .active{outline:none}hr{border:0;border-bottom:1px solid #e0e9ec;margin:15px 0}
+#count{font-weight:700;font-size:12px;color:#076b62}footer{margin:16px 0;color:#506b76;font-size:13px}[hidden]{display:none!important}
+@media(max-width:800px){main{padding:12px}.layout{grid-template-columns:1fr}#desk{min-height:240px}#actions{grid-template-columns:1fr 1fr}header{gap:13px}}
+</style></head><body>
+<main><header><div><small>ZLAB &nbsp; / &nbsp; LOCAL</small><h1>X-Gal 显色标注</h1></div>
+<div class="row"><input type="file" accept="image/png,image/jpeg,image/webp" id="file" hidden><button id="open">打开彩色原图</button>
+<input type="file" id="json" accept=".json" hidden><button id="load" disabled>导入标注</button><button id="save" class="primary" disabled>导出 JSON ↓</button></div></header>
+<div class="layout"><section><div class="bar row"><span id="filename">尚未载入图片</span><button id="hide" disabled>隐藏框线</button></div>
+<div id="desk"><div id="hint"><strong>打开一张彩色照片开始标注</strong>支持 PNG、JPEG 或 WebP<br>图片仅在本机读取</div><canvas id="pic" hidden></canvas></div><p id="msg" role="status">先拖出一个矩形，再选择显色等级。每个矩形只包含一个待评区域。</p></section>
+<aside><div class="row"><h2 id="heading">显色等级</h2><span id="count">0 个区域</span></div>
+<div id="actions"></div><div class="row"><button id="whole" disabled>选中整图</button><button id="remove" disabled>删除选区</button></div>
+<hr><h2>已标区域</h2><p class="muted">点击列表可修改等级。按 Esc 取消选择。</p><div id="list"></div></aside></div>
+<footer>本页记录可见颜色，不推断蛋白互作。等级为初版建议。导出内容包括原图校验值、矩形坐标和标签，不含图片。请将原图与 JSON 一起保留。未框选区域和「无法判断」均不提供训练标签。</footer></main>
+<script>
+const $=id=>document.getElementById(id),cn=$("pic"),ctx=cn.getContext("2d");
+const labels=["未标记","未见蓝色","浅蓝色","明显蓝色","无法判断"],keys=["","no_blue","faint_blue","clear_blue","unsure"],colors=["#ffe365","#f2f4fb","#70d6fc","#3061ea","#f49b59"];
+let photo=null,meta=null,rows=[],pick=-1,start=null,temp=null,visible=true,dirty=false;
+const say=(t,w=false)=>{$('msg').textContent=t;$('msg').className=w?'warn':''};
+const ok=()=>!dirty||confirm('当前修改尚未导出，确定放弃这些修改吗？');
+const chip=n=>'<i style="--c:'+colors[n]+'"></i>';
+for(let n=1;n<=4;n++){
+ const btn=document.createElement('button');btn.id='grade'+n;btn.innerHTML=chip(n)+labels[n]+'<kbd>'+n+'</kbd>';btn.onclick=()=>grade(n);$('actions').append(btn);
+}
+function grade(n){if(!rows[pick])return;rows[pick].grade=keys[n];dirty=true;refresh();say('已标记第 '+(pick+1)+' 个区域。可直接拖框标记下一个。')}
+function draw(){
+ if(!photo)return;
+ ctx.drawImage(photo,0,0);if(!visible)return;
+ const scale=cn.width/Math.max(1,cn.getBoundingClientRect().width);
+ function rect(b,n,i){
+  const [x,y,r,d]=b;ctx.lineWidth=(i===pick?3:2)*scale;ctx.strokeStyle=colors[n];ctx.setLineDash(i===pick?[]:[5*scale,3*scale]);ctx.strokeRect(x,y,r-x,d-y);
+  if(i<0)return;
+  const w=(i>98?34:25)*scale,h=18*scale,top=y>=h?y-h:y;
+  ctx.fillStyle=colors[n];ctx.fillRect(x,top,w,h);ctx.fillStyle=n===3?'white':'#132b36';ctx.font='bold '+(12*scale)+'px sans-serif';ctx.fillText(i+1,x+4*scale,top+13*scale);
+ }
+ rows.forEach((v,i)=>rect(v.box,keys.indexOf(v.grade),i));if(temp)rect(temp,0,-1);
+}
+function refresh(){
+ $('count').textContent=rows.filter(r=>r.grade).length+' / '+rows.length+' 已标';
+ $('heading').textContent=pick<0?'显色等级':'区域 '+(pick+1);
+ $('save').disabled=!photo||!rows.length||rows.some(r=>!r.grade);
+ $('remove').disabled=pick<0;$('whole').disabled=!photo||rows.length>0;
+ $('hide').textContent=visible?'隐藏框线':'显示框线';$('hide').disabled=$('load').disabled=!photo;
+ for(let n=1;n<=4;n++){const b=$('grade'+n);b.disabled=pick<0;b.setAttribute('aria-pressed',rows[pick]?.grade===keys[n])}
+ $('list').replaceChildren();
+ rows.forEach((r,i)=>{let n=keys.indexOf(r.grade),b=document.createElement('button');b.innerHTML=chip(n)+'区域 '+(i+1)+'<span>'+labels[n]+'</span>';b.onclick=()=>{pick=i;visible=true;refresh()};if(i===pick)b.className='active';$('list').append(b)});
+ draw();
+}
+function add(box){
+ if(rows.some(r=>r.box.every((v,i)=>v===box[i])))return say('这个区域已存在。',true);
+ rows.push({box,grade:''});dirty=true;pick=rows.length-1;visible=true;refresh();$('list').scrollTop=$('list').scrollHeight;say('请选择显色等级，或按键盘 1–4。')
+}
+function point(e){
+ let r=cn.getBoundingClientRect();return [Math.min(cn.width,Math.max(0,Math.round((e.clientX-r.left)/r.width*cn.width))),Math.min(cn.height,Math.max(0,Math.round((e.clientY-r.top)/r.height*cn.height)))];
+}
+cn.onpointerdown=e=>{if(e.button!==0||!visible||start)return;start=point(e);cn.setPointerCapture(e.pointerId)};
+cn.onpointermove=e=>{if(!start)return;const [x,y]=point(e),[a,b]=start;temp=[Math.min(x,a),Math.min(y,b),Math.max(x,a),Math.max(y,b)];draw()};
+cn.onpointerup=e=>{
+ if(!start)return;cn.onpointermove(e);let box=temp;start=temp=null;
+ if(box[2]-box[0]<4||box[3]-box[1]<4){pick=rows.findLastIndex(({box:[x,y,r,d]})=>box[0]>=x&&box[0]<r&&box[1]>=y&&box[1]<d);refresh();return}
+ add(box);draw()
+};
+cn.onpointercancel=()=>{start=temp=null;draw()};
+$('whole').onclick=()=>add([0,0,cn.width,cn.height]);
+$('hide').onclick=()=>{visible=!visible;refresh()};
+$('remove').onclick=()=>{if(pick<0)return;rows.splice(pick,1);pick=-1;dirty=true;refresh();say('已删除选区。')};
+$('open').onclick=()=>$('file').click();
+$('file').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f||!ok())return;
+ try{
+  const raw=await f.arrayBuffer(),sha=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",raw)),x=>x.toString(16).padStart(2,'0')).join('');
+  const bitmap=await createImageBitmap(f,{imageOrientation:'from-image'});
+  if(bitmap.width*bitmap.height>36000000){bitmap.close();throw Error('请使用不超过 3600 万像素的图片。')}
+  photo?.close();photo=bitmap;cn.width=photo.width;cn.height=photo.height;cn.style.width='min(100%, '+(73*cn.width/cn.height)+'vh)';cn.hidden=false;$('hint').hidden=true;
+  meta={schema:'zlab-visual-blue/1',file:f.name,sha256:sha,width:cn.width,height:cn.height};$('filename').textContent=f.name+' · '+cn.width+' × '+cn.height;
+  rows=[];pick=-1;dirty=false;visible=true;refresh();
+  let a=ctx.getImageData(0,0,cn.width,cn.height).data,color=false;
+  for(let i=0;i<a.length;i+=4)if(a[i]!==a[i+1]||a[i]!==a[i+2]){color=true;break}
+  if(!color){photo.close();photo=null;meta=null;cn.hidden=true;$('hint').hidden=false;$('filename').textContent='需要彩色原图';refresh();say('这张图是灰度图，无法用于显色标注。',true);return}
+  say('拖框选择待评区域。单点裁图可直接选择整图。');
+ }catch(err){say('无法载入图片。'+err.message,true)}
+};
+$('save').onclick=()=>{
+ if($('save').disabled)return;
+ const blob=new Blob([JSON.stringify({...meta,regions:rows},null,2)],{type:'application/json'});
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=meta.file+'.blue.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);dirty=false;say('已请求下载，请将 JSON 和对应原图一起保留。')
+};
+$('load').onclick=()=>$('json').click();
+$('json').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f||!ok())return;
+ try{
+  const doc=JSON.parse(await f.text());
+  if(!['schema','sha256','width','height'].every(k=>doc[k]===meta[k])||!Array.isArray(doc.regions))throw Error();
+  const next=doc.regions.map(r=>{
+   const b=r.box;
+   if(!Array.isArray(b)||b.length!==4||!b.every(Number.isInteger)||!(b[0]>=0&&b[1]>=0&&b[2]<=cn.width&&b[3]<=cn.height&&b[0]<b[2]&&b[1]<b[3])||keys.indexOf(r.grade)<1)throw Error();
+   return {box:b,grade:r.grade}
+  });
+  rows=next;pick=-1;visible=true;dirty=false;refresh();say('已恢复 '+rows.length+' 处显色标注。')
+ }catch{say('标注格式错误或与原图校验值不符。',true)}
+};
+window.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(/^[1-4]$/.test(e.key))grade(+e.key);if(e.key==='Escape'){pick=-1;start=temp=null;refresh()}});
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+new ResizeObserver(draw).observe(cn);refresh();
+</script></body></html>

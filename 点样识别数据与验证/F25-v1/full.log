@@ -1,0 +1,12 @@
+GPU GPU-7696fc08-9911-bb03-147d-557bb0eb68e9 NVIDIA RTX PRO 6000 Blackwell Server Edition 2.8.0+cu128 12.8
+data c38af281a30826807cbc0cc078ba7f9f5522fd3d2995087879be14532a2ad9ec tiles Counter({'train': 83, 'test': 38, 'val': 28})
+parameters 359787
+epoch=1 loss=1.9021
+epoch=10 loss=0.7246
+epoch=20 loss=0.5165
+epoch=30 loss=0.4525
+epoch=40 loss=0.4229
+epoch=50 loss=0.4133
+/workspace/zlab-spot/f25-v1/train.py:394: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(
+FINISHED full seconds=52.96 peak_MiB=466.6

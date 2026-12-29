@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZLab · 78 格单折测试 · 菌落计数</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f8;color:#172e36;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}main{max-width:1300px;margin:auto;padding:30px 24px}h1{margin:5px 0;font-size:clamp(23px,3vw,31px);letter-spacing:.03em}p{margin:6px 0;color:#4b626c}.label{font:700 12px/1.5 Consolas,monospace;color:#00685b;letter-spacing:.14em}.bar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:16px 0}section{padding:18px 22px;border:1px solid #dbe4e8;border-radius:15px;background:white;margin:18px 0}a{color:#076958;text-underline-offset:3px}button,select{font:inherit;border:1px solid #c9d6dc;border-radius:8px;color:inherit;background:white;padding:6px 12px;cursor:pointer}button:hover,select:hover{border-color:#066958}button[aria-pressed=true]{background:#08685c;color:white;border-color:#08685c}.spacer{flex:1}.thin{font-size:13px;color:#526974}.scroll{overflow-x:auto}table{width:100%;font-size:14px;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:10px 12px;border-bottom:1px solid #e0e8eb}th:first-child,td:first-child{text-align:left}th{font-size:13px;color:#526974}tbody tr:first-child{background:#ecf7f4;color:#075a50;font-weight:650}#panels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.view{border-radius:9px;overflow:hidden;background:#f2f5f6}.name,.detail{padding:8px 10px;font-size:13px;font-weight:600}.name{white-space:nowrap}.detail{font-weight:400;font-size:14px}.img{position:relative;aspect-ratio:1;background:#13222a}.img img,svg{width:100%;height:100%;position:absolute;inset:0}svg{fill:none;stroke:#51f1d0;stroke-width:1.05}.view:first-child svg{stroke:#ffdd69}.view:first-child{background:#fffae9}.view:nth-child(2){background:#e7f7f1}.error{color:#a34624}label{cursor:pointer}input{accent-color:#08685c}summary{cursor:pointer;font-weight:600}#sel{min-width:122px}.bar h2{font-size:19px;margin:0}#sub{font-variant-numeric:tabular-nums}footer{font-size:13px;color:#506570;margin:16px 0}
+@media(max-width:1110px){#panels{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){main{padding:15px 10px}section{padding:10px}#panels{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bar{gap:6px}.bar .spacer{display:none}.bar h2{width:100%}button,select{font-size:14px;padding:5px 8px}.name{font-size:12px}.detail{font-size:13px}th,td{padding:8px}}
+</style></head><body><main>
+<div class="label">ZLAB &nbsp; / &nbsp; H38-V3 &nbsp; &nbsp; 2026.12.28</div>
+<h1>78 格单折测试 · 菌落计数</h1>
+<p>从 389 格中无放回抽取 78 格作为固定测试集，共 39 张照片、843 个人工圈、5 个空白格。</p>
+<p>本轮只训练一个 H38-v3 模型。剩余 233 格训练、78 格验证。测试格本身全部留出，其中 75 格与训练格来自同一张原图。</p>
+<p class="thin">各方法使用同一份测试清单。下方筛选只切换分组，不重新抽样。SAHI 未取得官方菌落权重，未参评。</p>
+<section>
+<div class="bar" id="tabs"></div>
+<div class="scroll"><table><thead><tr><th>模型</th><th>每格平均绝对误差</th><th>计数一致</th><th>相差 ≤ 1</th><th>圆心 F1</th><th>误检</th><th>漏检</th><th>预测总数</th><th>毫秒 / 格</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="thin" id="summary"></p>
+</section>
+<section>
+<div class="bar"><h2>逐格核对</h2>
+<select aria-label="筛选" id="filter"><option value="all">全部点位</option><option value="change">模型间计数不同</option><option value="local">H38 计数有误</option><option value="external">至少一种外部方法更准</option><option value="mc">MCount 比 H38 更准</option><option value="ours">H38 比 MCount 更准</option></select>
+<span class="spacer"></span><button id="prev" aria-label="上一格">←</button><select id="sel" aria-label="选择点位"></select><button id="next" aria-label="下一格">→</button><span class="thin" id="sub"></span>
+</div>
+<div id="panels"></div>
+<div class="bar"><label><input id="hide" type="checkbox"> 隐藏圈标</label><span class="thin">黄圈为人工标注，绿圈为预测。正数表示多计，负数表示少计。方向键可切换点位。</span></div>
+</section>
+<section><details><summary>如何解读本次比较</summary>
+<p>同一格的人工圈与预测中心一对一匹配，容差取 2 像素与人工半径 75% 中的较大值。F1 表示定位表现。即使两个模型计数相同，也可能漏掉不同目标。没有人工目标的空白组只看误报。</p>
+<p>抽样种子为 7806187060190868543。测试格没有用于本轮模型的训练、验证或选阈值。部分原图同时提供训练格和测试格，结果适用于单格留出，不能视为独立新照片盲测。历史版本使用过这批图库。</p>
+<p>MCount 按官方单图示例的默认参数计数，通过官方样例的 22 个计数核验。大规模整数规划采用等价的 HiGHS 求解，圈的位置和半径取自入选的候选圆。其余三款外部方法使用 colonycount v0.1.0 官方阈值与原像素尺度，向右下补零，跳过整皿定位。检测框取宽高均值作直径。</p>
+<p>所有推理均在本机 CPU 完成，神经网络使用四线程 ONNX Runtime，MCount 使用 OpenCV 和整数规划求解器，表中时间为单格推理和前后处理的中位数，排除文件读取和模型加载。较小裁图只占外部模型输入画布的一部分。结果无法代表各模型在整皿照片上的能力，或经过相同训练后的架构差距。</p>
+</details></section>
+<footer><a href="test.csv">固定测试清单</a>　<a href="https://github.com/hyu-kim/mcount">MCount</a>　<a href="counts.csv">逐格明细</a>　<a href="metrics.csv">分组指标</a>　<a href="paired.csv">配对比较</a>　<a href="https://huggingface.co/rafai-azz/colonycount-public">colonycount 模型卡</a> · CC BY 4.0 · <a href="https://doi.org/10.6084/m9.figshare.22022540.v3">Solymosi &amp; Nagy</a> / <a href="https://doi.org/10.5281/zenodo.18256864">Du</a></footer>
+</main>
+<script>
+const data=__DATA__, $=s=>document.getElementById(s);
+const names=['人工标注','H38-v3','MCount','YOLOX-Tiny','RF-DETR Nano','YOLOX-M'];
+const titles=['全部','H 系列','F 系列与示例','H30 + H36','空白格'];
+let group='all', subset=[],at=0;
+const keys=Object.keys(data.groups);
+keys.forEach((k,i)=>{const b=document.createElement('button');b.textContent=titles[i];b.onclick=()=>switchTo(k);$('tabs').append(b)});
+function switchTo(k){
+ group=k;[...$('tabs').children].forEach((e,i)=>e.setAttribute('aria-pressed',String(keys[i]===k)));
+ const rows=data.stats.filter(r=>r.group===k);
+ $('results').replaceChildren();
+ rows.forEach((r,i)=>{
+ const tr=$('results').insertRow();
+ [names[i+1],r.mae.toFixed(3),r.exact+' / '+r.n,r.within_one+' / '+r.n,r.manual?(100*r.center_f1).toFixed(2)+'%':'—',r.fp,r.fn,r.predicted,r.cpu_ms_median.toFixed(1)].forEach(v=>tr.insertCell().textContent=v);
+ });
+ $('summary').textContent=rows[0].n+' 格，共 '+rows[0].manual+' 个人工圈。每格误差越小越好。耗时为本机 CPU 中位数。';
+ $('filter').value='all';update();
+}
+function update(){
+ const ids=new Set(data.groups[group]),kind=$('filter').value;
+ subset=data.items.filter(r=>{
+ if(!ids.has(r.id))return false;
+ const [ref,a,...b]=r.marks.map(x=>x.length);
+ return kind==='all'||(kind==='mc'&&Math.abs(b[0]-ref)<Math.abs(a-ref))||(kind==='ours'&&Math.abs(b[0]-ref)>Math.abs(a-ref))||(kind==='local'&&ref!==a)||(kind==='external'&&b.some(v=>Math.abs(v-ref)<Math.abs(a-ref)))||(kind==='change'&&b.some(v=>v!==a));
+ });
+ $('sel').replaceChildren(...subset.map((r,i)=>new Option(r.id,i)));
+ show(0);
+}
+function show(i){
+ const n=subset.length;
+ $('prev').disabled=$('next').disabled=$('sel').disabled=n===0;
+ if(!n){$('panels').textContent='没有符合条件的点位';$('sub').textContent='0 / 0';return}
+ at=(i+n)%n;$('sel').selectedIndex=at;$('sub').textContent=(at+1)+' / '+n;
+ const r=subset[at],gt=r.marks[0].length;
+ $('panels').innerHTML=r.marks.map((marks,k)=>{
+ const diff=marks.length-gt;
+ const rings=$('hide').checked?'':marks.map(([x,y,z])=>'<circle cx="'+x+'" cy="'+y+'" r="'+z+'"/>').join('');
+ return '<div class="view"><div class="name">'+names[k]+'</div><div class="img"><img alt="'+names[k]+'" src="data:image/png;base64,'+r.image+'"><svg viewBox="0 0 '+r.w+' '+r.w+'">'+rings+'</svg></div><div class="detail"><b>'+marks.length+'</b> 个　'+(k?(diff?'<span class="error">'+(diff>0?'+':'')+diff+'</span>':'一致'):'')+'</div></div>'
+ }).join('');
+}
+$('hide').onchange=()=>show(at);$('filter').onchange=update;$('sel').onchange=()=>show($('sel').selectedIndex);
+$('prev').onclick=()=>show(at-1);$('next').onclick=()=>show(at+1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
+switchTo('all');
+</script></body></html>

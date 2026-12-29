@@ -1,0 +1,11 @@
+Frozen 923b05ab360fb69abfefb258fcc9cd4913ceb4c6e0ad0251937c19d7568d3abc one fold, fresh initialization
+START models/random_1 233 78 78
+models/random_1 10 0.9058 1.5 0.275 6.2
+models/random_1 20 0.9466 0.833 0.4 10.3
+models/random_1 30 0.9532 0.744 0.4 14.3
+models/random_1 40 0.9544 0.718 0.45 18.3
+models/random_1 50 0.9539 0.731 0.425 22.3
+models/random_1 60 0.9539 0.731 0.45 26.3
+models/random_1 70 0.9574 0.705 0.45 30.3
+DONE models/random_1 30.3
+ONNX {'sha256': 'ab48b3089f8809e00285af12772931555aa5453c40a2c052a229ce6dc330e9a0', 'max_abs': 5.7220458984375e-06}

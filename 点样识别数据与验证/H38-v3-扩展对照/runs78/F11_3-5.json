@@ -1,0 +1,1 @@
+{"name": "F11_3-5", "group": "F11", "gt": 4, "pred": 1, "tp": 1, "box_tp": 0, "abs_error": 3, "circles": [[60.0, 67.0, 2.865000009536743, 1.0]], "ms": 34.75160000016331, "components": 4, "no_candidate": 3, "outside": 0}

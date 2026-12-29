@@ -1,0 +1,10 @@
+evaluate test 38 295
+u0 threshold 0.25 F1 0.9474 box 0.9270 MAE 0.6053 exact 24 within 33
+u1 threshold 0.25 F1 0.9378 box 0.9210 MAE 0.7105 exact 22 within 33
+u2 threshold 0.2 F1 0.9410 box 0.9241 MAE 0.7105 exact 21 within 33
+raw threshold 0.2 F1 0.9410 box 0.9207 MAE 0.5526 exact 27 within 32
+clean threshold 0.225 F1 0.9440 box 0.9168 MAE 0.6579 exact 23 within 32
+raw_sam threshold 0.2 F1 0.9458 box 0.9220 MAE 0.5263 exact 27 within 33
+clean_sam threshold 0.225 F1 0.9420 box 0.9010 MAE 0.6316 exact 25 within 32
+fusion threshold 0.3 F1 0.9474 box 0.9270 MAE 0.5526 exact 25 within 33
+peak allocated MiB 519.5966796875

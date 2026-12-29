@@ -1,0 +1,7 @@
+{
+  "n": 78,
+  "real_CBC_vs_HiGHS": 51,
+  "same_total": 51,
+  "exhaustive_examples": 60,
+  "test_sha256": "fb46848bb073e566372aa8af75947e7bb77053b6002bc39bf9991447eac7fccc"
+}

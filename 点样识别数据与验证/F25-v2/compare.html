@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>F25 · 菌落识别对照</title>
+<style>
+:root{color-scheme:light;--ink:#172e39;--sub:#59707a;--line:#dae4e5;--accent:#016c64;--tint:#e4f4f0;--warn:#a04426;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}body{margin:0;background:#f3f7f7;color:var(--ink);font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1192px;margin:auto;padding:26px 28px 45px}
+header,.flex,.nav,.control,.legend,.pair,.tabs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.spread,.pair{justify-content:space-between}header{margin-bottom:17px}
+.brand{font:700 12px var(--mono);letter-spacing:1.5px;color:var(--accent)}h1,h2,p{margin:0}h1{font-size:26px;letter-spacing:.4px;margin-top:2px}h2{font-size:17px}
+button,select,a{font:inherit;color:inherit;border-radius:7px;border:1px solid #cfdbde;background:white;padding:7px 12px;cursor:pointer;text-decoration:none;max-width:100%}button:hover,a:hover,select:hover{background:#ebf6f4;border-color:var(--accent)}:focus-visible{outline:3px solid #369fcd;outline-offset:2px}button:disabled{opacity:.4;cursor:default}
+.tabs{border:1px solid #cfdedf;border-radius:9px;padding:3px;gap:2px;background:white}.tabs button{border:0;min-width:110px;background:transparent;padding:7px 14px}.tabs [aria-pressed=true]{background:var(--accent);color:white}
+section{background:white;border:1px solid var(--line);border-radius:13px;padding:18px 20px;margin-bottom:18px}
+.note{color:var(--sub);font-size:13px;line-height:1.7}#summaryText{margin-top:4px;color:#355964}.scroll{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:right;font-size:13px;margin:13px 0 7px}
+th{font-size:12px;color:var(--sub);font-weight:500;background:#f3f7f7}td,th{padding:6px 11px;border-bottom:1px solid #e6edee}td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:white}th:first-child{background:#f3f7f7}tr:hover td{background:#f7fbfb}td.best{font-weight:700;color:var(--accent);background:#edf8f4}
+.pill{display:inline-block;margin-left:8px;font:11px/18px "Microsoft YaHei",sans-serif;background:var(--tint);color:#06615c;padding:0 6px;border-radius:4px}
+#review{padding-bottom:20px}.legend{font-size:13px;gap:15px}.legend label{display:flex;gap:5px;align-items:center;cursor:pointer}.key{height:12px;width:12px;display:inline-block;border-radius:50%;border:2px solid #ec9e07}.key.human{border:2px dashed #0494aa}.key.area{border-radius:2px;background:#c5a2f9;border:1px solid #9863dc}
+input{accent-color:var(--accent);margin:0}.control{padding:14px 0 12px}.nav{margin-left:auto;gap:6px}#index{font-family:var(--mono);min-width:65px;text-align:center}.nav button{padding:6px 11px}#tile{min-width:130px;font-family:var(--mono);font-weight:600}
+.headline{padding:10px 13px;background:#f3f7f7;border:1px solid var(--line);border-radius:8px;margin-bottom:12px}#title{font:700 17px var(--mono)}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}article{border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.pair{padding:11px 12px}.pair select{flex:1;min-width:0;font-weight:600}.ab{font:700 13px var(--mono);color:#036b63;background:#e1f4ee;padding:4px 7px;border-radius:5px}
+.stage{position:relative;display:flex;justify-content:center;background:#101d24}.photo{width:min(100%,396px);aspect-ratio:1;position:relative}
+.photo>*{position:absolute;inset:0;display:block;width:100%;height:100%}.photo canvas{opacity:.52;image-rendering:pixelated}.detail{font-size:13px;color:var(--sub);padding:10px 14px}.detail strong{color:var(--ink);font-size:16px}.detail .off{color:var(--warn)}
+.hideGT .truth,.hidePred .pred,.hideMask canvas{display:none}#review .footer{margin-top:12px}.short{padding:5px 9px;font-size:13px}.links{gap:7px}details{font-size:13px;line-height:1.8;color:var(--sub);margin:12px 2px}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:7px 0}#empty{text-align:center;color:var(--sub);padding:28px}[hidden]{display:none!important}
+@media(max-width:870px){main{padding:17px 14px}section{padding:14px}.nav{margin-left:0}#cards{gap:10px}.pair{padding:8px;gap:6px}.detail{font-size:12px}}
+@media(max-width:660px){main{padding:13px 9px}h1{font-size:22px}section{padding:12px}td,th{padding:6px;font-size:12px}td:first-child,th:first-child{position:static}#cards{grid-template-columns:1fr}.control{gap:6px}.nav{width:100%;justify-content:space-between}#filter{flex:1}.control select{padding:7px}.legend{gap:11px}.tabs{width:100%}.tabs button{flex:1}#tile{flex:1}.pair select{font-size:14px}.headline{gap:5px}.links{width:100%}.links a{flex:1;text-align:center}}
+</style></head>
+<body><main>
+<header><div><div class="brand">ZLAB &nbsp; / &nbsp; F25 · V2</div><h1>菌落识别对照</h1></div>
+<div class="tabs"><button id="test" aria-pressed="true">测试集 · 38 格</button><button id="val" aria-pressed="false">验证集 · 28 格</button></div></header>
+<section><div class="flex spread"><h2 id="scope"></h2><div class="flex links"><a class="short" href="模型指标.csv" download>模型指标 CSV ↓</a><a class="short" href="逐点计数.csv" download>逐点计数 CSV ↓</a></div></div>
+<p id="summaryText"></p>
+<div class="scroll"><table><thead><tr><th>方法</th><th>计数 MAE ↓</th><th>计数一致 ↑</th><th>偏差 ≤ 1 ↑</th><th>圆心 F1 ↑</th><th>外框 F1 ↑</th><th>误检</th><th>漏检</th><th id="speed">CPU 毫秒 / 格 ↓</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="note" id="guide"></p>
+<details id="sources"><summary>按原图查看计数误差</summary>
+<p>各列为该图所有点位的绝对计数误差之和，数值越小越好。点击原图编号可在下方查看对应点位。</p>
+<div class="scroll"><table><thead id="byHead"></thead><tbody id="byPhoto"></tbody></table></div></details></section>
+<section id="review"><div class="flex spread"><h2>逐格复核</h2>
+<div class="legend"><label><input id="gt" type="checkbox" checked><span class="key human"></span>人工圈</label><label><input id="det" type="checkbox" checked><span class="key"></span>预测圈</label><label><input id="mask" type="checkbox" checked><span class="key area"></span>分割区域</label></div></div>
+<div class="control"><select id="source" aria-label="原图"></select><select id="filter" aria-label="筛选"><option value="all">全部点位</option><option value="diff">A 与 B 计数不同</option><option value="wrong">B 计数有误</option><option value="better">B 计数更准</option><option value="worse">A 计数更准</option><option value="miss">B 有误检或漏检</option><option value="blank">人工标空</option></select>
+<div class="nav"><button id="prev" aria-label="上一格">←</button><select id="tile" aria-label="点位"></select><span id="index"></span><button id="next" aria-label="下一格">→</button></div></div>
+<div class="headline flex spread" id="headline"><div class="flex"><span id="title"></span><strong id="manual"></strong></div><span id="delta"></span></div>
+<div id="cards"></div><div id="empty" hidden>没有符合筛选条件的点位。<button class="short" id="reset">显示全部</button></div>
+<div class="footer flex spread"><p class="note">两侧均显示原图。紫色为通过阈值的 MobileSAM 掩膜并集。按 ← → 切换点位。</p><button class="short" id="toggle">仅看原图</button></div></section>
+<details><summary>数据划分、计分方法与局限</summary>
+<p>由 22 张源图得到 151 个已确认点位。沿用上一轮排除项 F00_2-3、F00_3-4，这两格标空但有明显前景。训练集含 13 张图、83 格、874 个圈。验证集含 4 张图、28 格、209 个圈。测试集含 5 张图、38 格、295 个圈。每张照片只属于其中一组。</p>
+<p>验证集用于选择阈值及模型，综合分为圆心 F1 + 0.20 × 外框 F1 − 0.018 × 计数 MAE。测试集复用上一轮留出的 5 张原图，本轮未据此调参。浅绿底表示当前列最优值，计数一致指总数相同，仍可能同时有误检和漏检。</p>
+<p>圆心匹配使用一对一分配，容差为 2 像素和人工半径的 75% 两者中较大者。外框另按圆的外接正方形计算，交并比不低于 0.5 才算匹配。MAE 是每格绝对计数误差的均值。人工圈没有逐像素边界，不能用于验证掩膜精度。</p>
+<p>前处理包含降噪、背景校正与灰度拉伸。MobileSAM 使用冻结权重和 YOLO 检测框，修正置信度和位置，无法为没有候选框的目标补检。报告未评估整板定位、连片判定和跨设备表现。</p>
+</details>
+</main>
+<script>
+const data=__REPORT_DATA__;
+const $=id=>document.getElementById(id);
+const opts=options=>options.map(([key,text])=>'<option value="'+key+'">'+text+'</option>').join('');
+let split='test',selected='F16_4-5',list=[],bare=false;
+const keys=Object.keys(data.names),sides=['A','B'];
+for(const id of sides){
+ $('cards').insertAdjacentHTML('beforeend','<article><div class="pair"><span class="ab">'+id+'</span><select id="'+id+'" aria-label="方案 '+id+'">'+opts(Object.entries(data.names))+'</select></div><div class="stage"><div class="photo"><img id="im'+id+'" alt=""><canvas id="mask'+id+'" width="256" height="256"></canvas><svg id="svg'+id+'" aria-hidden="true"></svg></div></div><div class="detail flex spread" id="info'+id+'"></div></article>');
+ $(id).value=id==='A'?'u0':'raw_sam';$(id).onchange=filter;
+}
+function summary(){
+ const test=split==='test',ds=data[split],m=ds.summary;
+ $('test').setAttribute('aria-pressed',test);$('val').setAttribute('aria-pressed',!test);
+ $('scope').textContent=(test?'测试集':'验证集')+' · '+new Set(ds.rows.map(x=>x.group)).size+' 张原图 / '+ds.rows.length+' 格 / '+m.u0.gt+' 个人工圈';
+ $('summaryText').textContent=test?'原图 YOLO 和加入 MobileSAM 的版本都数对了 27 格。加分割后，38 格的绝对误差总和从 21 降至 20。':'前处理 U-Net 的综合分最高。原图 YOLO 加 MobileSAM 在 F11_1-4 只检出 4 个，人工标注为 13 个。';
+ $('speed').hidden=!test;
+ $('guide').textContent=test?'全部方法的本机 CPU 计数与服务器结果逐格一致。耗时为 4 线程预热后中位数，分割版使用 PyTorch，其余使用 ONNX Runtime。':'模型和阈值在验证集上选定。切换到测试集可查看冻结之后的表现和本机耗时。';
+ $('scores').innerHTML=keys.map(k=>{
+  const v=m[k],td=(field,txt,up=true)=>'<td class="'+(v[field]===(up?Math.max:Math.min)(...keys.map(t=>m[t][field]))?'best':'')+'">'+txt+'</td>';
+  return '<tr><td>'+data.names[k]+(k===data.chosen?'<span class="pill">验证集选定</span>':'')+'</td>'+td('mae',v.mae.toFixed(3),false)+td('exact',v.exact+' / '+v.tiles)+td('within_one',v.within_one+' / '+v.tiles)+td('f1',(100*v.f1).toFixed(2)+'%')+td('box_f1_at_50',(100*v.box_f1_at_50).toFixed(2)+'%')+'<td>'+v.fp+'</td><td>'+v.fn+'</td>'+(test?'<td>'+data.cpu[k].toFixed(1)+'</td>':'')+'</tr>';
+ }).join('');
+ const groups=[...new Set(ds.rows.map(x=>x.group))];
+ $('source').innerHTML=opts([['all','全部原图'],...groups.map(v=>[v,v])]);
+ $('byHead').innerHTML='<tr><th>原图</th><th>格数</th>'+keys.map(k=>'<th>'+data.names[k].replace(' + MobileSAM','<br>+ MobileSAM').replace(' + 前处理','<br>+ 前处理')+'</th>').join('')+'</tr>';
+ $('byPhoto').innerHTML=groups.map(g=>{
+  const rows=ds.rows.filter(r=>r.group===g),sums=keys.map(k=>rows.reduce((n,r)=>n+Math.abs(r.gt.length-r.methods[k].circles.length),0));
+  return '<tr><td><button class="short" data-photo="'+g+'">'+g+'</button></td><td>'+rows.length+'</td>'+sums.map(v=>'<td class="'+(v===Math.min(...sums)?'best':'')+'">'+v+'</td>').join('')+'</tr>';
+ }).join('');
+ $('byPhoto').querySelectorAll('button').forEach(btn=>btn.onclick=()=>{$('source').value=btn.dataset.photo;$('filter').value='all';filter();$('review').scrollIntoView()});
+ $('filter').value='all';selected=test?'F16_4-5':'F11_1-4';filter();
+}
+function filter(){
+ const f=$('filter').value,source=$('source').value;
+ list=data[split].rows.filter(row=>{
+  const a=row.methods[$('A').value],b=row.methods[$('B').value],n=row.gt.length;
+  const x=a.circles.length,y=b.circles.length,ea=Math.abs(n-x),eb=Math.abs(n-y);
+  const match={all:true,diff:x!==y,wrong:y!==n,better:ea>eb,worse:ea<eb,miss:b.tp!==y||b.tp!==n,blank:n===0};
+  return (source==='all'||row.group===source)&&match[f];
+ });
+ $('tile').innerHTML=opts(list.map(x=>[x.name,x.name]));let i=list.findIndex(x=>x.name===selected);show(Math.max(i,0));
+}
+function circles(set,cls,color){
+ const dash=cls==='truth'?'stroke-dasharray="4 3"':'';
+ return '<g class="'+cls+'" stroke="'+color+'" fill="none">'+set.map(([x,y,r])=>'<circle vector-effect="non-scaling-stroke" stroke-width="2" '+dash+' cx="'+x+'" cy="'+y+'" r="'+r+'"/>').join('')+'</g>';
+}
+function render(id,r){
+ const m=r.methods[$(id).value],n=m.circles.length,d=n-r.gt.length,el=$('im'+id);
+ el.src='data:image/png;base64,'+r.image;el.alt=r.name+' 原图';
+ const svg=$('svg'+id);svg.setAttribute('viewBox','0 0 '+r.width+' '+r.width);
+ svg.innerHTML=circles(m.circles,'pred','#ffc13e')+circles(r.gt,'truth','#54f3ff');
+ const cx=$('mask'+id).getContext('2d'),im=cx.createImageData(256,256);
+ if(m.mask)for(let j=0;j<m.mask.length;j+=2)for(let i=m.mask[j];i<m.mask[j+1];i++)im.data.set([188,128,255,255],4*i);
+ cx.putImageData(im,0,0);
+ $('info'+id).innerHTML='<strong class="'+(d?'off':'')+'">预测 '+n+' · '+(d?'偏差 '+(d>0?'+':'')+d:'计数一致')+'</strong><span>误检 '+(n-m.tp)+'　漏检 '+(r.gt.length-m.tp)+'</span>';
+ return Math.abs(d);
+}
+function show(index){
+ const n=list.length;for(const k of ['prev','next'])$(k).disabled=n<2;
+ $('tile').disabled=!n;$('empty').hidden=!!n;$('headline').hidden=!n;
+ $('index').textContent=(n?index+1:0)+' / '+n;
+ $('mask').disabled=!sides.some(k=>$(k).value.endsWith('_sam'));
+ for(const e of document.querySelectorAll('.stage,.detail'))e.hidden=!n;
+ if(!n)return;
+ const r=list[index];selected=r.name;$('tile').value=selected;
+ const [g,a,b]=selected.split(/[_-]/);$('title').textContent=g+' / R'+a+' C'+b;
+ $('manual').textContent='人工 '+r.gt.length+' 个';
+ const x=render('A',r),y=render('B',r);
+ $('delta').textContent=x===y?'两组计数的绝对误差相同':(x>y?'B':'A')+' 的绝对误差少 '+Math.abs(x-y)+' 个';
+}
+function layers(){
+ for(const [k,c] of [['gt','hideGT'],['det','hidePred'],['mask','hideMask']])$('cards').classList.toggle(c,bare||!$(k).checked);
+ $('toggle').textContent=bare?'恢复标记':'仅看原图';
+}
+function move(d){if(list.length)show(($('tile').selectedIndex+d+list.length)%list.length)}
+for(const s of ['test','val'])$(s).onclick=()=>{if(s!==split){split=s;summary()}};
+$('tile').onchange=()=>show($('tile').selectedIndex);
+$('source').onchange=$('filter').onchange=filter;
+$('reset').onclick=()=>{$('source').value=$('filter').value='all';filter()};
+$('toggle').onclick=()=>{bare=!bare;layers()};
+for(const k of ['gt','det','mask'])$(k).onchange=()=>{bare=false;layers()};
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+document.addEventListener('keydown',e=>{if(e.altKey||e.metaKey||e.ctrlKey||e.target.tagName==='SELECT')return;if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}});
+summary();layers();
+</script></body></html>

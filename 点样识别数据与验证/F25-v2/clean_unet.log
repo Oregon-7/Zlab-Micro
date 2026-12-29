@@ -1,0 +1,25 @@
+GPU GPU-7696fc08-9911-bb03-147d-557bb0eb68e9 NVIDIA RTX PRO 6000 Blackwell Server Edition 2.8.0+cu128 12.8
+data c38af281a30826807cbc0cc078ba7f9f5522fd3d2995087879be14532a2ad9ec tiles Counter({'train': 83, 'test': 38, 'val': 28})
+parameters 359787
+epoch=1 loss=2.5558
+epoch=5 loss=1.4768 valF1=0.896 boxF1=0.811 MAE=1.214 t=0.250 elapsed=7.0
+epoch=10 loss=1.2494 valF1=0.896 boxF1=0.825 MAE=1.250 t=0.225 elapsed=9.5
+epoch=15 loss=0.9465 valF1=0.878 boxF1=0.827 MAE=1.357 t=0.325 elapsed=11.9
+epoch=20 loss=0.8219 valF1=0.900 boxF1=0.865 MAE=1.143 t=0.200 elapsed=14.4
+epoch=25 loss=0.7698 valF1=0.919 boxF1=0.889 MAE=1.036 t=0.250 elapsed=16.9
+epoch=30 loss=0.8108 valF1=0.897 boxF1=0.847 MAE=1.250 t=0.200 elapsed=19.4
+epoch=35 loss=0.6063 valF1=0.936 boxF1=0.894 MAE=0.750 t=0.475 elapsed=21.9
+epoch=40 loss=0.5669 valF1=0.948 boxF1=0.762 MAE=0.571 t=0.225 elapsed=24.5
+epoch=45 loss=0.5245 valF1=0.937 boxF1=0.927 MAE=0.714 t=0.250 elapsed=27.1
+epoch=50 loss=0.5039 valF1=0.924 boxF1=0.914 MAE=0.821 t=0.200 elapsed=29.6
+epoch=55 loss=0.4582 valF1=0.950 boxF1=0.931 MAE=0.536 t=0.400 elapsed=32.1
+epoch=60 loss=0.4697 valF1=0.945 boxF1=0.926 MAE=0.607 t=0.250 elapsed=34.6
+epoch=65 loss=0.4724 valF1=0.952 boxF1=0.933 MAE=0.500 t=0.250 elapsed=37.1
+epoch=70 loss=0.4591 valF1=0.942 boxF1=0.913 MAE=0.714 t=0.275 elapsed=39.6
+epoch=75 loss=0.4335 valF1=0.945 boxF1=0.925 MAE=0.607 t=0.350 elapsed=42.2
+epoch=80 loss=0.4292 valF1=0.942 boxF1=0.918 MAE=0.643 t=0.350 elapsed=44.7
+epoch=85 loss=0.4385 valF1=0.947 boxF1=0.928 MAE=0.571 t=0.275 elapsed=47.3
+epoch=90 loss=0.4431 valF1=0.945 boxF1=0.925 MAE=0.607 t=0.325 elapsed=49.8
+epoch=95 loss=0.4211 valF1=0.952 boxF1=0.928 MAE=0.500 t=0.350 elapsed=52.3
+epoch=100 loss=0.4288 valF1=0.947 boxF1=0.928 MAE=0.571 t=0.350 elapsed=54.9
+FINISHED model seconds=55.11 peak_MiB=466.6

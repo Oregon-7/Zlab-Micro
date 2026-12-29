@@ -1,0 +1,10 @@
+# Preserve checksums on Windows, Linux and macOS
+* -text
+*.png binary
+*.sqlite3 binary
+*.zip binary
+*.npz binary
+*.onnx binary
+*.pt binary
+*.html linguist-generated=true
+*.log linguist-generated=true

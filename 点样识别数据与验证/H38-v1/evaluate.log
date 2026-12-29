@@ -1,0 +1,13 @@
+LOCK uniform
+plain val 0.9616677874915938 0.6231884057971014
+plain test 0.9539925965097832 0.6483516483516484
+plain extra 0.9587628865979382 0.5714285714285714
+/workspace/zlab-spot/h38-v1/evaluate.py:38: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(
+uniform val 0.9623149394347241 0.5797101449275363
+uniform test 0.953732912723449 0.6373626373626373
+uniform extra 0.96875 0.8571428571428571
+moe val 0.9626168224299065 0.6376811594202898
+moe test 0.9571129707112971 0.6373626373626373
+moe extra 0.9637305699481865 0.7142857142857143
+VERIFIED

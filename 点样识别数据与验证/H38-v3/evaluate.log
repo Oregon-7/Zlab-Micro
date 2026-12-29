@@ -1,0 +1,13 @@
+/workspace/zlab-spot/h38-v3/evaluate.py:21: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(
+tile_1 78 777 0.95389 0.69231 45
+tile_2 77 811 0.95838 0.75325 41
+tile_3 78 828 0.93998 0.89744 41
+tile_4 78 806 0.94952 0.83333 50
+tile_5 78 805 0.96241 0.64103 51
+photo_1 78 832 0.95694 0.73077 41
+photo_2 78 734 0.95706 0.58974 51
+photo_3 78 829 0.94794 0.80769 43
+photo_4 77 826 0.922 1.36364 45
+photo_5 78 806 0.95394 0.73077 49
+VERIFIED

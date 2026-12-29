@@ -1,0 +1,20 @@
+{
+  "photos": 54,
+  "tiles": 389,
+  "unique_tiles": 389,
+  "same_photo_pairs": 1610,
+  "max_shared_pixels": 0,
+  "max_thumbnail_correlation": 0.8543983731115143,
+  "closest": [
+    "H37_3-3",
+    "H37_3-4"
+  ],
+  "tile": {
+    "test_tiles_with_training_sibling": 384,
+    "total": 389
+  },
+  "photo": {
+    "test_tiles_with_training_sibling": 0,
+    "total": 389
+  }
+}

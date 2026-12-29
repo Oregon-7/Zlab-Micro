@@ -1,0 +1,2648 @@
+[
+ {
+  "id": "F00",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.212,
+    0.256
+   ],
+   [
+    0.616,
+    0.188
+   ],
+   [
+    0.24,
+    0.696
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/ADY/1_ADY-o-a-b-c-d-Glu_30.JPG",
+  "sha256": "857bc78e004e863e30b0d0178c5e43a8046a12cc6ea0f2c8793d4a77de67c1b0",
+  "labels": {
+   "1,5": 7,
+   "2,5": 8,
+   "4,5": 7,
+   "5,5": 6,
+   "1,1": "confluent",
+   "2,1": "confluent",
+   "3,1": "confluent",
+   "4,1": "confluent",
+   "5,1": "confluent"
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F01",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.22,
+    0.256
+   ],
+   [
+    0.62,
+    0.204
+   ],
+   [
+    0.24,
+    0.724
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/ADY/2_ADY-e-f-g-h-i-Glu_30.JPG",
+  "sha256": "25cc0aaaa3bc59ce841847a7c5bf7894cc868f0c2451dd4a5c6f36505a0b6086",
+  "labels": {
+   "1,5": 5,
+   "2,5": 4,
+   "5,5": 3
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F02",
+  "split": "train",
+  "rows": 3,
+  "cols": 5,
+  "anchors": [
+   [
+    0.224,
+    0.296
+   ],
+   [
+    0.628,
+    0.264
+   ],
+   [
+    0.24,
+    0.588
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/ADY/3_ADY-j-k-l-Glu_30.JPG",
+  "sha256": "7b57ea5786a082c0019396b793bd277314556c6ccb56a792dae0119e156ffc6e",
+  "polarity": 1
+ },
+ {
+  "id": "F03",
+  "split": "train",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.212,
+    0.3
+   ],
+   [
+    0.52,
+    0.248
+   ],
+   [
+    0.256,
+    0.776
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/ADY/4_ADY-o-a-b-c-d-NaCl_2.5.JPG",
+  "sha256": "07a6208f6c184322be2db7aaced02cc2286a0c55234ef990eef2f7a911ef0c97",
+  "polarity": 1
+ },
+ {
+  "id": "F04",
+  "split": "train",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.232,
+    0.312
+   ],
+   [
+    0.548,
+    0.28
+   ],
+   [
+    0.26,
+    0.8
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/ADY/5_ADY-e-f-g-h-i-NaCl_2.5.JPG",
+  "sha256": "cd0ec642ed8b0a1d58de8f32c59535ccc4e4cdd0bc23d07758321695f11c1dd9",
+  "polarity": 1
+ },
+ {
+  "id": "F05",
+  "split": "train",
+  "rows": 3,
+  "cols": 3,
+  "anchors": [
+   [
+    0.192,
+    0.304
+   ],
+   [
+    0.396,
+    0.3
+   ],
+   [
+    0.196,
+    0.668
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/ADY/6_ADY-j-k-l-NaCl_2.5.JPG",
+  "sha256": "08c8f591532155c6d8063f355e9cf4ba4f4b3ea206786207bd0c8a2918a39218",
+  "polarity": 1
+ },
+ {
+  "id": "F06",
+  "split": "train",
+  "rows": 4,
+  "cols": 5,
+  "anchors": [
+   [
+    0.292,
+    0.228
+   ],
+   [
+    0.688,
+    0.236
+   ],
+   [
+    0.26,
+    0.74
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/ADY/7_ADY-o-a-b-c-SD.JPG",
+  "sha256": "8ff261497d4a34d4402ea5bd2e196301168879725811de4306de74a3465087ba",
+  "labels": {
+   "2,5": 4,
+   "4,5": 5,
+   "1,1": "confluent",
+   "2,1": "confluent",
+   "3,1": "confluent",
+   "4,1": "confluent"
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F07",
+  "split": "train",
+  "rows": 4,
+  "cols": 5,
+  "anchors": [
+   [
+    0.272,
+    0.256
+   ],
+   [
+    0.672,
+    0.276
+   ],
+   [
+    0.248,
+    0.784
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/ADY/8_ADY-d-e-f-g-SD.JPG",
+  "sha256": "545af69c6f8b7234c7875e6840a9c4459b0305a30a90432ec52939b9dbd0a2a4",
+  "labels": {
+   "3,5": 3
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F08",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.256,
+    0.296
+   ],
+   [
+    0.664,
+    0.292
+   ],
+   [
+    0.292,
+    0.844
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/ADY/9_ADY-h-i-j-k-l_SD.JPG",
+  "sha256": "9320c694213592cb5bb924929101b5e1a43cb760318ebe3cfa3c0e002c181ae5",
+  "labels": {
+   "1,5": 3,
+   "4,5": 4,
+   "5,5": 2,
+   "1,1": "confluent",
+   "2,1": "confluent",
+   "3,1": "confluent",
+   "4,1": "confluent",
+   "5,1": "confluent"
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F09",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.212,
+    0.252
+   ],
+   [
+    0.64,
+    0.2
+   ],
+   [
+    0.208,
+    0.728
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Ale/1_Ale_o-a-b-c-d_Glu_30.JPG",
+  "sha256": "8a538b7a8b7aab0a032e343208a10b8a9b2a3ea12a51544e6e6479fb5581ab31",
+  "polarity": 1
+ },
+ {
+  "id": "F10",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.252,
+    0.22
+   ],
+   [
+    0.708,
+    0.212
+   ],
+   [
+    0.268,
+    0.812
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Ale/2_Ale_e-f-g-h-i_Glu_30.JPG",
+  "sha256": "a370d6734b95a48a9a0f31c4ace2b414bfa4d5fd56a1a26c8fdbe3048a99a8a2",
+  "labels": {
+   "2,5": 4,
+   "3,5": 3,
+   "4,5": 1
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F11",
+  "split": "train",
+  "rows": 3,
+  "cols": 5,
+  "anchors": [
+   [
+    0.304,
+    0.24
+   ],
+   [
+    0.74,
+    0.22
+   ],
+   [
+    0.292,
+    0.628
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Ale/3_Ale_j-k-l_Glu_30.JPG",
+  "sha256": "9c98e3375e5abc619a9c0ce6adf88fbc999a3ed5668ecffb5b3fff4cffc39652",
+  "polarity": 1
+ },
+ {
+  "id": "F12",
+  "split": "train",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.216,
+    0.24
+   ],
+   [
+    0.58,
+    0.208
+   ],
+   [
+    0.184,
+    0.724
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Ale/4_Ale_o-a-b-c-d_EtOH_6.JPG",
+  "sha256": "612cc59ca511565379357f5c3ac175b4d4ef2f9e4ccc698d42a8774fb1d1e35d",
+  "polarity": 1
+ },
+ {
+  "id": "F13",
+  "split": "train",
+  "rows": 5,
+  "cols": 2,
+  "anchors": [
+   [
+    0.232,
+    0.196
+   ],
+   [
+    0.352,
+    0.18
+   ],
+   [
+    0.312,
+    0.832
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Ale/5_Ale_e-f-g-h-i_EtOH_6.JPG",
+  "sha256": "544d27b32d3b8e11f43f03a3389748ee0fe4406df53951b02ef06fb17744ed52",
+  "polarity": 1
+ },
+ {
+  "id": "F14",
+  "split": "train",
+  "rows": 3,
+  "cols": 4,
+  "anchors": [
+   [
+    0.248,
+    0.328
+   ],
+   [
+    0.604,
+    0.288
+   ],
+   [
+    0.288,
+    0.668
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Ale/6_Ale_j-k-l_EtOH_6.JPG",
+  "sha256": "1b3dc9d2dbaa18153956bef7e4594353f8749d7f068de9d14675aa75a0b988c8",
+  "polarity": 1
+ },
+ {
+  "id": "F15",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.252,
+    0.2
+   ],
+   [
+    0.664,
+    0.196
+   ],
+   [
+    0.276,
+    0.716
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Bioethanol/1_PE2-o-a-b-c-d_Glu_40.JPG",
+  "sha256": "85a863d5422ef4755a17a403a8eb05d26b374ff99a5ba2c00f45e2271e39e1e0",
+  "polarity": 1
+ },
+ {
+  "id": "F16",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.248,
+    0.24
+   ],
+   [
+    0.648,
+    0.216
+   ],
+   [
+    0.296,
+    0.716
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Bioethanol/2_PE2-e-f-g-h-i_Glu_40.JPG",
+  "sha256": "064f63c0034bcc2f5e348278418267c35df96e1d73a1aadc69dddbcfc72e369f",
+  "polarity": 1
+ },
+ {
+  "id": "F17",
+  "split": "train",
+  "rows": 3,
+  "cols": 5,
+  "anchors": [
+   [
+    0.248,
+    0.316
+   ],
+   [
+    0.628,
+    0.28
+   ],
+   [
+    0.296,
+    0.672
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Bioethanol/3_PE2-j-k-l_Glu_40.JPG",
+  "sha256": "5b8e7798fa365457fb90fffac92ec3a200bfb211fd5ed48e86858ddb389ad063",
+  "polarity": 1
+ },
+ {
+  "id": "F18",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.212,
+    0.256
+   ],
+   [
+    0.612,
+    0.184
+   ],
+   [
+    0.24,
+    0.724
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Bioethanol/4_PE2-o-a-b-c-d_EtOH_12.JPG",
+  "sha256": "ba77972cf6aaa57e1ec4be66faf3c4041867fb47f1bf6fc81813f19e71d9bf72",
+  "polarity": 1
+ },
+ {
+  "id": "F19",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.236,
+    0.248
+   ],
+   [
+    0.632,
+    0.2
+   ],
+   [
+    0.288,
+    0.732
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Bioethanol/5_PE2-e-f-g-h-i_EtOH_12.JPG",
+  "sha256": "b8b4b41f5f3e1a24556adf37de4a09e650c572a79febcd1d31af819659028e34",
+  "labels": {
+   "1,5": 0,
+   "2,5": 1,
+   "3,5": 0,
+   "4,5": 1,
+   "5,5": 2
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F20",
+  "split": "train",
+  "rows": 3,
+  "cols": 5,
+  "anchors": [
+   [
+    0.216,
+    0.292
+   ],
+   [
+    0.612,
+    0.24
+   ],
+   [
+    0.264,
+    0.612
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Bioethanol/6_PE2-j-k-l_EtOH_12.JPG",
+  "sha256": "c5f22d88aa6fc1f628d27925120767ceb5e9a9983d3f453a942296278420f8b5",
+  "labels": {
+   "1,5": 4,
+   "2,5": 5,
+   "3,5": 3
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F21",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.232,
+    0.368
+   ],
+   [
+    0.704,
+    0.324
+   ],
+   [
+    0.22,
+    0.768
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Lager/1_Lager-o-a-b-c-d_Glu_30.JPG",
+  "sha256": "344bb45abfcce1d5402331b9b0108a0f0ff0dfb48e4f82be7aaddf801eb1210e",
+  "polarity": 1
+ },
+ {
+  "id": "F22",
+  "split": "train",
+  "rows": 4,
+  "cols": 5,
+  "anchors": [
+   [
+    0.252,
+    0.472
+   ],
+   [
+    0.692,
+    0.408
+   ],
+   [
+    0.28,
+    0.76
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Lager/2_Lager-e-f-g-h_Glu_30.JPG",
+  "sha256": "26b6fc05f4ea41396eb398e6b431e4fbe9fd312757a5e79f0b42f95ec8aabd35",
+  "polarity": 1
+ },
+ {
+  "id": "F23",
+  "split": "train",
+  "rows": 4,
+  "cols": 5,
+  "anchors": [
+   [
+    0.284,
+    0.272
+   ],
+   [
+    0.668,
+    0.28
+   ],
+   [
+    0.208,
+    0.6
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Lager/3_Lager-i-j-k-l_Glu_30.JPG",
+  "sha256": "244456c3956be8423280cf533d76eef92d9a4270f72e2b300c87cebc57ef4f69",
+  "polarity": 1
+ },
+ {
+  "id": "F24",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.236,
+    0.332
+   ],
+   [
+    0.748,
+    0.32
+   ],
+   [
+    0.228,
+    0.72
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Lager/4_Lager-o-a-b-c-d_EtOH_6.JPG",
+  "sha256": "72ae49b18c56b8abd46981564ff883dac91c333c1d750bf63ae1d47c12c1a0f5",
+  "polarity": 1
+ },
+ {
+  "id": "F25",
+  "split": "train",
+  "rows": 4,
+  "cols": 5,
+  "anchors": [
+   [
+    0.308,
+    0.468
+   ],
+   [
+    0.724,
+    0.456
+   ],
+   [
+    0.312,
+    0.764
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Lager/5_Lager-e-f-g-h_EtOH_6.JPG",
+  "sha256": "5b6adec61b3a0e8b69d11f202304dd9eacfc8c2895e96cf2616b6457312e9de3",
+  "polarity": 1
+ },
+ {
+  "id": "F26",
+  "split": "train",
+  "rows": 4,
+  "cols": 5,
+  "anchors": [
+   [
+    0.28,
+    0.272
+   ],
+   [
+    0.692,
+    0.264
+   ],
+   [
+    0.248,
+    0.588
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Lager/6_Lager-i-j-k-l_EtOH_6.JPG",
+  "sha256": "c7dc590ff2a094bf7a9cc2742d56451c4e87f0fc0a16d8caa3c596908df183e6",
+  "polarity": 1
+ },
+ {
+  "id": "F27",
+  "split": "train",
+  "rows": 5,
+  "cols": 2,
+  "anchors": [
+   [
+    0.216,
+    0.316
+   ],
+   [
+    0.344,
+    0.296
+   ],
+   [
+    0.236,
+    0.72
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Probiotic/1_Probiot-o-a-b-c-d_H2O2_2mM.JPG",
+  "sha256": "392e5589e031e2233a8491ef6d4731dbd921465bd5f2f6fdd5623be13f846d76",
+  "polarity": 1
+ },
+ {
+  "id": "F28",
+  "split": "train",
+  "rows": 5,
+  "cols": 2,
+  "anchors": [
+   [
+    0.232,
+    0.248
+   ],
+   [
+    0.332,
+    0.248
+   ],
+   [
+    0.232,
+    0.656
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Probiotic/2_Probiot-e-f-g-h-i_H2O2_2mM.JPG",
+  "sha256": "be4de62347978e1845b6aa673fd69a769a13b26eb8c8d1fb34ff9f47f35e5404",
+  "polarity": 1
+ },
+ {
+  "id": "F29",
+  "split": "train",
+  "rows": 3,
+  "cols": 2,
+  "anchors": [
+   [
+    0.252,
+    0.336
+   ],
+   [
+    0.368,
+    0.34
+   ],
+   [
+    0.244,
+    0.544
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Probiotic/3_Probiot-j-k-l_H2O2_2mM.JPG",
+  "sha256": "124818c71b5d5be3006dc03ebe24e24249dc84d153338d1726a62bc9677ce303",
+  "polarity": 1
+ },
+ {
+  "id": "F30",
+  "split": "train",
+  "rows": 5,
+  "cols": 2,
+  "anchors": [
+   [
+    0.24,
+    0.248
+   ],
+   [
+    0.36,
+    0.24
+   ],
+   [
+    0.244,
+    0.648
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Probiotic/4_Probiot-o-a-b-c-d_NaCl_2.JPG",
+  "sha256": "fe243cf53471a0820c97bd04a1fea28f902c02ee1865749a41b85caa4e2a6ead",
+  "polarity": 1
+ },
+ {
+  "id": "F31",
+  "split": "train",
+  "rows": 5,
+  "cols": 2,
+  "anchors": [
+   [
+    0.272,
+    0.312
+   ],
+   [
+    0.392,
+    0.3
+   ],
+   [
+    0.276,
+    0.72
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Probiotic/5_Probiot-e-f-g-h-i_NaCl_2.JPG",
+  "sha256": "d8e41f9fe92b174e2a39a2bf6dcecc1e2a13401ae05ee566e4d114cc9c29ff6c",
+  "polarity": 1
+ },
+ {
+  "id": "F32",
+  "split": "train",
+  "rows": 3,
+  "cols": 2,
+  "anchors": [
+   [
+    0.232,
+    0.288
+   ],
+   [
+    0.348,
+    0.28
+   ],
+   [
+    0.216,
+    0.58
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Probiotic/6_Probiot-j-k-l_NaCl_2.JPG",
+  "sha256": "26f6d281635b88bb9327e033dfa4d2857997e642c7fa8c646a2770003f4a8177",
+  "polarity": 1
+ },
+ {
+  "id": "F33",
+  "split": "test",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.148,
+    0.392
+   ],
+   [
+    0.612,
+    0.332
+   ],
+   [
+    0.156,
+    0.784
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Wine/1_Wine_o-a-b-c-d_Glu_40.JPG",
+  "sha256": "4bb7d93659036331adf263bedbd80553c0e328243132b4345ddffa499a8d23ea",
+  "labels": {
+   "2,5": 1
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F34",
+  "split": "test",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.184,
+    0.38
+   ],
+   [
+    0.62,
+    0.312
+   ],
+   [
+    0.188,
+    0.764
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Wine/2_Wine_e-f-g-h-i_Glu_40.JPG",
+  "sha256": "3fafa7fa8f73423a7bd2e4bf820783c2983859ce2299a05ff96415591e485b3e",
+  "labels": {
+   "1,5": 3
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F35",
+  "split": "test",
+  "rows": 3,
+  "cols": 5,
+  "anchors": [
+   [
+    0.244,
+    0.392
+   ],
+   [
+    0.648,
+    0.344
+   ],
+   [
+    0.268,
+    0.604
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Wine/3_Wine_j-k-l_Glu_40.JPG",
+  "sha256": "298daff2b3c51b4ce4085581ea1e7be1c57cc43e024c3914a07f8f3ebc8170e5",
+  "labels": {
+   "2,5": 1,
+   "3,5": 1
+  },
+  "polarity": 1
+ },
+ {
+  "id": "F36",
+  "split": "test",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.176,
+    0.384
+   ],
+   [
+    0.62,
+    0.34
+   ],
+   [
+    0.2,
+    0.776
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Wine/4_Wine_o-a-b-c-d_EtOH_12.JPG",
+  "sha256": "4b76f020c13283f2692d96faea3ccc551c071618b09c35e72c129c45f21aadde",
+  "polarity": 1
+ },
+ {
+  "id": "F37",
+  "split": "test",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.216,
+    0.372
+   ],
+   [
+    0.652,
+    0.296
+   ],
+   [
+    0.232,
+    0.764
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Wine/5_Wine_e-f-g-h-i_EtOH_12.JPG",
+  "sha256": "e767cb6249a274c72f9eec9b759ed9d1d572f4ce3da135799d9ea761ae8d3e97",
+  "polarity": 1
+ },
+ {
+  "id": "F38",
+  "split": "test",
+  "rows": 3,
+  "cols": 5,
+  "anchors": [
+   [
+    0.252,
+    0.432
+   ],
+   [
+    0.68,
+    0.38
+   ],
+   [
+    0.268,
+    0.648
+   ]
+  ],
+  "source": "https://doi.org/10.6084/m9.figshare.12673253",
+  "member": "Spot_plate_assay/Wine/6_Wine_j-k-l_EtOH_12.JPG",
+  "sha256": "af700724ea6e2daf456eca5ae0d1e50899269cf3d9f48ef6344b334d2da8fe75",
+  "polarity": 1
+ },
+ {
+  "id": "M00",
+  "split": "test",
+  "rows": 12,
+  "cols": 4,
+  "anchors": [
+   [
+    0.12,
+    0.035
+   ],
+   [
+    0.866,
+    0.035
+   ],
+   [
+    0.12,
+    0.96
+   ]
+  ],
+  "source": "https://github.com/marcvdijk/spot-assay-processor/tree/5dd281c5f6633b71d4e484d9536f4bcd1629c8d4",
+  "member": "spot-assay-processor-master/condition-1.png",
+  "sha256": "a6a5e7cc7783fd5f2a4d32d41e8605868b221d2243abfdbf243aec3413cbe296",
+  "labels": {
+   "1,4": 0,
+   "4,4": 5,
+   "5,4": 0,
+   "7,4": 0,
+   "9,4": 0,
+   "10,4": 1
+  },
+  "polarity": 1
+ },
+ {
+  "id": "M01",
+  "split": "test",
+  "rows": 12,
+  "cols": 4,
+  "anchors": [
+   [
+    0.12,
+    0.035
+   ],
+   [
+    0.866,
+    0.035
+   ],
+   [
+    0.12,
+    0.96
+   ]
+  ],
+  "source": "https://github.com/marcvdijk/spot-assay-processor/tree/5dd281c5f6633b71d4e484d9536f4bcd1629c8d4",
+  "member": "spot-assay-processor-master/condition-2.png",
+  "sha256": "37f9b357c3edfd5bdc1aafe77175564acdfb3f54cde09b95774c4de83c305483",
+  "labels": {
+   "1,4": 0,
+   "7,4": 2,
+   "9,4": 0,
+   "11,4": 0,
+   "12,4": 4
+  },
+  "polarity": 1
+ },
+ {
+  "id": "M02",
+  "split": "test",
+  "rows": 12,
+  "cols": 4,
+  "anchors": [
+   [
+    0.12,
+    0.035
+   ],
+   [
+    0.866,
+    0.035
+   ],
+   [
+    0.12,
+    0.96
+   ]
+  ],
+  "source": "https://github.com/marcvdijk/spot-assay-processor/tree/5dd281c5f6633b71d4e484d9536f4bcd1629c8d4",
+  "member": "spot-assay-processor-master/condition-3.png",
+  "sha256": "0b4eeec6bb156fd57f370887aa23433d2577c800b7085e9faed93dc437b9c832",
+  "labels": {
+   "2,4": 4,
+   "4,4": 4,
+   "5,4": 3,
+   "9,4": 0,
+   "10,4": 3,
+   "12,4": 4
+  },
+  "polarity": 1
+ },
+ {
+  "id": "M03",
+  "split": "test",
+  "rows": 12,
+  "cols": 4,
+  "anchors": [
+   [
+    0.12,
+    0.035
+   ],
+   [
+    0.866,
+    0.035
+   ],
+   [
+    0.12,
+    0.96
+   ]
+  ],
+  "source": "https://github.com/marcvdijk/spot-assay-processor/tree/5dd281c5f6633b71d4e484d9536f4bcd1629c8d4",
+  "member": "spot-assay-processor-master/control.png",
+  "sha256": "c778c04c32da35ef5b2b83fc4d044758e6154f6476385d73516b09e85f69adc4",
+  "labels": {
+   "1,4": 2,
+   "7,4": 9,
+   "10,4": 3,
+   "1,1": "confluent",
+   "2,1": "confluent",
+   "3,1": "confluent",
+   "4,1": "confluent",
+   "5,1": "confluent",
+   "6,1": "confluent",
+   "7,1": "confluent",
+   "8,1": "confluent",
+   "9,1": "confluent",
+   "10,1": "confluent",
+   "11,1": "confluent",
+   "12,1": "confluent"
+  },
+  "polarity": 1
+ },
+ {
+  "id": "R00",
+  "split": "train",
+  "rows": 6,
+  "cols": 8,
+  "anchors": [
+   [
+    0.266,
+    0.253
+   ],
+   [
+    0.735,
+    0.246
+   ],
+   [
+    0.27,
+    0.76
+   ]
+  ],
+  "source": "https://github.com/darrentymeczko/Frogger/tree/3e147c318b370b896f17cfb097bebf4cb6b33a6d",
+  "member": "Frogger-main/workbench/practice/photos/18 Hours/Glucose/Plate 1 (Rep 1+2)/_9.JPG",
+  "sha256": "32e0f1ea107fae493f5ac1b02ff56ffb9598c9d67d0b99b42154951681859cf5",
+  "polarity": 1
+ },
+ {
+  "id": "R01",
+  "split": "train",
+  "rows": 6,
+  "cols": 8,
+  "anchors": [
+   [
+    0.266,
+    0.253
+   ],
+   [
+    0.735,
+    0.246
+   ],
+   [
+    0.27,
+    0.76
+   ]
+  ],
+  "source": "https://github.com/darrentymeczko/Frogger/tree/3e147c318b370b896f17cfb097bebf4cb6b33a6d",
+  "member": "Frogger-main/workbench/practice/photos/18 Hours/Glucose/Plate 2 (Rep 3+4)/_9.JPG",
+  "sha256": "9da38a1de586443ccb32936afc134b7ea8534fe69ab5d7127691aa522403b0eb",
+  "polarity": 1
+ },
+ {
+  "id": "R02",
+  "split": "train",
+  "rows": 6,
+  "cols": 8,
+  "anchors": [
+   [
+    0.266,
+    0.253
+   ],
+   [
+    0.735,
+    0.246
+   ],
+   [
+    0.27,
+    0.76
+   ]
+  ],
+  "source": "https://github.com/darrentymeczko/Frogger/tree/3e147c318b370b896f17cfb097bebf4cb6b33a6d",
+  "member": "Frogger-main/workbench/practice/photos/22 Hours/Glucose/Plate 1 (Rep 1+2)/_9.JPG",
+  "sha256": "55d5dda12e550f046fb8304a586f81483d47c90be9c5d1ad7bbb7fd09b876967",
+  "polarity": 1
+ },
+ {
+  "id": "R03",
+  "split": "train",
+  "rows": 6,
+  "cols": 8,
+  "anchors": [
+   [
+    0.266,
+    0.253
+   ],
+   [
+    0.735,
+    0.246
+   ],
+   [
+    0.27,
+    0.76
+   ]
+  ],
+  "source": "https://github.com/darrentymeczko/Frogger/tree/3e147c318b370b896f17cfb097bebf4cb6b33a6d",
+  "member": "Frogger-main/workbench/practice/photos/22 Hours/Glucose/Plate 2 (Rep 3+4)/_9.JPG",
+  "sha256": "418c5668ba6e82726c744e87a79539e8dabd59b1e80a2d561769a7218970aefc",
+  "polarity": 1
+ },
+ {
+  "id": "R04",
+  "split": "train",
+  "rows": 6,
+  "cols": 8,
+  "anchors": [
+   [
+    0.266,
+    0.253
+   ],
+   [
+    0.735,
+    0.246
+   ],
+   [
+    0.27,
+    0.76
+   ]
+  ],
+  "source": "https://github.com/darrentymeczko/Frogger/tree/3e147c318b370b896f17cfb097bebf4cb6b33a6d",
+  "member": "Frogger-main/workbench/practice/photos/42 Hours/Glycerol/Plate 1 (Rep 1+2)/_9.JPG",
+  "sha256": "2b5488d81c446c26b77a8e12f4e551e8aa9eecd054934644226f498b16580b94",
+  "polarity": 1
+ },
+ {
+  "id": "R05",
+  "split": "train",
+  "rows": 6,
+  "cols": 8,
+  "anchors": [
+   [
+    0.266,
+    0.253
+   ],
+   [
+    0.735,
+    0.246
+   ],
+   [
+    0.27,
+    0.76
+   ]
+  ],
+  "source": "https://github.com/darrentymeczko/Frogger/tree/3e147c318b370b896f17cfb097bebf4cb6b33a6d",
+  "member": "Frogger-main/workbench/practice/photos/42 Hours/Glycerol/Plate 2 (Rep 3+4)/_9.JPG",
+  "sha256": "81fcec1fe48525dac0be2a2cf6ae0abbc556573a34322e60ae6ddf000ed850db",
+  "polarity": 1
+ },
+ {
+  "id": "R06",
+  "split": "train",
+  "rows": 6,
+  "cols": 8,
+  "anchors": [
+   [
+    0.266,
+    0.253
+   ],
+   [
+    0.735,
+    0.246
+   ],
+   [
+    0.27,
+    0.76
+   ]
+  ],
+  "source": "https://github.com/darrentymeczko/Frogger/tree/3e147c318b370b896f17cfb097bebf4cb6b33a6d",
+  "member": "Frogger-main/workbench/practice/photos/46 Hours/Glycerol/Plate 1 (Rep 1+2)/_9.JPG",
+  "sha256": "32060568cd805a91e408754994062f31fd63f461a452bc0fbac614b9b9e87937",
+  "polarity": 1
+ },
+ {
+  "id": "R07",
+  "split": "train",
+  "rows": 6,
+  "cols": 8,
+  "anchors": [
+   [
+    0.266,
+    0.253
+   ],
+   [
+    0.735,
+    0.246
+   ],
+   [
+    0.27,
+    0.76
+   ]
+  ],
+  "source": "https://github.com/darrentymeczko/Frogger/tree/3e147c318b370b896f17cfb097bebf4cb6b33a6d",
+  "member": "Frogger-main/workbench/practice/photos/46 Hours/Glycerol/Plate 2 (Rep 3+4)/_9.JPG",
+  "sha256": "fa0ac9f0476c51f3d4e2acab9eaa1c6062659a3a02355dd438fb73b25fdaa6ea",
+  "polarity": 1
+ },
+ {
+  "id": "S00",
+  "split": "test",
+  "rows": 7,
+  "cols": 6,
+  "anchors": [
+   [
+    0.1,
+    0.084
+   ],
+   [
+    0.88,
+    0.084
+   ],
+   [
+    0.095,
+    0.91
+   ]
+  ],
+  "source": "https://github.com/sah129/Spot-Assay-Quant/tree/e00652d9740595b580671b6bde2d09b51e3ca9c0",
+  "member": "Spot-Assay-Quant-master/Examples/Grayscale/Input/1D ura crop 4-23-18.tif",
+  "sha256": "f79806dc61cc20603619eba29f986f387c4f9be4af8cd6a54a3fc06269d36461",
+  "labels": {
+   "1,6": 1,
+   "2,6": 2,
+   "3,6": 1,
+   "4,6": 1,
+   "5,6": 2,
+   "7,6": 1,
+   "1,5": 2,
+   "2,5": 4,
+   "3,5": 2,
+   "4,5": 3,
+   "5,5": 2,
+   "6,5": 2,
+   "7,5": 0
+  },
+  "polarity": 1
+ },
+ {
+  "id": "S01",
+  "split": "test",
+  "rows": 7,
+  "cols": 6,
+  "anchors": [
+   [
+    0.1,
+    0.084
+   ],
+   [
+    0.88,
+    0.084
+   ],
+   [
+    0.095,
+    0.91
+   ]
+  ],
+  "source": "https://github.com/sah129/Spot-Assay-Quant/tree/e00652d9740595b580671b6bde2d09b51e3ca9c0",
+  "member": "Spot-Assay-Quant-master/Examples/Grayscale/Input/1D ura crop 6-26-18.tif",
+  "sha256": "0dde95945a947ab1f1dd47850326231ff149bf683b6c7ea72ee2e9fb42e7376a",
+  "polarity": 1
+ },
+ {
+  "id": "S02",
+  "split": "test",
+  "rows": 7,
+  "cols": 6,
+  "anchors": [
+   [
+    0.1,
+    0.084
+   ],
+   [
+    0.88,
+    0.084
+   ],
+   [
+    0.095,
+    0.91
+   ]
+  ],
+  "source": "https://github.com/sah129/Spot-Assay-Quant/tree/e00652d9740595b580671b6bde2d09b51e3ca9c0",
+  "member": "Spot-Assay-Quant-master/Examples/Grayscale/Input/2D azc crop 4-23-18.tif",
+  "sha256": "0737bf0a8a0d020a4d9519e781d85e289e44b55416e48f845eb090234b7903d0",
+  "labels": {
+   "2,6": 0,
+   "4,6": 0,
+   "5,6": 0,
+   "7,6": 0
+  },
+  "polarity": 1
+ },
+ {
+  "id": "S03",
+  "split": "test",
+  "rows": 7,
+  "cols": 6,
+  "anchors": [
+   [
+    0.1,
+    0.084
+   ],
+   [
+    0.88,
+    0.084
+   ],
+   [
+    0.095,
+    0.91
+   ]
+  ],
+  "source": "https://github.com/sah129/Spot-Assay-Quant/tree/e00652d9740595b580671b6bde2d09b51e3ca9c0",
+  "member": "Spot-Assay-Quant-master/Examples/Grayscale/Input/2D min crop 4-23-18.tif",
+  "sha256": "68fe6d121c8042cb11274cf2cefc59fe8ed61b15822a8f9b5636e31aec79841b",
+  "labels": {
+   "3,6": 5,
+   "5,6": 5,
+   "6,6": 6
+  },
+  "polarity": 1
+ },
+ {
+  "id": "S04",
+  "split": "test",
+  "rows": 7,
+  "cols": 6,
+  "anchors": [
+   [
+    0.1,
+    0.084
+   ],
+   [
+    0.88,
+    0.084
+   ],
+   [
+    0.095,
+    0.91
+   ]
+  ],
+  "source": "https://github.com/sah129/Spot-Assay-Quant/tree/e00652d9740595b580671b6bde2d09b51e3ca9c0",
+  "member": "Spot-Assay-Quant-master/Examples/Grayscale/Input/2D rapa crop 4-23-18.tif",
+  "sha256": "8820df2b0b05117304b5508b907d1452a8b28af935fa351fc424c67555a77cbb",
+  "labels": {
+   "3,6": 0
+  },
+  "polarity": 1
+ },
+ {
+  "id": "C00",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.185,
+    0.325
+   ],
+   [
+    0.548,
+    0.31
+   ],
+   [
+    0.18,
+    0.68
+   ]
+  ],
+  "source": "https://github.com/aataton/spot_assay_colony_counter_Fiji/tree/2cc65861865a91f261ecd8b125ce3a905f10f0d3",
+  "member": "spot_assay_colony_counter_Fiji-main/30C075uE_3.JPG",
+  "sha256": "5c9a8728372efe144867da4829c3f7392a4c377f4421bc047d678d51c014c06b",
+  "polarity": -1
+ },
+ {
+  "id": "C01",
+  "split": "train",
+  "rows": 5,
+  "cols": 5,
+  "anchors": [
+   [
+    0.185,
+    0.325
+   ],
+   [
+    0.548,
+    0.31
+   ],
+   [
+    0.18,
+    0.68
+   ]
+  ],
+  "source": "https://github.com/aataton/spot_assay_colony_counter_Fiji/tree/2cc65861865a91f261ecd8b125ce3a905f10f0d3",
+  "member": "spot_assay_colony_counter_Fiji-main/35C150uE_1.JPG",
+  "sha256": "9b656f020f1795aeac81a6df785394482869434bdf414d14c403d8d01a93866e",
+  "polarity": -1
+ },
+ {
+  "id": "H02",
+  "split": "train",
+  "rows": 7,
+  "cols": 5,
+  "anchors": [
+   [
+    0.1,
+    0.07142857142857142
+   ],
+   [
+    0.9,
+    0.07142857142857142
+   ],
+   [
+    0.1,
+    0.9285714285714286
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.2 Im4.jpg",
+  "sha256": "84d469521d0b4c1fc9cdf4888b96c2a558f96dde0e95d9c0d5fb05ab5786171c",
+  "labels": {
+   "1,5": 1,
+   "2,5": 3,
+   "5,5": 4,
+   "6,5": 3,
+   "1,1": "confluent",
+   "2,1": "confluent",
+   "3,1": "confluent",
+   "4,1": "confluent",
+   "5,1": "confluent",
+   "6,1": "confluent",
+   "7,1": "confluent"
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H03",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.3 Im7.jpg",
+  "sha256": "7483e637ec8124168587735014fa8340127edad8d28028cd1597b9a57b06ff2c",
+  "polarity": 1
+ },
+ {
+  "id": "H04",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.4 Im10.jpg",
+  "sha256": "6a03e39ec9963c0045ac0742228f79332cdc770f1daf4d32e4e100ba782cd4c5",
+  "polarity": 1
+ },
+ {
+  "id": "H05",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.5 Im13.jpg",
+  "sha256": "13f211fa0a3624b192a4cce15121cef85c6233858fa0bf0c62ad8a5d7f7041b8",
+  "polarity": 1
+ },
+ {
+  "id": "H06",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.6 Im16.jpg",
+  "sha256": "702ffe5ee118d691897163df326bf317a7548eca50f8fef2a3b994b456304668",
+  "labels": {
+   "5,4": 6,
+   "8,4": 7
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H07",
+  "split": "train",
+  "rows": 7,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.07142857142857142
+   ],
+   [
+    0.875,
+    0.07142857142857142
+   ],
+   [
+    0.125,
+    0.9285714285714286
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.7 Im19.jpg",
+  "sha256": "4425363658f8c1ba214a91ed82ceb09761d159835a59ba0cf0224fca66958301",
+  "polarity": 1
+ },
+ {
+  "id": "H08",
+  "split": "train",
+  "rows": 7,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.07142857142857142
+   ],
+   [
+    0.875,
+    0.07142857142857142
+   ],
+   [
+    0.125,
+    0.9285714285714286
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.8 Im22.jpg",
+  "sha256": "bc829b92b82ddd1d1dce0346afd4e83c824974203bcb58e20142d39b53ef675c",
+  "polarity": 1
+ },
+ {
+  "id": "H09",
+  "split": "train",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.9 Im25.jpg",
+  "sha256": "7c2306d0c0751954f09a500999bf21778439a3a7d8c94f915882228cf3bdefa4",
+  "labels": {
+   "1,4": 0,
+   "2,4": 1,
+   "3,4": 1,
+   "4,4": 1,
+   "5,4": 1,
+   "6,4": 1,
+   "7,4": 1,
+   "9,4": 0
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H10",
+  "split": "train",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.10 Im30.jpg",
+  "sha256": "8122895df739b1f9fe6df32c08abe143992bd6958c8d1e52f455e264294de8eb",
+  "labels": {
+   "1,4": 0,
+   "2,4": 1,
+   "3,4": 1,
+   "4,4": 1,
+   "5,4": 1,
+   "6,4": 1,
+   "7,4": 1,
+   "8,4": 1,
+   "9,4": 0
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H11",
+  "split": "train",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.11 Im35.jpg",
+  "sha256": "b5a26789767c0580d8695ccd89e4c4dccad7bfbe724a91de957a2bfdfbc194c7",
+  "labels": {
+   "1,4": 0,
+   "2,4": 2,
+   "3,4": 1,
+   "4,4": 1,
+   "5,4": 1,
+   "6,4": 2,
+   "7,4": 1,
+   "8,4": 1,
+   "9,4": 0
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H12",
+  "split": "train",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.12 Im40.jpg",
+  "sha256": "78302a27ef1df26fe75a96c6afda381d1fa033c937e111dcd74afc969d07b9f3",
+  "labels": {
+   "1,4": 0,
+   "2,4": 2,
+   "3,4": 2,
+   "4,4": 1,
+   "5,4": 1,
+   "6,4": 2,
+   "7,4": 2,
+   "8,4": 1,
+   "9,4": 0,
+   "6,3": 3
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H13",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.13 Im45.jpg",
+  "sha256": "2fc3cb670f5f32ed2ccdaffc1e6e88c04d0afdc8f8700be2c3b16f01d5a92651",
+  "labels": {
+   "1,4": 1,
+   "4,4": 0,
+   "7,4": 1
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H14",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.14 Im49.jpg",
+  "sha256": "9c2967ca88e9cd2ad0dcd4b64fa8178418375d9c299d5de180a630735a8a3067",
+  "labels": {
+   "1,4": 1,
+   "4,4": 0,
+   "5,4": 4,
+   "7,4": 2,
+   "8,4": 0
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H15",
+  "split": "train",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.15 Im53.jpg",
+  "sha256": "0803804ddf33d9c5daa53ebbfcff5dd27cf365e1ce0d6d5e3cef16ece1dcbfa3",
+  "polarity": 1
+ },
+ {
+  "id": "H16",
+  "split": "train",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.16 Im58.jpg",
+  "sha256": "5078b2631c1aaa00bad0512e7559746f0ae27c9676283076eeac7d1308f9da3a",
+  "polarity": 1
+ },
+ {
+  "id": "H17",
+  "split": "train",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.17 Im63.jpg",
+  "sha256": "6bb511346bddeef184d83d4cbdc9a6b8968ea12428bdc86af09ee69db4e591f6",
+  "polarity": 1
+ },
+ {
+  "id": "H18",
+  "split": "train",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.18 Im68.jpg",
+  "sha256": "5fa1152efe3ed6e749b3bb9c7507fef47590f798e8f0882e17a0cf03689ce6c0",
+  "polarity": 1
+ },
+ {
+  "id": "H19",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.19 Im73.jpg",
+  "sha256": "86402c5bfc3eba9071e2dada632e742e985d3ab2dcbd5828720303201add12be",
+  "polarity": 1
+ },
+ {
+  "id": "H20",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.20 Im78.jpg",
+  "sha256": "280b664d8291f76cc6e57e1bed206b924482f99c8e2d2a26e53e04f60ec07363",
+  "polarity": 1
+ },
+ {
+  "id": "H22",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.22 Im85.jpg",
+  "sha256": "16e5797c19f93e999023563c584e9506f024450a56f01054b5a105c732320f00",
+  "labels": {
+   "1,3": "confluent",
+   "2,3": "confluent",
+   "3,3": "confluent",
+   "4,3": "confluent",
+   "5,3": "confluent",
+   "6,3": "confluent",
+   "7,3": "confluent",
+   "8,3": "confluent",
+   "1,1": "confluent",
+   "2,1": "confluent",
+   "3,1": "confluent",
+   "4,1": "confluent",
+   "5,1": "confluent",
+   "6,1": "confluent",
+   "7,1": "confluent",
+   "8,1": "confluent"
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H23",
+  "split": "train",
+  "rows": 7,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.07142857142857142
+   ],
+   [
+    0.875,
+    0.07142857142857142
+   ],
+   [
+    0.125,
+    0.9285714285714286
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.23 Im88.jpg",
+  "sha256": "dc6775a3a6bbd081c862e4fa0d3bc11fbf29539c1a83a9844bd8bbbd0f51336e",
+  "polarity": 1
+ },
+ {
+  "id": "H24",
+  "split": "train",
+  "rows": 7,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.07142857142857142
+   ],
+   [
+    0.875,
+    0.07142857142857142
+   ],
+   [
+    0.125,
+    0.9285714285714286
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.24 Im91.jpg",
+  "sha256": "3fcf87cca8ac74950824c08eed52fb9f762e03ad501db968ae023dd5322aba9a",
+  "polarity": 1
+ },
+ {
+  "id": "H25",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.25 Im94.jpg",
+  "sha256": "b145961fd68367fa49b758727408c2fbda3f347c438dca7769fc361ae2b54c68",
+  "polarity": 1
+ },
+ {
+  "id": "H26",
+  "split": "train",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.26 Im97.jpg",
+  "sha256": "1577154bbad6274d6d287dced813d03aec4480221d4592f655c09643d58c6429",
+  "polarity": 1
+ },
+ {
+  "id": "H27",
+  "split": "train",
+  "rows": 7,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.07142857142857142
+   ],
+   [
+    0.875,
+    0.07142857142857142
+   ],
+   [
+    0.125,
+    0.9285714285714286
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.27 Im100.jpg",
+  "sha256": "cdcd579156e3e9ad14ac6c8ca9bc4d391ef1a61b31fc9fc08194593cb79522b3",
+  "polarity": 1
+ },
+ {
+  "id": "H28",
+  "split": "train",
+  "rows": 7,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.07142857142857142
+   ],
+   [
+    0.875,
+    0.07142857142857142
+   ],
+   [
+    0.125,
+    0.9285714285714286
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.28 Im103.jpg",
+  "sha256": "715d9aad6588a2d3551f413692a8c0519883558dd2659b9414469932aef8fb99",
+  "polarity": 1
+ },
+ {
+  "id": "H29",
+  "split": "train",
+  "rows": 7,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.07142857142857142
+   ],
+   [
+    0.875,
+    0.07142857142857142
+   ],
+   [
+    0.125,
+    0.9285714285714286
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.29 Im106.jpg",
+  "sha256": "140d07681446c59bc247d8d6fa995842ce93cf2a4e5603c245c122b83328ccd2",
+  "polarity": 1
+ },
+ {
+  "id": "H30",
+  "split": "train",
+  "rows": 7,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.07142857142857142
+   ],
+   [
+    0.875,
+    0.07142857142857142
+   ],
+   [
+    0.125,
+    0.9285714285714286
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.30 Im109.jpg",
+  "sha256": "a39b4b8c037f68689dbcc4d5c92f97f13ca75bc946149454bcc9e55447c069ea",
+  "polarity": 1
+ },
+ {
+  "id": "H31",
+  "split": "train",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.31 Im113.jpg",
+  "sha256": "9b08369a54fefa0eb88f402babc5e957b4c3a2d90fb4d4e3c304b48501a0faa6",
+  "polarity": 1
+ },
+ {
+  "id": "H32",
+  "split": "train",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.32 Im119.jpg",
+  "sha256": "6b90bd2eb852c82810d4dfae48376919051967993b5855ed5a4a6e54bbd63cd3",
+  "polarity": 1
+ },
+ {
+  "id": "H33",
+  "split": "train",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.33 Im128.jpg",
+  "sha256": "63ae33f228fbf978751b5bad674c8a2ec462796aa29ae6972ea3e6fe2dc3f432",
+  "polarity": 1
+ },
+ {
+  "id": "H34",
+  "split": "train",
+  "rows": 4,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.125
+   ],
+   [
+    0.875,
+    0.125
+   ],
+   [
+    0.125,
+    0.875
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.34 Im134.jpg",
+  "sha256": "e53784cd531316c424e7b8b62f96d9d239262dfac20518efc5a916d61c78d6b5",
+  "polarity": 1
+ },
+ {
+  "id": "H35",
+  "split": "train",
+  "rows": 6,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.08333333333333333
+   ],
+   [
+    0.875,
+    0.08333333333333333
+   ],
+   [
+    0.125,
+    0.9166666666666666
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.35 Im139.jpg",
+  "sha256": "78b9080faeddd5509b27d3b6390fca681fad55932c5a8a90cb285841e666be24",
+  "polarity": 1
+ },
+ {
+  "id": "H36",
+  "split": "train",
+  "rows": 6,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.08333333333333333
+   ],
+   [
+    0.875,
+    0.08333333333333333
+   ],
+   [
+    0.125,
+    0.9166666666666666
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.36 Im142.jpg",
+  "sha256": "0007266d05e01a01bf06176007ac6221520e57ad2ce056a797f23e8c6412d5bf",
+  "polarity": 1
+ },
+ {
+  "id": "H37",
+  "split": "train",
+  "rows": 6,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.08333333333333333
+   ],
+   [
+    0.875,
+    0.08333333333333333
+   ],
+   [
+    0.125,
+    0.9166666666666666
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.37 Im143.jpg",
+  "sha256": "08e644b51253258eae758e8c26405d0f38443085c12ea74dd740c7217e5c1065",
+  "polarity": 1
+ },
+ {
+  "id": "H38",
+  "split": "train",
+  "rows": 6,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.08333333333333333
+   ],
+   [
+    0.875,
+    0.08333333333333333
+   ],
+   [
+    0.125,
+    0.9166666666666666
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.38 Im146.jpg",
+  "sha256": "83ffe29bdf4dfb94bb9f6e896bb83d3e8f3955cdfa65e92bc35f531f67bb060d",
+  "polarity": 1
+ },
+ {
+  "id": "H39",
+  "split": "test",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.39 Im149.jpg",
+  "sha256": "f5801cbb886435cab311c5ea3a570b4666b9338834bd21c87e5ec64f30219269",
+  "polarity": 1
+ },
+ {
+  "id": "H40",
+  "split": "test",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.40 Im152.jpg",
+  "sha256": "ba18d131432a28487a5ea3f8c9b42b9fa7b12529bde8719c140797bdc7bcd5d1",
+  "polarity": 1
+ },
+ {
+  "id": "H43",
+  "split": "test",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.43 Im160.jpg",
+  "sha256": "ff4b3fcd522afeabdc3cd550098ca99e641b8a37a9fbb6ab959f5ad82015a6bb",
+  "polarity": 1
+ },
+ {
+  "id": "H46",
+  "split": "test",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.46 Im168.jpg",
+  "sha256": "f024971c35075784d2ae15080eacc19a8bae50c96f42cd8d47998176e9f551b0",
+  "labels": {
+   "1,3": "confluent",
+   "2,3": "confluent",
+   "4,3": "confluent",
+   "5,3": "confluent"
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H48",
+  "split": "test",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.48 Im179.jpg",
+  "sha256": "d513f378a168f99b01b250ca7a7e11c0abe312ee0367cea2e8513f4e0bc408e7",
+  "labels": {
+   "1,3": "confluent",
+   "3,3": "confluent",
+   "4,3": "confluent",
+   "5,3": "confluent"
+  },
+  "polarity": 1
+ },
+ {
+  "id": "H51",
+  "split": "test",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.51 Im201.jpg",
+  "sha256": "a010bedfa35d2add9dcf4f23d7b2bc6cc2921cc7865c2d9f3c035db752d9f824",
+  "labels": {
+   "3,4": 0,
+   "4,4": 0,
+   "5,4": 0,
+   "3,3": 0,
+   "4,3": 0,
+   "1,1": "confluent",
+   "2,1": "confluent",
+   "5,1": "confluent"
+  },
+  "polarity": 1
+ }
+]

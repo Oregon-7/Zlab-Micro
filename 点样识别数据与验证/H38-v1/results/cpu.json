@@ -1,0 +1,32 @@
+{
+  "u0": {
+    "median_ms": 25.387199999386212,
+    "p95_ms": 28.965900000002875,
+    "n": 91,
+    "different_counts": null
+  },
+  "raw": {
+    "median_ms": 12.309300000197254,
+    "p95_ms": 13.16190000034112,
+    "n": 91,
+    "different_counts": null
+  },
+  "plain": {
+    "median_ms": 24.892000001273118,
+    "p95_ms": 26.352249999945343,
+    "n": 91,
+    "different_counts": []
+  },
+  "uniform": {
+    "median_ms": 29.486700001143618,
+    "p95_ms": 31.07464999993681,
+    "n": 91,
+    "different_counts": []
+  },
+  "moe": {
+    "median_ms": 31.1215000001539,
+    "p95_ms": 35.27349999967555,
+    "n": 91,
+    "different_counts": []
+  }
+}

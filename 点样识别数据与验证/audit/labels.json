@@ -1,0 +1,328 @@
+[
+ {
+  "id": "A09-4",
+  "split": "audit",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.9 Im29.jpg",
+  "sha256": "3e46b9eff7fdc83f8de3055c36539f6c8b8ad14e1687898f7d1bc31102b30496",
+  "labels": {
+   "1,4": 0,
+   "3,4": 3,
+   "4,4": 0,
+   "6,4": 1,
+   "7,4": 1,
+   "8,4": 3,
+   "9,4": 0
+  }
+ },
+ {
+  "id": "A10-3",
+  "split": "audit",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.10 Im33.jpg",
+  "sha256": "84414e27ec316da9f02db5e0d3f22e7e806097145ca3ab4ee5975273d34f7b69",
+  "labels": {
+   "2,4": 1,
+   "3,4": 1,
+   "5,4": 0,
+   "6,4": 1,
+   "8,4": 1,
+   "9,4": 0
+  }
+ },
+ {
+  "id": "A10-4",
+  "split": "audit",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.10 Im34.jpg",
+  "sha256": "c07e3d8439e0315bcbd9e6dc152eed716563f726920483da846767a02eaf56a0",
+  "labels": {
+   "1,4": 1,
+   "3,4": 3,
+   "4,4": 0,
+   "7,4": 1,
+   "8,4": 3,
+   "9,4": 0
+  }
+ },
+ {
+  "id": "A11-3",
+  "split": "audit",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.11 Im38.jpg",
+  "sha256": "154ed1f1d15e020566750c1f658166c88d3a9a9f530f940c609cbfd1e119a081",
+  "labels": {
+   "1,4": 1,
+   "2,4": 1,
+   "3,4": 0,
+   "4,4": 0,
+   "5,4": 0,
+   "6,4": 0,
+   "7,4": 1,
+   "9,4": 3
+  }
+ },
+ {
+  "id": "A12-3",
+  "split": "audit",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.12 Im43.jpg",
+  "sha256": "e4376a726e0cb67f00eba105a79b3326cd7b4a7c702dd28d93dc706608a36dc4",
+  "labels": {
+   "1,4": 2,
+   "2,4": 0,
+   "3,4": 0,
+   "4,4": 1,
+   "5,4": 0,
+   "6,4": 0,
+   "7,4": 1,
+   "9,4": 5
+  }
+ },
+ {
+  "id": "A12-4",
+  "split": "audit",
+  "rows": 9,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.05555555555555555
+   ],
+   [
+    0.875,
+    0.05555555555555555
+   ],
+   [
+    0.125,
+    0.9444444444444444
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.12 Im44.jpg",
+  "sha256": "793eaba41d2967dc9378ee225a7148faa56af55222f5b6f2731899cffce8940a",
+  "labels": {
+   "1,4": 0,
+   "2,4": 1,
+   "3,4": 2,
+   "6,4": 1,
+   "7,4": 0,
+   "9,4": 1
+  }
+ },
+ {
+  "id": "A14-3",
+  "split": "audit",
+  "rows": 8,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.0625
+   ],
+   [
+    0.875,
+    0.0625
+   ],
+   [
+    0.125,
+    0.9375
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.14 Im52.jpg",
+  "sha256": "26db574782aee097bdf1257c8a6cd22f988a521990f409fc8cbf997cf1c3b955",
+  "labels": {
+   "1,4": 0,
+   "2,4": 1,
+   "3,4": 2,
+   "4,4": 1,
+   "5,4": 1,
+   "7,4": 1,
+   "8,4": 4
+  }
+ },
+ {
+  "id": "A35-1",
+  "split": "audit",
+  "rows": 6,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.08333333333333333
+   ],
+   [
+    0.875,
+    0.08333333333333333
+   ],
+   [
+    0.125,
+    0.9166666666666666
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.35 Im138.jpg",
+  "sha256": "709b59012747d2c443384512c6464c4689db6d466d68d34c27b333235e4894c6"
+ },
+ {
+  "id": "A47-0",
+  "split": "audit",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.47 Im171.jpg",
+  "sha256": "d44f26f1006a353c7eada3af972b433565c1ec3fd703c590c3f9a67b2495d7d3"
+ },
+ {
+  "id": "A49-0",
+  "split": "audit",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.49 Im187.jpg",
+  "sha256": "e6683d3620987b25bf419093311a00c32311f642265da1a84322686425ea50c5"
+ },
+ {
+  "id": "A50-0",
+  "split": "audit",
+  "rows": 5,
+  "cols": 4,
+  "anchors": [
+   [
+    0.125,
+    0.1
+   ],
+   [
+    0.875,
+    0.1
+   ],
+   [
+    0.125,
+    0.9
+   ]
+  ],
+  "polarity": 1,
+  "source": "https://doi.org/10.17632/mbf5df4k6r.1",
+  "member": "SpotAssays_Huetal_2025.pdf p.50 Im193.jpg",
+  "sha256": "77516c6ceed69c93d3f12823d34f1c7b2fc2702b1d9de572d947255e8244aa33"
+ }
+]

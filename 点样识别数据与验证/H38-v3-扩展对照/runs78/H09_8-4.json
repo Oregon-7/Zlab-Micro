@@ -1,0 +1,1 @@
+{"name": "H09_8-4", "group": "H09", "gt": 1, "pred": 1, "tp": 1, "box_tp": 1, "abs_error": 0, "circles": [[85.0, 106.0, 3.819999933242798, 1.0]], "ms": 44.61989999981597, "components": 3, "no_candidate": 2, "outside": 0}

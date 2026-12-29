@@ -1,0 +1,60 @@
+certifi @ file:///workspace/zlab-spot/f25-v2/wheels/certifi-2026.11.20-py3-none-any.whl#sha256=7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f
+charset-normalizer @ file:///workspace/zlab-spot/f25-v2/wheels/charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl#sha256=e5e4785d8a0adeadfbdf75f4efc357911842674651cbafd7e97f69b11ec3cbc6
+coloredlogs==15.0.1
+contourpy @ file:///workspace/zlab-spot/f25-v2/wheels/contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl#sha256=875f42444c9cf48d56f724f2637e60d0f73b3b12c9041e1484580a233edf9591
+cycler @ file:///workspace/zlab-spot/f25-v2/wheels/cycler-0.12.1-py3-none-any.whl#sha256=85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30
+filelock==4.7.0
+flatbuffers==26.12.11
+fonttools @ file:///workspace/zlab-spot/f25-v2/wheels/fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=b5d90b9fac1989a85661c3e4b2a9d482f98b62b7fdc817178f117a26e7329118
+fsspec==2026.9.0
+humanfriendly==10.1
+idna @ file:///workspace/zlab-spot/f25-v2/wheels/idna-3.22-py3-none-any.whl#sha256=31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4
+Jinja2==3.1.6
+kiwisolver @ file:///workspace/zlab-spot/f25-v2/wheels/kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=34633ecf50d16187ab8e5528b7a2530f2feb4e23f300db4672538b51cfc5cd38
+MarkupSafe==3.0.4
+matplotlib @ file:///workspace/zlab-spot/f25-v2/wheels/matplotlib-3.10.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=56cd2d20842f58c03d2d6e6c1f1cf5548ad6f66b91e1e48f814e4fb5abd1cb95
+mpmath==1.3.0
+networkx==3.7
+numpy==2.2.6
+nvidia-cublas-cu12==12.8.4.1
+nvidia-cuda-cupti-cu12==12.8.90
+nvidia-cuda-nvrtc-cu12==12.8.93
+nvidia-cuda-runtime-cu12==12.8.90
+nvidia-cudnn-cu12==9.10.2.21
+nvidia-cufft-cu12==11.3.3.83
+nvidia-cufile-cu12==1.13.1.3
+nvidia-curand-cu12==10.3.9.90
+nvidia-cusolver-cu12==11.7.3.90
+nvidia-cusparse-cu12==12.5.8.93
+nvidia-cusparselt-cu12==0.7.1
+nvidia-nccl-cu12==2.27.3
+nvidia-nvjitlink-cu12==12.8.93
+nvidia-nvtx-cu12==12.8.90
+onnx==1.18.0
+onnxruntime==1.22.1
+opencv-python-headless @ file:///workspace/zlab-spot/f25-v2/wheels/opencv_python_headless-4.12.0.88-cp37-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=236c8df54a90f4d02076e6f9c1cc763d794542e886c576a6fee46ec8ff75a7a9
+packaging==26.4
+pandas @ file:///workspace/zlab-spot/f25-v2/wheels/pandas-2.3.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=96d31a6b4354e3b9b8a2c848af75d31da390657e3ac6f30c05c82068b9ed79b9
+pillow==13.0.0
+protobuf==7.37.1
+psutil @ file:///workspace/zlab-spot/f25-v2/wheels/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl#sha256=076a2d2f923fd4821644f5ba89f059523da90dc9014e85f8e45a5774ca5bc6f9
+py-cpuinfo @ file:///workspace/zlab-spot/f25-v2/wheels/py_cpuinfo-9.0.0-py3-none-any.whl#sha256=859625bc251f64e21f077d099d4162689c762b5d6a4c3c97553d56241c9674d5
+pyparsing @ file:///workspace/zlab-spot/f25-v2/wheels/pyparsing-3.3.4-py3-none-any.whl#sha256=908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac
+python-dateutil @ file:///workspace/zlab-spot/f25-v2/wheels/python_dateutil-4.0.0-py3-none-any.whl#sha256=a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c
+pytz @ file:///workspace/zlab-spot/f25-v2/wheels/pytz-2026.6-py2.py3-none-any.whl#sha256=7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3
+PyYAML @ file:///workspace/zlab-spot/f25-v2/wheels/pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl#sha256=16aa9de7f6e3f71936a4bd131b00fe968a35c5964ae7a2af6395c69686860426
+requests @ file:///workspace/zlab-spot/f25-v2/wheels/requests-2.34.2-py3-none-any.whl#sha256=2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0
+scipy==1.15.3
+seaborn @ file:///workspace/zlab-spot/f25-v2/wheels/seaborn-0.13.2-py3-none-any.whl#sha256=636f8336facf092165e27924f223d3c62ca560b1f2bb5dff7ab7fad265361987
+setuptools==84.2.1
+six @ file:///workspace/zlab-spot/f25-v2/wheels/six-1.17.0-py2.py3-none-any.whl#sha256=4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274
+sympy==1.14.0
+torch==2.8.0
+torchvision @ file:///workspace/zlab-spot/f25-v2/wheels/torchvision-0.23.0-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=4e7d31c43bc7cbecbb1a5652ac0106b436aa66e26437585fc2c4b2cf04d6014c
+tqdm @ file:///workspace/zlab-spot/f25-v2/wheels/tqdm-4.70.2-py3-none-any.whl#sha256=5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e
+triton==3.4.0
+typing_extensions==4.16.0
+tzdata @ file:///workspace/zlab-spot/f25-v2/wheels/tzdata-2026.6-py2.py3-none-any.whl#sha256=0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec
+ultralytics @ file:///workspace/zlab-spot/f25-v2/wheels/ultralytics-8.3.156-py3-none-any.whl#sha256=1349189dbf3c5f259b36b6f876991b75a416c997f699953aeedef2a833030259
+ultralytics-thop @ file:///workspace/zlab-spot/f25-v2/wheels/ultralytics_thop-2.0.14-py3-none-any.whl#sha256=720b421e2459179fee21ec8f730d242a20774cd4b0a00a58d02351a39ec3881c
+urllib3 @ file:///workspace/zlab-spot/f25-v2/wheels/urllib3-2.8.1-py3-none-any.whl#sha256=12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435

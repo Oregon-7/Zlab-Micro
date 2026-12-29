@@ -1,0 +1,1 @@
+{"name": "F17_2-5", "group": "F17", "gt": 2, "pred": 1, "tp": 1, "box_tp": 1, "abs_error": 1, "circles": [[92.0, 107.0, 3.819999933242798, 1.0]], "ms": 37.33460000148625, "components": 2, "no_candidate": 1, "outside": 0}

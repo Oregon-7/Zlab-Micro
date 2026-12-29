@@ -1,0 +1,29 @@
+GPU GPU-7696fc08-9911-bb03-147d-557bb0eb68e9 NVIDIA RTX PRO 6000 Blackwell Server Edition 2.8.0+cu128 12.8
+data c38af281a30826807cbc0cc078ba7f9f5522fd3d2995087879be14532a2ad9ec tiles Counter({'train': 83, 'test': 38, 'val': 28})
+parameters 359787
+epoch=1 loss=2.5270
+epoch=5 loss=1.4650 valF1=0.703 boxF1=0.649 MAE=3.250 t=0.200 elapsed=6.6
+epoch=10 loss=1.1821 valF1=0.853 boxF1=0.706 MAE=1.714 t=0.200 elapsed=9.2
+epoch=15 loss=0.9391 valF1=0.890 boxF1=0.854 MAE=1.250 t=0.200 elapsed=11.8
+epoch=20 loss=0.8750 valF1=0.885 boxF1=0.818 MAE=1.321 t=0.250 elapsed=14.4
+epoch=25 loss=0.7413 valF1=0.907 boxF1=0.857 MAE=1.179 t=0.200 elapsed=16.9
+epoch=30 loss=0.8304 valF1=0.907 boxF1=0.862 MAE=1.107 t=0.200 elapsed=19.4
+epoch=35 loss=0.5809 valF1=0.924 boxF1=0.875 MAE=0.893 t=0.275 elapsed=22.0
+epoch=40 loss=0.5992 valF1=0.926 boxF1=0.897 MAE=0.714 t=0.325 elapsed=24.6
+epoch=45 loss=0.5349 valF1=0.927 boxF1=0.917 MAE=0.857 t=0.200 elapsed=27.2
+epoch=50 loss=0.5216 valF1=0.923 boxF1=0.908 MAE=0.893 t=0.325 elapsed=29.7
+epoch=55 loss=0.4466 valF1=0.934 boxF1=0.915 MAE=0.679 t=0.250 elapsed=32.2
+epoch=60 loss=0.4766 valF1=0.932 boxF1=0.917 MAE=0.714 t=0.375 elapsed=34.8
+epoch=65 loss=0.4680 valF1=0.931 boxF1=0.902 MAE=0.786 t=0.300 elapsed=37.4
+epoch=70 loss=0.4504 valF1=0.926 boxF1=0.917 MAE=0.857 t=0.350 elapsed=39.9
+epoch=75 loss=0.4314 valF1=0.925 boxF1=0.925 MAE=0.821 t=0.500 elapsed=42.6
+epoch=80 loss=0.4305 valF1=0.930 boxF1=0.906 MAE=0.750 t=0.450 elapsed=45.2
+epoch=85 loss=0.4364 valF1=0.926 boxF1=0.917 MAE=0.786 t=0.475 elapsed=47.8
+epoch=90 loss=0.4375 valF1=0.927 boxF1=0.917 MAE=0.786 t=0.475 elapsed=50.4
+epoch=95 loss=0.4229 valF1=0.931 boxF1=0.897 MAE=0.714 t=0.475 elapsed=52.9
+epoch=100 loss=0.4246 valF1=0.933 boxF1=0.914 MAE=0.786 t=0.350 elapsed=55.4
+val {"tiles": 28, "gt": 209, "pred": 202, "tp": 192, "fp": 10, "fn": 17, "precision": 0.9504950495049505, "recall": 0.9186602870813397, "f1": 0.9343065693430657, "box_f1_at_50": 0.9148418491484185, "mean_center_px": 0.554939148071406, "mean_radius_error_px": 0.46117195281355333, "mae": 0.6785714285714286, "rmse": 1.8214285714285714, "exact": 18, "within_one": 23, "blanks": 2, "blanks_with_fp": 0}
+test {"tiles": 38, "gt": 295, "pred": 294, "tp": 279, "fp": 15, "fn": 16, "precision": 0.9489795918367347, "recall": 0.9457627118644067, "f1": 0.9473684210526315, "box_f1_at_50": 0.9269949066213922, "mean_center_px": 0.5108390129419105, "mean_radius_error_px": 0.5304462708730425, "mae": 0.6052631578947368, "rmse": 1.4473684210526316, "exact": 24, "within_one": 33, "blanks": 4, "blanks_with_fp": 0}
+/workspace/zlab-spot/f25-v1/train.py:394: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(
+FINISHED model seconds=55.72 peak_MiB=466.6

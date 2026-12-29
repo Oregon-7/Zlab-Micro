@@ -1,0 +1,21 @@
+{
+  "onnxruntime": "1.22.1",
+  "cpu": "Intel64 Family 6 Model 204 Stepping 2, GenuineIntel",
+  "threads": 4,
+  "model": {
+    "n": 38,
+    "median_ms": 26.64069999991625,
+    "p95_ms": 27.929590000894677,
+    "sha256": "0574aaaf58368346ad04a97135499e83572a7d2a032a44f82e98f81bb53ca33a",
+    "count_disagreement": [],
+    "max_center_diff_px": 0.0024375571649390792,
+    "mae": 0.6052631578947368,
+    "exact": 24
+  },
+  "full": {
+    "n": 149,
+    "median_ms": 26.508800001465715,
+    "p95_ms": 28.86486000061268,
+    "sha256": "380e7498683f0c4bf910e652035bbd8884080b8372fdef8423a2a4038a2328b8"
+  }
+}

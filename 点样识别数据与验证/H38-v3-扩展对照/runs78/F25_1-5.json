@@ -1,0 +1,1 @@
+{"name": "F25_1-5", "group": "F25", "gt": 1, "pred": 1, "tp": 1, "box_tp": 1, "abs_error": 0, "circles": [[86.0, 86.0, 5.730000019073486, 1.0]], "ms": 36.69330000047921, "components": 1, "no_candidate": 0, "outside": 0}

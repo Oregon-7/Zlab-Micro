@@ -1,0 +1,15 @@
+{
+  "protocol": "all",
+  "fold": 0,
+  "seed": 122803,
+  "n_train": 389,
+  "n_val": 0,
+  "n_test": 0,
+  "init": "898d11cf0acffc04e1d2d79cbdd9ed36b6f94c92b2e5e7f35df97fab7483e75f",
+  "plan_sha256": "9bd62a881c7bd04283bc9fae9d25011ab522862db097653357097f29ec3327df",
+  "parameters": 364843,
+  "epoch": 50,
+  "threshold": 0.39999999999999997,
+  "validation": null,
+  "test": null
+}

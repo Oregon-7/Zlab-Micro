@@ -1,0 +1,27 @@
+# Local work and credentials
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+*.key
+*.pem
+*.sqlite3-*
+**/manual/server*.log
+**/deps/
+**/runtime/
+**/旧试跑-已中止-不参与评分/
+**/status.log
+/outputs/
+.DS_Store
+Thumbs.db
+
+# Reference models stay outside the private archive
+**/mobile_sam.pt
+**/yolov8n.pt
+**/yolox-*.onnx
+**/rfdetr-*.onnx
+**/mcount_single.py
+**/official-example.b64

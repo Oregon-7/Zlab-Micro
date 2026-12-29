@@ -1,0 +1,11 @@
+evaluate val 28 209
+u0 threshold 0.25 F1 0.9343 box 0.9148 MAE 0.6786 exact 18 within 23
+u1 threshold 0.25 F1 0.9522 box 0.9330 MAE 0.5000 exact 18 within 25
+u2 threshold 0.2 F1 0.9423 box 0.9231 MAE 0.6429 exact 15 within 24
+raw threshold 0.2 F1 0.9282 box 0.9139 MAE 0.9286 exact 18 within 21
+clean threshold 0.225 F1 0.9330 box 0.9187 MAE 0.7143 exact 17 within 24
+raw_sam threshold 0.2 F1 0.9305 box 0.9209 MAE 0.8929 exact 19 within 21
+clean_sam threshold 0.225 F1 0.9353 box 0.9209 MAE 0.6786 exact 18 within 24
+fusion threshold 0.3 F1 0.9446 box 0.9398 MAE 0.6071 exact 19 within 23
+LOCK u1
+peak allocated MiB 519.5966796875
