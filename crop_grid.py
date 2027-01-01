@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE / "点样识别数据与验证"
 sys.path.insert(0, str(HERE / "Zlab-New-Modules" / "compute"))
 from tools import spot_lab
-from tools.grid_boxes import square_tiles
+from tools.grid_boxes import ink_candidates, square_tiles
 from training.spot_labeler.server import tiles
 
 
@@ -31,11 +31,13 @@ def point_grid(item, size):
     if "anchors" in item or type(item.get("review", False)) is not bool:
         raise ValueError("逐格布局不能同时使用 anchors，review 应为布尔值。")
     grid = {"rows": rows, "cols": cols, "review": item.get("review", False)}
-    for key in ("centers_px", "scores", "inferred"):
+    for key in ("centers_px", "scores", "inferred", "grid_nodes"):
         if key != "centers_px" and key not in item:
             continue
         matrix = np.asarray(item[key], dtype=object)
         shape = (rows, cols, 2) if key == "centers_px" else (rows, cols)
+        if key == "grid_nodes":
+            shape = (rows + 1, cols + 1, 2)
         if matrix.shape != shape:
             raise ValueError(f"{key} 需要形状为 {shape} 的矩阵。")
         if key == "inferred":
@@ -74,6 +76,8 @@ def read_layout(photo, path, record, layout, legacy=False):
         source = "layout"
         if "centers_px" in item:
             return source, point_grid(item, photo.size)
+        if "grid_nodes" in item:
+            raise ValueError("格线交点需要同时提供 centers_px。")
     elif legacy:
         result = spot_lab.analyze_legacy(photo)
         rows, cols, spots = result["rows"], result["cols"], result["spots"]
@@ -106,6 +110,8 @@ def read_layout(photo, path, record, layout, legacy=False):
             "inferred": result["inferred"],
             "review": bool(result["review"]),
         }
+        if "grid_nodes" in result:
+            item["grid_nodes"] = result["grid_nodes"]
         return result["model"], point_grid(item, photo.size)
     grid = {key: item[key] for key in ("rows", "cols", "anchors")}
     if any(
@@ -137,9 +143,14 @@ def crop(path, out, record=None, layout=None, legacy=False):
     source, grid = read_layout(photo, path, record, layout, legacy)
     # Historical anchor records keep the original rounding and clipping rules.
     if "centers_px" in grid:
-        boxes = square_tiles(grid["centers_px"], photo.size)
+        boxes = square_tiles(grid["centers_px"], photo.size, grid.get("grid_nodes"))
     else:
         boxes = tiles(grid, photo.size)
+    ink = (
+        ink_candidates(np.asarray(photo.convert("L")), boxes)
+        if "grid_nodes" in grid
+        else None
+    )
     if out.exists() and (not out.is_dir() or any(out.iterdir())):
         raise ValueError("目标目录非空。请选择其他 --out 路径以避免覆盖。")
     out.mkdir(exist_ok=True, parents=True)
@@ -156,7 +167,10 @@ def crop(path, out, record=None, layout=None, legacy=False):
         score = grid["scores"][row][col] if "scores" in grid else None
         inferred = "inferred" in grid and grid["inferred"][row][col]
         low = score is not None and score < 0.5
-        flag = edge or inferred or low
+        suspect_ink = ink is not None and bool(ink[i])
+        if ink is not None:
+            entry["review_ink"] = suspect_ink
+        flag = edge or inferred or low or suspect_ink
         flagged += int(flag)
         entry.update(
             file=key + ".png",
@@ -176,6 +190,9 @@ def crop(path, out, record=None, layout=None, legacy=False):
         suffix = (
             ("*" if inferred else "") + ("?" if low else "") + ("!" if edge else "")
         )
+        if suspect_ink:
+            color = "#FF4283"
+            suffix += "#"
         draw.rectangle((left, top, right - 1, bottom - 1), outline=color, width=2)
         draw.text(
             (left + 3, top + 2),

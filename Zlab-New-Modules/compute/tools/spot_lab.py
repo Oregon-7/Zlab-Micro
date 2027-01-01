@@ -345,12 +345,13 @@ def _analyze(photo, layout, *, legacy):
         "height": photo.height,
     }
     detection = None
+    ink = None
     if layout or not legacy:
         if layout:
             centers, spacing = manual_grid(layout, np.array(photo.size))
             spacing = np.full(centers.shape[:2], spacing)
         else:
-            from tools.grid_boxes import local_spacing
+            from tools.grid_boxes import ink_candidates, local_spacing, square_tiles
             from tools.grid_locator import MODEL, locate
 
             result.update(model=MODEL, grid_review=True)
@@ -360,6 +361,16 @@ def _analyze(photo, layout, *, legacy):
             centers = detection["centers"]
             spacing = local_spacing(centers)
             result["grid_review"] = detection["review"]
+            if "grid_nodes" in detection:
+                nodes = detection["grid_nodes"]
+                tiles = square_tiles(centers, photo.size, nodes)
+                ink = ink_candidates(gray, tiles).reshape(spacing.shape)
+                result["grid_nodes"] = nodes.tolist()
+                # Both the polarity probe and the inclusive inspection circle must fit.
+                boxes = np.array([t["box"] for t in tiles]).reshape(*spacing.shape, 4)
+                pixels = np.floor(centers)
+                radius = np.minimum(pixels - boxes[..., :2], boxes[..., 2:] - 1 - pixels).min(axis=2)
+                spacing = np.minimum(spacing, radius / 0.46)
         # Determine colony polarity inside selected cells, independently of plate edges and lettering.
         values = []
         for (x, y), pitch in zip(centers.reshape(-1, 2), spacing.ravel()):
@@ -397,6 +408,9 @@ def _analyze(photo, layout, *, legacy):
                 inferred = bool(detection["inferred"][i, j])
                 spot.update(grid_score=round(score, 4), grid_inferred=inferred,
                             grid_review=inferred or score < 0.5)
+                if ink is not None:
+                    spot["grid_ink"] = bool(ink[i, j])
+                    spot["grid_review"] |= spot["grid_ink"]
             result["spots"].append(spot)
     return result
 

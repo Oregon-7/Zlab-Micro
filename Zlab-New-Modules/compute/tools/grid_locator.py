@@ -8,7 +8,8 @@ from PIL import Image
 from scipy import ndimage as ndi
 from scipy.special import expit
 
-from .grid_boxes import local_spacing
+from . import printed_grid
+from .grid_boxes import local_spacing, square_tiles
 
 MODEL = "gridnet-v2"
 WEIGHTS = Path(__file__).with_name("gridnet_v2.onnx")
@@ -314,7 +315,7 @@ def _postprocess(photo, centers, conf):
     return centers, conf, inferred, suspect
 
 
-def locate(photo):
+def _locate_view(photo):
     """Return oriented pixel centers and review information, or None on insufficient evidence."""
     det = _detect(photo)
     if det is None:
@@ -382,3 +383,83 @@ def locate(photo):
         "review": bool(review),
         "model": MODEL,
     }
+
+
+def _panel_views(panel, step):
+    """Check the independent frame against two orientations of the detector."""
+    shape = (panel.height // step, panel.width // step)
+    expected = np.indices(shape)[::-1].transpose(1, 2, 0) + 0.5
+    accepted = []
+    for mode in (
+        None,
+        Image.Transpose.FLIP_LEFT_RIGHT,
+        Image.Transpose.ROTATE_90,
+        Image.Transpose.FLIP_TOP_BOTTOM,
+    ):
+        prediction = _locate_view(panel if mode is None else panel.transpose(mode))
+        if prediction is None:
+            continue
+        centers, scores, inferred = (
+            prediction[k] for k in ("centers", "scores", "inferred")
+        )
+        if mode == Image.Transpose.FLIP_LEFT_RIGHT:
+            centers = centers[:, ::-1] * [-1, 1] + [panel.width, 0]
+            scores, inferred = scores[:, ::-1], inferred[:, ::-1]
+        elif mode == Image.Transpose.ROTATE_90:
+            centers = np.rot90(centers, -1)[..., ::-1] * [-1, 1] + [panel.width, 0]
+            scores, inferred = np.rot90(scores, -1), np.rot90(inferred, -1)
+        elif mode == Image.Transpose.FLIP_TOP_BOTTOM:
+            centers = centers[::-1] * [1, -1] + [0, panel.height]
+            scores, inferred = scores[::-1], inferred[::-1]
+        if scores.shape != shape or inferred.mean() > 0.55:
+            continue
+        error = np.abs(centers / step - expected).max(axis=2)
+        if error.max() > 0.36 or np.percentile(error, 90) > 0.21:
+            continue
+        current = dict(prediction, centers=centers, scores=scores, inferred=inferred)
+        for other in accepted:
+            residual = np.linalg.norm(other["centers"] - centers, axis=2) / step
+            if np.percentile(residual, 90) <= 0.23:
+                # Keep scores and flags paired with the selected view, in original row order.
+                result = max((other, current), key=lambda p: p["scores"].mean())
+                result["review"] |= bool(residual.max() > 0.25 or len(accepted) > 1)
+                return result
+        accepted.append(current)
+    return None
+
+
+def locate(photo):
+    """Use printed boundaries only when the rectified detector confirms the grid."""
+    original = _locate_view(photo)
+    nodes = printed_grid.find_nodes(photo)
+    if nodes is None:
+        return original
+    panel, step = printed_grid.rectify(photo, nodes)
+    # An empty printed template can itself excite the network on the raw image.
+    rows, cols = np.array(nodes.shape[:2]) - 1
+    # A gentle reflection over a blank panel can span many gray levels.
+    # Look for local contrast inside cells, away from frame and rule strokes.
+    pixels = np.asarray(panel, dtype=np.float32)
+    residual = pixels - ndi.gaussian_filter(pixels, step * 0.04)
+    interior = residual.reshape(rows, step, cols, step)
+    pad = max(2, step // 8)
+    if np.max(np.ptp(interior[:, pad:-pad, :, pad:-pad], axis=(1, 3))) < 6:
+        return None
+    result = _panel_views(panel, step)
+    if result is not None:
+        xy = printed_grid.back_project(nodes, result["centers"], step)
+        try:
+            square_tiles(xy, photo.size, nodes)
+        except ValueError:
+            pass  # A small or distorted cell cannot be sampled safely.
+        else:
+            result.update(centers=xy, grid_nodes=nodes)
+            result["review"] |= original is None or original["scores"].shape != (
+                rows,
+                cols,
+            )
+            return result
+    # Never create a layout from lines alone.
+    if original is not None:
+        original["review"] = True
+    return original

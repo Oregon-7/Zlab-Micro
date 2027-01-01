@@ -85,7 +85,7 @@ def predict(photo, target, *, old):
         entries = tiles(layout, photo.size)
         inferred = np.zeros(xy.shape[:2], dtype=bool)
     else:
-        entries = square_tiles(xy, photo.size)
+        entries = square_tiles(xy, photo.size, result.get("grid_nodes"))
         inferred = result["inferred"]
     metrics["boxes"] = [
         [*entry["box"], *center.tolist(), bool(missing)]
