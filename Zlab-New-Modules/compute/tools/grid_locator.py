@@ -8,7 +8,7 @@ from PIL import Image
 from scipy import ndimage as ndi
 from scipy.special import expit
 
-from . import printed_grid
+from . import grid_spacing, printed_grid
 from .grid_boxes import local_spacing, square_tiles
 
 MODEL = "gridnet-v2"
@@ -317,7 +317,11 @@ def _postprocess(photo, centers, conf):
 
 def _locate_view(photo):
     """Return oriented pixel centers and review information, or None on insufficient evidence."""
-    det = _detect(photo)
+    return _decode(photo, _detect(photo))
+
+
+def _decode(photo, det):
+    """Decode raw peaks, retaining the same detections for the spacing check."""
     if det is None:
         return None
     xy, scores, pitch, skew, sides, offset, dims = det
@@ -429,11 +433,19 @@ def _panel_views(panel, step):
 
 
 def locate(photo):
-    """Use printed boundaries only when the rectified detector confirms the grid."""
-    original = _locate_view(photo)
+    """Prefer confirmed printed boundaries, otherwise check recurring center spacings."""
     nodes = printed_grid.find_nodes(photo)
     if nodes is None:
-        return original
+        det = _detect(photo)
+        return grid_spacing.refine(
+            photo,
+            det,
+            _decode(photo, det),
+            detect=_detect,
+            projective=_projective,
+            model=MODEL,
+        )
+    original = _locate_view(photo)
     panel, step = printed_grid.rectify(photo, nodes)
     # An empty printed template can itself excite the network on the raw image.
     rows, cols = np.array(nodes.shape[:2]) - 1

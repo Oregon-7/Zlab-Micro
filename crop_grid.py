@@ -112,7 +112,11 @@ def read_layout(photo, path, record, layout, legacy=False):
         }
         if "grid_nodes" in result:
             item["grid_nodes"] = result["grid_nodes"]
-        return result["model"], point_grid(item, photo.size)
+        grid = point_grid(item, photo.size)
+        # Only attach diagnostics from this run. A manual replay may have moved centers.
+        if result.get("grid_method") == "spacing":
+            grid.update(grid_method="spacing", pitch_px=result["pitch_px"].tolist())
+        return result["model"], grid
     grid = {key: item[key] for key in ("rows", "cols", "anchors")}
     if any(
         type(grid[key]) is not int or not 2 <= grid[key] <= 32

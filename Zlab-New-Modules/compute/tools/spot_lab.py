@@ -361,6 +361,8 @@ def _analyze(photo, layout, *, legacy):
             centers = detection["centers"]
             spacing = local_spacing(centers)
             result["grid_review"] = detection["review"]
+            if detection.get("grid_method") == "spacing":
+                result.update(grid_method="spacing", pitch_px=detection["pitch_px"].tolist())
             if "grid_nodes" in detection:
                 nodes = detection["grid_nodes"]
                 tiles = square_tiles(centers, photo.size, nodes)
