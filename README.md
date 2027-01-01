@@ -1,6 +1,8 @@
 # Zlab-Micro
 
-ZLab 稀释点样图像分析的私有研究仓库。包含整图定位、计数方格裁切、单格识别、图像标注、项目权重和历次离线报告。
+ZLab 稀释点样图像分析研究仓库。包含整图定位、计数方格裁切、单格识别、图像标注、项目权重和历次离线报告。
+
+**整图定位已切换到 GridNet v2。** 模型先找点样位置，程序再补齐阵列中缺少信号的格子。完全空白的位置也保留行列编号和裁切框。紫色星号提示位置需要复核，补框本身不会产生菌落计数。[模型和对照结果](grid_training/README.md) · [交互预览](grid_training/results/preview/index.html)（下载后打开，选「单格空白」）
 
 H38-v3 使用**多门控混合专家模型（MoE）**进行单格菌落定位和计数。**RGB 显色识别待开发**，当前模型会把彩色输入转成灰度，无法判断 X-Gal 蓝色等级。
 
@@ -12,17 +14,18 @@ H38-v3 使用**多门控混合专家模型（MoE）**进行单格菌落定位和
 
 ```powershell
 python -m pip install -r requirements-cpu.txt
-python crop_grid.py "点样识别数据与验证/photos/H36.png" --out "outputs/auto"
+python crop_grid.py "点样识别数据与验证/photos/H36.png" --out "outputs/gridnet"
 ```
 
-结果应为 **6 行 × 4 列**。查看 `outputs/auto/preview.png` 确认格子的位置。每格单独导出，例如 `2-4.png` 是第 2 行第 4 列。[示例框选图](examples/H36-preview.png) · [手工校正示例](examples/H36-layout.json)
+结果应为 **6 行 × 4 列**。查看 `outputs/gridnet/preview.png` 确认格子的位置。每格单独导出，例如 `2-4.png` 是第 2 行第 4 列。[示例框选图](examples/H36-gridnet.png) · [手工校正示例](examples/H36-layout.json)
 
 ## 模型选择
 
 | 场景 | 实现与权重 | 使用范围 |
 |---|---|---|
-| 整图定位 | [spot_lab.py](Zlab-New-Modules/compute/tools/spot_lab.py) · [spot_policy.py](Zlab-New-Modules/compute/tools/spot_policy.py) · [spot_policy.json](Zlab-New-Modules/compute/tools/spot_policy.json) | `spot-bandit-v1` 选择阵列和校正点位 |
-| 导出方格 | [crop_grid.py](crop_grid.py) · [标注工具的 tiles 函数](Zlab-New-Modules/compute/training/spot_labeler/server.py) | 自动、已核对坐标和手工三点三种入口 |
+| 整图定位 | [GridNet v2](Zlab-New-Modules/compute/tools/grid_locator.py) · [ONNX 权重](Zlab-New-Modules/compute/tools/gridnet_v2.onnx) · [计算入口](Zlab-New-Modules/compute/tools/spot_lab.py) | 自动识别逐格中心和局部间距，保留推断位置 |
+| 导出方格 | [crop_grid.py](crop_grid.py) · [逐格裁切](Zlab-New-Modules/compute/tools/grid_boxes.py) | 默认使用新模型，支持逐格重放、手工三点和已核对坐标 |
+| 历史对照 | [spot_policy.py](Zlab-New-Modules/compute/tools/spot_policy.py) · [spot_policy.json](Zlab-New-Modules/compute/tools/spot_policy.json) | 用 `--legacy` 复测 `spot-bandit-v1` |
 | 试用单格计数 | [H38-v3 全量模型](点样识别数据与验证/H38-v3/models/all/) · [CPU 推理](点样识别数据与验证/H38-v3/circles.py) | 已用全部 389 格训练，无独立测试分数 |
 | 复核固定 78 格 | [单折模型与配置](点样识别数据与验证/H38-v3-扩展对照/models/random_1/) · [测试清单](点样识别数据与验证/H38-v3-扩展对照/test.csv) | 233 格训练、78 格验证、78 格测试 |
 | 评估新照片 | [按原图划分的五折权重](点样识别数据与验证/H38-v3/models/) · [五折报告](点样识别数据与验证/H38-v3/results/识别对照.html) | 对应编号使用 `photo_1` 到 `photo_5`，每张照片只在一折参加测试 |
@@ -65,8 +68,8 @@ python crop_grid.py "点样识别数据与验证/photos/H36.png" --out "outputs/
 
 ## 归档说明
 
-`Zlab-New-Modules/compute` 只保留上游提交 `16aa478e9dc73d15e91ffc3bf7071ac062aa03e0` 中与点样工具及其依赖相关的文件。目录名沿用原实验的相对路径。实验脚本会写文件，请在副本运行。单折训练脚本在服务器上与 H38-v3 的公共 Python 模块和数据快照放在同一工作目录，见[单折记录](点样识别数据与验证/H38-v3-扩展对照/README.md)。
+`Zlab-New-Modules/compute` 源于上游提交 `16aa478e9dc73d15e91ffc3bf7071ac062aa03e0` 的点样工具，本仓库已独立更新整图定位。目录名沿用原实验的相对路径。实验脚本会写文件，请在副本运行。单折训练脚本在服务器上与 H38-v3 的公共 Python 模块和数据快照放在同一工作目录，见[单折记录](点样识别数据与验证/H38-v3-扩展对照/README.md)。
 
-本仓库为非公开归档，未授予公开分发许可。原始材料、第三方代码及数据的许可和来源声明仍有效。归档包含本项目各阶段训练的权重。外部对照权重、通用预训练底模、MCount 实现和本机运行环境均未收录。对照预测和报告可以直接查看，依赖外部模型的完整重跑脚本需要另外的原始资源。
+仓库公开可见，未另行授予公开分发许可。原始材料、第三方代码及数据的许可和来源声明仍有效。归档包含本项目各阶段训练的权重。外部对照权重、通用预训练底模、MCount 实现和本机运行环境均未收录。对照预测和报告可以直接查看，依赖外部模型的完整重跑脚本需要另外的原始资源。
 
 文本记录已替换本机和服务器路径前缀。模型二进制文件保持原字节，以便校验。使用 `python verify_archive.py` 可校验[文件清单](SHA256SUMS.txt)、照片裁切结果、数据库和固定数据划分。

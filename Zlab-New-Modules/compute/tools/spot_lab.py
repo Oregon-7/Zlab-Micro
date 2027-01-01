@@ -321,7 +321,16 @@ def manual_grid(layout, size):
     return centers, spacing
 
 
+def analyze_legacy(photo, layout=None):
+    """Reproduce the pre-GridNet path for comparisons and old experiments."""
+    return _analyze(photo, layout, legacy=True)
+
+
 def analyze(photo, layout=None):
+    return _analyze(photo, layout, legacy=False)
+
+
+def _analyze(photo, layout, *, legacy):
     gray = np.asarray(photo.convert("L"))
     guide = photo.convert("L")
     guide.thumbnail((640, 640))
@@ -335,12 +344,26 @@ def analyze(photo, layout=None):
         "width": photo.width,
         "height": photo.height,
     }
-    if layout:
-        centers, spacing = manual_grid(layout, np.array(photo.size))
+    detection = None
+    if layout or not legacy:
+        if layout:
+            centers, spacing = manual_grid(layout, np.array(photo.size))
+            spacing = np.full(centers.shape[:2], spacing)
+        else:
+            from tools.grid_boxes import local_spacing
+            from tools.grid_locator import MODEL, locate
+
+            result.update(model=MODEL, grid_review=True)
+            detection = locate(photo)
+            if detection is None:
+                return result
+            centers = detection["centers"]
+            spacing = local_spacing(centers)
+            result["grid_review"] = detection["review"]
         # Determine colony polarity inside selected cells, independently of plate edges and lettering.
         values = []
-        for x, y in centers.reshape(-1, 2):
-            r = max(3, round(spacing * 0.4))
+        for (x, y), pitch in zip(centers.reshape(-1, 2), spacing.ravel()):
+            r = max(3, round(pitch * 0.4))
             yy, xx = np.ogrid[
                 max(0, int(y) - r) : min(gray.shape[0], int(y) + r + 1),
                 max(0, int(x) - r) : min(gray.shape[1], int(x) + r + 1),
@@ -361,14 +384,20 @@ def analyze(photo, layout=None):
         centers = spot_policy.complete_grid(centers, spacing, sign * residual, noise)
         scale = np.array(photo.size) / guide.size
         centers = centers * scale
-        spacing *= min(scale)
+        spacing = np.full(centers.shape[:2], spacing * min(scale))
     if not np.all((centers >= 0) & (centers < photo.size)):
         return result
     result.update(rows=centers.shape[0], cols=centers.shape[1])
-    for row in centers:
-        for center in row:
-            args = gray, center, spacing * 0.46, sign, noise
-            result["spots"].append(spot_policy.classify(*args, inspect_spot(*args)))
+    for i, row in enumerate(centers):
+        for j, center in enumerate(row):
+            args = gray, center, spacing[i, j] * 0.46, sign, noise
+            spot = spot_policy.classify(*args, inspect_spot(*args))
+            if detection is not None:
+                score = float(detection["scores"][i, j])
+                inferred = bool(detection["inferred"][i, j])
+                spot.update(grid_score=round(score, 4), grid_inferred=inferred,
+                            grid_review=inferred or score < 0.5)
+            result["spots"].append(spot)
     return result
 
 

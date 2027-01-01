@@ -1,4 +1,6 @@
-# 点样照片识别模型
+# 点样照片识别模型（历史基线）
+
+本文记录 `spot-bandit-v1`。Zlab-Micro 默认自动定位已切换为 [GridNet v2](../../../grid_training/README.md)，旧定位可用 `spot_lab.analyze_legacy` 或 `crop_grid.py --legacy` 复现。本目录的 `evaluate_spot_policy.py` 仍评估旧版策略。下文的部署说明只适用于历史版本。
 
 `spot_lab.run` 沿用现有计算协议。新分析和手动校正会生成 `counting_version=3`、`model=spot-bandit-v1`。旧会话保留原结果。无需数据库迁移。部署时将 `tools/spot_policy.json` 和 `tools/spot_policy.py` 与 `tools/spot_lab.py` 放在同一目录。服务启动后会缓存权重，更换文件需要重启计算进程。
 

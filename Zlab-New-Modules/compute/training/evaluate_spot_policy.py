@@ -135,7 +135,7 @@ def synthetic(out):
         photo, grid, pitch = generated_plate(seed)
         if seed % 2 == 0:
             photo = photo.point(lambda x: 255 - x)
-        result = lab.analyze(photo)
+        result = lab.analyze_legacy(photo)
         good, error = check_grid(result, grid, pitch)
         grids.append({"seed": seed, "matched": good, "mean_pitch_error": error})
     write_csv(out / "synthetic_grids.csv", grids)
@@ -155,13 +155,13 @@ def main():
     options.out.mkdir(exist_ok=True, parents=True)
     records = manifest(options.folder)
     test = [r for r in records if r["split"] == "test"]
-    results = {"policy": benchmark(options.folder, test, lab.analyze, options.out, "policy")}
+    results = {"policy": benchmark(options.folder, test, lab.analyze_legacy, options.out, "policy")}
     audit = options.folder / "audit"
     if (audit / "labels.json").is_file():
         extra = json.loads((audit / "labels.json").read_text(encoding="utf-8"))
         if len({r["sha256"] for r in records + extra}) != len(records) + len(extra):
             raise ValueError("Overlapping or duplicate audit images")
-        results["audit"] = benchmark(audit, extra, lab.analyze, options.out, "audit")
+        results["audit"] = benchmark(audit, extra, lab.analyze_legacy, options.out, "audit")
     if options.baseline:
         import old_spot_lab
 

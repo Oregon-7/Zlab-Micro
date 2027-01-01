@@ -1,0 +1,362 @@
+{
+  "test/perspective": {
+    "n": 21,
+    "sites": 652,
+    "old": {
+      "same_shape": 10,
+      "matched": 8,
+      "mean_error_same_shape": 0.22752,
+      "hits": 177,
+      "review": 0,
+      "wrong_without_review": 13,
+      "median_ms": 167.78
+    },
+    "new": {
+      "same_shape": 18,
+      "matched": 17,
+      "mean_error_same_shape": 0.10907,
+      "hits": 532,
+      "review": 6,
+      "wrong_without_review": 3,
+      "median_ms": 7.32
+    },
+    "gained": 10,
+    "lost": 1
+  },
+  "test/uneven": {
+    "n": 21,
+    "sites": 652,
+    "old": {
+      "same_shape": 11,
+      "matched": 7,
+      "mean_error_same_shape": 0.24954,
+      "hits": 171,
+      "review": 0,
+      "wrong_without_review": 14,
+      "median_ms": 183.3
+    },
+    "new": {
+      "same_shape": 17,
+      "matched": 16,
+      "mean_error_same_shape": 0.14659,
+      "hits": 436,
+      "review": 5,
+      "wrong_without_review": 2,
+      "median_ms": 7.39
+    },
+    "gained": 10,
+    "lost": 1
+  },
+  "test/missing_column": {
+    "n": 21,
+    "sites": 652,
+    "old": {
+      "same_shape": 17,
+      "matched": 17,
+      "mean_error_same_shape": 0.07684,
+      "hits": 529,
+      "review": 0,
+      "wrong_without_review": 4,
+      "median_ms": 173.24
+    },
+    "new": {
+      "same_shape": 18,
+      "matched": 18,
+      "mean_error_same_shape": 0.07738,
+      "hits": 530,
+      "review": 6,
+      "wrong_without_review": 0,
+      "median_ms": 7.36
+    },
+    "gained": 2,
+    "lost": 1
+  },
+  "test/glare": {
+    "n": 21,
+    "sites": 652,
+    "old": {
+      "same_shape": 15,
+      "matched": 15,
+      "mean_error_same_shape": 0.05309,
+      "hits": 500,
+      "review": 0,
+      "wrong_without_review": 6,
+      "median_ms": 178.13
+    },
+    "new": {
+      "same_shape": 17,
+      "matched": 17,
+      "mean_error_same_shape": 0.06973,
+      "hits": 503,
+      "review": 7,
+      "wrong_without_review": 1,
+      "median_ms": 7.62
+    },
+    "gained": 3,
+    "lost": 1
+  },
+  "test/rim": {
+    "n": 21,
+    "sites": 652,
+    "old": {
+      "same_shape": 14,
+      "matched": 14,
+      "mean_error_same_shape": 0.06738,
+      "hits": 471,
+      "review": 0,
+      "wrong_without_review": 7,
+      "median_ms": 191.53
+    },
+    "new": {
+      "same_shape": 19,
+      "matched": 19,
+      "mean_error_same_shape": 0.06875,
+      "hits": 576,
+      "review": 4,
+      "wrong_without_review": 1,
+      "median_ms": 7.42
+    },
+    "gained": 5,
+    "lost": 0
+  },
+  "audit/perspective": {
+    "n": 11,
+    "sites": 332,
+    "old": {
+      "same_shape": 7,
+      "matched": 4,
+      "mean_error_same_shape": 0.32606,
+      "hits": 118,
+      "review": 0,
+      "wrong_without_review": 7,
+      "median_ms": 109.58
+    },
+    "new": {
+      "same_shape": 11,
+      "matched": 11,
+      "mean_error_same_shape": 0.11453,
+      "hits": 303,
+      "review": 0,
+      "wrong_without_review": 0,
+      "median_ms": 7.77
+    },
+    "gained": 7,
+    "lost": 0
+  },
+  "audit/uneven": {
+    "n": 11,
+    "sites": 332,
+    "old": {
+      "same_shape": 5,
+      "matched": 3,
+      "mean_error_same_shape": 0.26801,
+      "hits": 85,
+      "review": 0,
+      "wrong_without_review": 8,
+      "median_ms": 100.94
+    },
+    "new": {
+      "same_shape": 9,
+      "matched": 9,
+      "mean_error_same_shape": 0.12036,
+      "hits": 240,
+      "review": 1,
+      "wrong_without_review": 1,
+      "median_ms": 8.03
+    },
+    "gained": 6,
+    "lost": 0
+  },
+  "audit/missing_column": {
+    "n": 11,
+    "sites": 332,
+    "old": {
+      "same_shape": 11,
+      "matched": 11,
+      "mean_error_same_shape": 0.05507,
+      "hits": 298,
+      "review": 0,
+      "wrong_without_review": 0,
+      "median_ms": 96.72
+    },
+    "new": {
+      "same_shape": 11,
+      "matched": 11,
+      "mean_error_same_shape": 0.0712,
+      "hits": 319,
+      "review": 0,
+      "wrong_without_review": 0,
+      "median_ms": 7.74
+    },
+    "gained": 0,
+    "lost": 0
+  },
+  "audit/glare": {
+    "n": 11,
+    "sites": 332,
+    "old": {
+      "same_shape": 11,
+      "matched": 11,
+      "mean_error_same_shape": 0.05908,
+      "hits": 304,
+      "review": 0,
+      "wrong_without_review": 0,
+      "median_ms": 128.28
+    },
+    "new": {
+      "same_shape": 11,
+      "matched": 11,
+      "mean_error_same_shape": 0.06173,
+      "hits": 324,
+      "review": 0,
+      "wrong_without_review": 0,
+      "median_ms": 7.94
+    },
+    "gained": 0,
+    "lost": 0
+  },
+  "audit/rim": {
+    "n": 11,
+    "sites": 332,
+    "old": {
+      "same_shape": 10,
+      "matched": 10,
+      "mean_error_same_shape": 0.05775,
+      "hits": 268,
+      "review": 0,
+      "wrong_without_review": 1,
+      "median_ms": 111.39
+    },
+    "new": {
+      "same_shape": 11,
+      "matched": 11,
+      "mean_error_same_shape": 0.0598,
+      "hits": 325,
+      "review": 0,
+      "wrong_without_review": 0,
+      "median_ms": 7.68
+    },
+    "gained": 1,
+    "lost": 0
+  },
+  "combined/perspective": {
+    "n": 32,
+    "sites": 984,
+    "old": {
+      "same_shape": 17,
+      "matched": 12,
+      "mean_error_same_shape": 0.2681,
+      "hits": 295,
+      "review": 0,
+      "wrong_without_review": 20,
+      "median_ms": 157.24
+    },
+    "new": {
+      "same_shape": 29,
+      "matched": 28,
+      "mean_error_same_shape": 0.11114,
+      "hits": 835,
+      "review": 6,
+      "wrong_without_review": 3,
+      "median_ms": 7.43
+    },
+    "gained": 17,
+    "lost": 1
+  },
+  "combined/uneven": {
+    "n": 32,
+    "sites": 984,
+    "old": {
+      "same_shape": 16,
+      "matched": 10,
+      "mean_error_same_shape": 0.25531,
+      "hits": 256,
+      "review": 0,
+      "wrong_without_review": 22,
+      "median_ms": 161.99
+    },
+    "new": {
+      "same_shape": 26,
+      "matched": 25,
+      "mean_error_same_shape": 0.13751,
+      "hits": 676,
+      "review": 6,
+      "wrong_without_review": 3,
+      "median_ms": 7.63
+    },
+    "gained": 16,
+    "lost": 1
+  },
+  "combined/missing_column": {
+    "n": 32,
+    "sites": 984,
+    "old": {
+      "same_shape": 28,
+      "matched": 28,
+      "mean_error_same_shape": 0.06829,
+      "hits": 827,
+      "review": 0,
+      "wrong_without_review": 4,
+      "median_ms": 166.58
+    },
+    "new": {
+      "same_shape": 29,
+      "matched": 29,
+      "mean_error_same_shape": 0.07504,
+      "hits": 849,
+      "review": 6,
+      "wrong_without_review": 0,
+      "median_ms": 7.62
+    },
+    "gained": 2,
+    "lost": 1
+  },
+  "combined/glare": {
+    "n": 32,
+    "sites": 984,
+    "old": {
+      "same_shape": 26,
+      "matched": 26,
+      "mean_error_same_shape": 0.05562,
+      "hits": 804,
+      "review": 0,
+      "wrong_without_review": 6,
+      "median_ms": 169.19
+    },
+    "new": {
+      "same_shape": 28,
+      "matched": 28,
+      "mean_error_same_shape": 0.06659,
+      "hits": 827,
+      "review": 7,
+      "wrong_without_review": 1,
+      "median_ms": 7.73
+    },
+    "gained": 3,
+    "lost": 1
+  },
+  "combined/rim": {
+    "n": 32,
+    "sites": 984,
+    "old": {
+      "same_shape": 24,
+      "matched": 24,
+      "mean_error_same_shape": 0.06337,
+      "hits": 739,
+      "review": 0,
+      "wrong_without_review": 8,
+      "median_ms": 172.25
+    },
+    "new": {
+      "same_shape": 30,
+      "matched": 30,
+      "mean_error_same_shape": 0.06547,
+      "hits": 901,
+      "review": 4,
+      "wrong_without_review": 1,
+      "median_ms": 7.62
+    },
+    "gained": 6,
+    "lost": 0
+  }
+}
