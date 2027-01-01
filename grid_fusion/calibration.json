@@ -1,0 +1,79 @@
+{
+  "train": 79,
+  "augmentations": 96,
+  "candidates": [
+    {
+      "views": 1,
+      "threshold": 0.15,
+      "matched": 157,
+      "hits": 4399,
+      "silent": 3
+    },
+    {
+      "views": 1,
+      "threshold": 0.25,
+      "matched": 153,
+      "hits": 4359,
+      "silent": 5
+    },
+    {
+      "views": 1,
+      "threshold": 0.35,
+      "matched": 154,
+      "hits": 4366,
+      "silent": 6
+    },
+    {
+      "views": 1,
+      "threshold": 0.45,
+      "matched": 153,
+      "hits": 4333,
+      "silent": 9
+    },
+    {
+      "views": 3,
+      "threshold": 0.15,
+      "matched": 134,
+      "hits": 3719,
+      "silent": 4
+    },
+    {
+      "views": 3,
+      "threshold": 0.25,
+      "matched": 139,
+      "hits": 3803,
+      "silent": 4
+    },
+    {
+      "views": 3,
+      "threshold": 0.35,
+      "matched": 145,
+      "hits": 4012,
+      "silent": 5
+    },
+    {
+      "views": 3,
+      "threshold": 0.45,
+      "matched": 145,
+      "hits": 4069,
+      "silent": 10
+    }
+  ],
+  "selected": {
+    "1": {
+      "views": 1,
+      "threshold": 0.15,
+      "matched": 157,
+      "hits": 4399,
+      "silent": 3
+    },
+    "3": {
+      "views": 3,
+      "threshold": 0.45,
+      "matched": 145,
+      "hits": 4069,
+      "silent": 10
+    }
+  },
+  "sha256": "da5b25096cb22a587e4ce2b7fe47f4213fc8c0b4832ccd14d8497b6d7eca90f4"
+}

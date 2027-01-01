@@ -1,0 +1,597 @@
+{
+  "metric": "Correct shape and mean center error below 0.25 local pitches. Hits require correct shape and individual error below 0.25. No result counts as review. Silent errors are unmatched layouts without review.",
+  "warning": "A, B, C reuse the same 32 photographs. C uses new draws of the same generators.",
+  "groups": {
+    "original": {
+      "n": 32,
+      "sites": 984,
+      "gridnet": {
+        "matched": 31,
+        "hits": 924,
+        "review": 6,
+        "silent_error": 0,
+        "no_result": 0
+      },
+      "yolo": {
+        "matched": 29,
+        "hits": 910,
+        "review": 7,
+        "silent_error": 0,
+        "no_result": 0
+      },
+      "fusion": {
+        "matched": 32,
+        "hits": 945,
+        "review": 6,
+        "silent_error": 0,
+        "no_result": 0
+      },
+      "sha256": "91d55a57b62831d979a4831ef85ef48fb4dc85fba8bb5f3d200640720b452500",
+      "matches_reference": true
+    },
+    "A/variants": {
+      "n": 160,
+      "sites": 4920,
+      "gridnet": {
+        "matched": 140,
+        "hits": 4088,
+        "review": 29,
+        "silent_error": 8,
+        "no_result": 0
+      },
+      "yolo": {
+        "matched": 139,
+        "hits": 4215,
+        "review": 36,
+        "silent_error": 6,
+        "no_result": 2
+      },
+      "fusion": {
+        "matched": 153,
+        "hits": 4473,
+        "review": 39,
+        "silent_error": 2,
+        "no_result": 0
+      },
+      "sha256": "dfe3c90562cc8a684cb832cd5517b7d99aeef22af2451fb64cc05decc8805f63",
+      "matches_reference": true,
+      "cases": {
+        "perspective": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 28,
+            "hits": 835,
+            "review": 6,
+            "silent_error": 3,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 28,
+            "hits": 887,
+            "review": 7,
+            "silent_error": 2,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 31,
+            "hits": 908,
+            "review": 8,
+            "silent_error": 1,
+            "no_result": 0
+          }
+        },
+        "uneven": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 25,
+            "hits": 676,
+            "review": 6,
+            "silent_error": 3,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 24,
+            "hits": 660,
+            "review": 9,
+            "silent_error": 1,
+            "no_result": 2
+          },
+          "fusion": {
+            "matched": 29,
+            "hits": 805,
+            "review": 12,
+            "silent_error": 0,
+            "no_result": 0
+          }
+        },
+        "missing_column": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 29,
+            "hits": 849,
+            "review": 6,
+            "silent_error": 0,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 29,
+            "hits": 891,
+            "review": 9,
+            "silent_error": 0,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 31,
+            "hits": 915,
+            "review": 6,
+            "silent_error": 0,
+            "no_result": 0
+          }
+        },
+        "glare": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 28,
+            "hits": 827,
+            "review": 7,
+            "silent_error": 1,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 29,
+            "hits": 893,
+            "review": 6,
+            "silent_error": 1,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 30,
+            "hits": 901,
+            "review": 8,
+            "silent_error": 1,
+            "no_result": 0
+          }
+        },
+        "rim": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 30,
+            "hits": 901,
+            "review": 4,
+            "silent_error": 1,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 29,
+            "hits": 884,
+            "review": 5,
+            "silent_error": 2,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 32,
+            "hits": 944,
+            "review": 5,
+            "silent_error": 0,
+            "no_result": 0
+          }
+        }
+      }
+    },
+    "A/synthetic": {
+      "n": 72,
+      "sites": 3017,
+      "gaps": 273,
+      "gridnet": {
+        "matched": 67,
+        "hits": 2814,
+        "review": 49,
+        "silent_error": 4,
+        "no_result": 1,
+        "gaps_covered": 251,
+        "ink_boxes": 47
+      },
+      "yolo": {
+        "matched": 66,
+        "hits": 2790,
+        "review": 52,
+        "silent_error": 5,
+        "no_result": 1,
+        "gaps_covered": 249,
+        "ink_boxes": 45
+      },
+      "fusion": {
+        "matched": 71,
+        "hits": 2937,
+        "review": 61,
+        "silent_error": 0,
+        "no_result": 1,
+        "gaps_covered": 263,
+        "ink_boxes": 0
+      },
+      "sha256": "282b6aff0d3f1c0fa91c5fb1f2dbf46327b565b1044df81d09b7b9dac6b96caa",
+      "matches_reference": true
+    },
+    "B/variants": {
+      "n": 160,
+      "sites": 4920,
+      "gridnet": {
+        "matched": 139,
+        "hits": 4148,
+        "review": 33,
+        "silent_error": 8,
+        "no_result": 2
+      },
+      "yolo": {
+        "matched": 137,
+        "hits": 4138,
+        "review": 41,
+        "silent_error": 7,
+        "no_result": 2
+      },
+      "fusion": {
+        "matched": 144,
+        "hits": 4304,
+        "review": 42,
+        "silent_error": 4,
+        "no_result": 2
+      },
+      "sha256": "0fb32cec3c3c38da9f00e9f69c8e9686183704950e36f9c86bb74ed1e6ff0a61",
+      "matches_reference": true,
+      "cases": {
+        "perspective": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 29,
+            "hits": 877,
+            "review": 7,
+            "silent_error": 2,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 29,
+            "hits": 864,
+            "review": 9,
+            "silent_error": 1,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 30,
+            "hits": 901,
+            "review": 7,
+            "silent_error": 2,
+            "no_result": 0
+          }
+        },
+        "uneven": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 23,
+            "hits": 680,
+            "review": 8,
+            "silent_error": 2,
+            "no_result": 1
+          },
+          "yolo": {
+            "matched": 22,
+            "hits": 613,
+            "review": 9,
+            "silent_error": 4,
+            "no_result": 1
+          },
+          "fusion": {
+            "matched": 23,
+            "hits": 675,
+            "review": 14,
+            "silent_error": 0,
+            "no_result": 1
+          }
+        },
+        "missing_column": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 30,
+            "hits": 867,
+            "review": 6,
+            "silent_error": 0,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 29,
+            "hits": 888,
+            "review": 9,
+            "silent_error": 0,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 32,
+            "hits": 933,
+            "review": 6,
+            "silent_error": 0,
+            "no_result": 0
+          }
+        },
+        "glare": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 29,
+            "hits": 888,
+            "review": 9,
+            "silent_error": 1,
+            "no_result": 1
+          },
+          "yolo": {
+            "matched": 28,
+            "hits": 866,
+            "review": 8,
+            "silent_error": 1,
+            "no_result": 1
+          },
+          "fusion": {
+            "matched": 29,
+            "hits": 895,
+            "review": 9,
+            "silent_error": 1,
+            "no_result": 1
+          }
+        },
+        "rim": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 28,
+            "hits": 836,
+            "review": 3,
+            "silent_error": 3,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 29,
+            "hits": 907,
+            "review": 6,
+            "silent_error": 1,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 30,
+            "hits": 900,
+            "review": 6,
+            "silent_error": 1,
+            "no_result": 0
+          }
+        }
+      }
+    },
+    "B/synthetic": {
+      "n": 72,
+      "sites": 3175,
+      "gaps": 239,
+      "gridnet": {
+        "matched": 68,
+        "hits": 3024,
+        "review": 48,
+        "silent_error": 4,
+        "no_result": 0,
+        "gaps_covered": 225,
+        "ink_boxes": 39
+      },
+      "yolo": {
+        "matched": 68,
+        "hits": 3040,
+        "review": 56,
+        "silent_error": 3,
+        "no_result": 0,
+        "gaps_covered": 226,
+        "ink_boxes": 39
+      },
+      "fusion": {
+        "matched": 71,
+        "hits": 3105,
+        "review": 59,
+        "silent_error": 1,
+        "no_result": 0,
+        "gaps_covered": 232,
+        "ink_boxes": 17
+      },
+      "sha256": "593d91125f60be820758a5c619747883975bfdb3417d2e58e7da9180b073cbab",
+      "matches_reference": true
+    },
+    "C/variants": {
+      "n": 160,
+      "sites": 4920,
+      "gridnet": {
+        "matched": 132,
+        "hits": 3957,
+        "review": 36,
+        "silent_error": 8,
+        "no_result": 3
+      },
+      "yolo": {
+        "matched": 136,
+        "hits": 4101,
+        "review": 41,
+        "silent_error": 5,
+        "no_result": 0
+      },
+      "fusion": {
+        "matched": 139,
+        "hits": 4144,
+        "review": 43,
+        "silent_error": 4,
+        "no_result": 3
+      },
+      "sha256": "6f048411e7fbe4d0c70d25b11e0cf72a16d97ec0a75014d3cdd6c59f3f97c875",
+      "matches_reference": true,
+      "cases": {
+        "perspective": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 27,
+            "hits": 762,
+            "review": 7,
+            "silent_error": 2,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 26,
+            "hits": 759,
+            "review": 10,
+            "silent_error": 1,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 28,
+            "hits": 780,
+            "review": 7,
+            "silent_error": 2,
+            "no_result": 0
+          }
+        },
+        "uneven": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 22,
+            "hits": 714,
+            "review": 9,
+            "silent_error": 3,
+            "no_result": 1
+          },
+          "yolo": {
+            "matched": 24,
+            "hits": 689,
+            "review": 11,
+            "silent_error": 2,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 24,
+            "hits": 750,
+            "review": 12,
+            "silent_error": 2,
+            "no_result": 1
+          }
+        },
+        "missing_column": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 29,
+            "hits": 855,
+            "review": 7,
+            "silent_error": 0,
+            "no_result": 1
+          },
+          "yolo": {
+            "matched": 29,
+            "hits": 890,
+            "review": 8,
+            "silent_error": 0,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 31,
+            "hits": 889,
+            "review": 7,
+            "silent_error": 0,
+            "no_result": 1
+          }
+        },
+        "glare": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 26,
+            "hits": 795,
+            "review": 9,
+            "silent_error": 1,
+            "no_result": 1
+          },
+          "yolo": {
+            "matched": 28,
+            "hits": 872,
+            "review": 6,
+            "silent_error": 1,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 26,
+            "hits": 827,
+            "review": 10,
+            "silent_error": 0,
+            "no_result": 1
+          }
+        },
+        "rim": {
+          "n": 32,
+          "sites": 984,
+          "gridnet": {
+            "matched": 28,
+            "hits": 831,
+            "review": 4,
+            "silent_error": 2,
+            "no_result": 0
+          },
+          "yolo": {
+            "matched": 29,
+            "hits": 891,
+            "review": 6,
+            "silent_error": 1,
+            "no_result": 0
+          },
+          "fusion": {
+            "matched": 30,
+            "hits": 898,
+            "review": 7,
+            "silent_error": 0,
+            "no_result": 0
+          }
+        }
+      }
+    },
+    "C/synthetic": {
+      "n": 72,
+      "sites": 3363,
+      "gaps": 311,
+      "gridnet": {
+        "matched": 68,
+        "hits": 3110,
+        "review": 47,
+        "silent_error": 4,
+        "no_result": 0,
+        "gaps_covered": 289,
+        "ink_boxes": 64
+      },
+      "yolo": {
+        "matched": 67,
+        "hits": 3061,
+        "review": 52,
+        "silent_error": 5,
+        "no_result": 0,
+        "gaps_covered": 286,
+        "ink_boxes": 78
+      },
+      "fusion": {
+        "matched": 71,
+        "hits": 3318,
+        "review": 58,
+        "silent_error": 1,
+        "no_result": 0,
+        "gaps_covered": 309,
+        "ink_boxes": 14
+      },
+      "sha256": "8e9873b4925d12d34beb738eacfb1ecfb32b8f8da8483cb3d3f0b117e475a5d3",
+      "matches_reference": true
+    }
+  }
+}

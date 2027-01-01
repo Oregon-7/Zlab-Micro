@@ -2,6 +2,14 @@
 
 ZLab 稀释点样图像分析研究仓库。包含整图定位、计数方格裁切、单格识别、图像标注、项目权重和历次离线报告。
 
+**可选的 [GridNet v2 + YOLOv8n 融合定位 v1.1](grid_fusion/README.md)** 可直接用 CPU 运行。两种检测器共同复核点位、边缘和间距。仓库包含 [ONNX 与 PyTorch 权重清单](grid_fusion/parameters.json)、[训练及校准说明](grid_training/yolo/README.md) 和 [728 项同图复测](grid_training/results/fusion/README.md)。在仓库根目录安装下文所列 CPU 依赖后运行以下命令。
+
+```sh
+python -m grid_fusion "点样识别数据与验证/photos/F38.png" --out outputs/fusion-F38 --tiles
+```
+
+打开 `outputs/fusion-F38/preview.html` 应看到 3 行 × 5 列，第五列为推断位置。Windows 用户也可以用 [run.cmd](grid_fusion/run.cmd) 选图。原有 `crop_grid.py` 默认行为保持不变。
+
 **整图定位已切换到 GridNet v2。** 模型先找点样位置，程序再补齐阵列中缺少信号的格子。完全空白的位置也保留行列编号和裁切框。紫色星号提示位置需要复核，补框本身不会产生菌落计数。[模型和对照结果](grid_training/README.md) · [交互预览](grid_training/results/preview/index.html)（下载后打开，选「单格空白」）
 
 **无印刷格线的照片**会自动[核对重复间距](Zlab-New-Modules/compute/tools/grid_spacing.py)。程序用多个典型圆盘估计行距和列距，按整张图推算候选位置，再让 GridNet 复查每格。只有图像和模型都支持新布局时才改动行列，并标记整体复核。外圈文字、反光和整排空白仍可能导致误判，请核对预览。
@@ -27,6 +35,7 @@ python crop_grid.py "点样识别数据与验证/photos/H36.png" --out "outputs/
 
 | 场景 | 实现与权重 | 使用范围 |
 |---|---|---|
+| 融合定位 v1.1 | [融合逻辑](grid_fusion/fusion.py) · [YOLO ONNX](grid_fusion/sites.onnx) · [校准记录](grid_fusion/calibration.json) | 通过 `python -m grid_fusion` 启用，导出逐格坐标、可选裁片及离线预览 |
 | 整图定位 | [GridNet v2](Zlab-New-Modules/compute/tools/grid_locator.py) · [ONNX 权重](Zlab-New-Modules/compute/tools/gridnet_v2.onnx) · [计算入口](Zlab-New-Modules/compute/tools/spot_lab.py) | 自动识别逐格中心和局部间距，保留推断位置 |
 | 导出方格 | [crop_grid.py](crop_grid.py) · [逐格裁切](Zlab-New-Modules/compute/tools/grid_boxes.py) | 默认使用新模型，支持逐格重放、手工三点和已核对坐标 |
 | 历史对照 | [spot_policy.py](Zlab-New-Modules/compute/tools/spot_policy.py) · [spot_policy.json](Zlab-New-Modules/compute/tools/spot_policy.json) | 用 `--legacy` 复测 `spot-bandit-v1` |

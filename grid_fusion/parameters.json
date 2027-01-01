@@ -1,0 +1,87 @@
+{
+  "model": "gridnet-v2+yolov8n-fusion-v1.1",
+  "entry_point": "grid_fusion.locate",
+  "description": "Release snapshot. Paths are relative to the repository root. Thresholds come from grid_fusion/calibration.json and Python source.",
+  "weights": {
+    "gridnet_onnx": {
+      "path": "Zlab-New-Modules/compute/tools/gridnet_v2.onnx",
+      "bytes": 461419,
+      "sha256": "76ee8554f3f6532d232e6032c2beb39396105bb4bc6ca3cb13c0fd76fb505588"
+    },
+    "gridnet_pytorch": {
+      "path": "grid_training/gridnet_v2.pt",
+      "bytes": 481933,
+      "sha256": "1c4cc8a8d8493eb904762cb3d407e3e22595bc7b852b511626bd730c16a77403"
+    },
+    "yolo_onnx": {
+      "path": "grid_fusion/sites.onnx",
+      "bytes": 12104567,
+      "sha256": "da5b25096cb22a587e4ce2b7fe47f4213fc8c0b4832ccd14d8497b6d7eca90f4"
+    },
+    "yolo_ema": {
+      "path": "grid_fusion/sites.pt",
+      "bytes": 12185086,
+      "sha256": "1a1cf14b14ef39540705b11586de9a1cd8bb0052fd6c66b55c94c48882a39824"
+    }
+  },
+  "cpu": {
+    "provider": "CPUExecutionProvider",
+    "intra_op_threads": 3,
+    "inter_op_threads": 1
+  },
+  "gridnet": {
+    "parameters": 113873,
+    "size": 224,
+    "stride": 4,
+    "heatmap_min": 0.2,
+    "views": [
+      "gray",
+      "inverted",
+      "scaled_200"
+    ],
+    "view_weights": [
+      0.5,
+      0.22,
+      0.28
+    ],
+    "training": [
+      "grid_training/stage1.json",
+      "grid_training/run.json"
+    ]
+  },
+  "yolo": {
+    "parameters": 3011043,
+    "size": 224,
+    "views": 1,
+    "input_channels": 3,
+    "site_box_pitch_fraction": 0.85,
+    "confidence_min": 0.15,
+    "merge_iou": 0.42,
+    "training": "grid_training/yolo/reference/config.json",
+    "calibration": "grid_fusion/calibration.json"
+  },
+  "fusion": {
+    "paired_center_distance_max_pitch": 0.25,
+    "paired_confidence_min": 0.3,
+    "paired_min_fraction": 0.45,
+    "max_center_shift_pitch": 0.05,
+    "max_rows": 32,
+    "max_columns": 32,
+    "max_sites": 384,
+    "min_pitch_px": 10,
+    "review_on_layout_change": true,
+    "inferred_on_edge_extension": true,
+    "source": "grid_fusion/fusion.py"
+  },
+  "validation": {
+    "script": "grid_training/evaluate_fusion.py",
+    "summary": "grid_training/results/fusion/summary.json",
+    "reference_environment": {
+      "python": "3.12",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "Pillow": "13.0.0",
+      "onnxruntime": "1.22.1"
+    }
+  }
+}

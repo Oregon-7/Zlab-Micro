@@ -1,0 +1,7 @@
+-r ../../requirements-cpu.txt
+torch==2.7.1
+torchvision==0.22.1
+ultralytics==8.3.156
+opencv-python==4.11.0.86
+onnx==1.17.0
+protobuf>=5.29.5,<6

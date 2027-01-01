@@ -1,0 +1,22 @@
+{
+  "gridnet_ref": "7e510fa0a6b21bf5a89595bd93d63b8422b96920",
+  "yolo_views": 1,
+  "yolo_threshold": 0.15,
+  "n": 32,
+  "rounds": 3,
+  "warmup": 4,
+  "onnx_threads": 3,
+  "gridnet": {
+    "median_ms": 20.87905,
+    "p90_ms": 31.878500000000003
+  },
+  "yolo": {
+    "median_ms": 23.5228,
+    "p90_ms": 33.858000000000004
+  },
+  "fusion": {
+    "median_ms": 36.9542,
+    "p90_ms": 56.6172
+  },
+  "scope": "Timing of the v1.1 local CPU reference, before repackaging. Includes geometry, excludes disk I/O, exports and counting."
+}
